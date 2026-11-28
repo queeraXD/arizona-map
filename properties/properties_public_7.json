@@ -256,7 +256,7 @@
     "server_id": 7,
     "type": "house",
     "name": "Дом",
-    "owner": "Almaz_Makarov",
+    "owner": "Almaz_Reborn",
     "status": "Занято",
     "x": 2148.63,
     "y": -1319.0,
@@ -1680,18 +1680,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 140,
-    "server_id": 7,
-    "type": "house",
-    "name": "Обитель Зла ",
-    "owner": "Pashtet_Malboro",
-    "status": "Занято",
-    "x": 1674.01,
-    "y": -2122.19,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 141,
     "server_id": 7,
     "type": "house",
@@ -2524,7 +2512,7 @@
     "server_id": 7,
     "type": "house",
     "name": "Дом",
-    "owner": "Dead_Cowboy",
+    "owner": "Larry_Mayakov",
     "status": "Занято",
     "x": 1112.41,
     "y": -742.067,
@@ -4848,18 +4836,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 404,
-    "server_id": 7,
-    "type": "house",
-    "name": "bndq #10",
-    "owner": "Wiu_Wiu",
-    "status": "Занято",
-    "x": 2416.56,
-    "y": 17.9109,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 405,
     "server_id": 7,
     "type": "house",
@@ -6260,6 +6236,18 @@
     "status": "Занято",
     "x": 1639.79,
     "y": 2102.8,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 522,
+    "server_id": 7,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Sergey_Dikiy",
+    "status": "Занято",
+    "x": 1645.49,
+    "y": 2127.9,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9676,7 +9664,7 @@
     "server_id": 7,
     "type": "house",
     "name": "Дом",
-    "owner": "Alex_Maroni",
+    "owner": "Nysson_Inmayharti",
     "status": "Занято",
     "x": -2723.12,
     "y": -112.97,
@@ -9776,18 +9764,6 @@
     "status": "Занято",
     "x": -2724.34,
     "y": -191.276,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 816,
-    "server_id": 7,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Artem_Negev",
-    "status": "Занято",
-    "x": -2688.33,
-    "y": -175.0939,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14059,6 +14035,18 @@
     "owner": "Sergey_Xelsing",
     "status": "Занято",
     "x": -2524.39,
+    "y": -118.7259,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1173,
+    "server_id": 7,
+    "type": "house",
+    "name": "быбып Chpep",
+    "owner": "Stephan_Fleitz",
+    "status": "Занято",
+    "x": -2541.44,
     "y": -118.7259,
     "price": 0,
     "district": "Сан-Андреас"
@@ -20928,6 +20916,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1746,
+    "server_id": 7,
+    "type": "house",
+    "name": "Чичинхаус",
+    "owner": "Konstantin_Pinko",
+    "status": "Занято",
+    "x": 1422.25,
+    "y": 2026.89,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1747,
     "server_id": 7,
     "type": "house",
@@ -25384,7 +25384,7 @@
     "server_id": 7,
     "type": "house",
     "name": "Дом",
-    "owner": "Almaz_Reborn",
+    "owner": "Almaz_Makarov",
     "status": "Занято",
     "x": -44.7877,
     "y": 947.0,
@@ -25512,39 +25512,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 522,
+    "id": 140,
+    "server_id": 7,
+    "type": "house",
+    "name": "Обитель Зла ",
+    "owner": "Pashtet_Malboro",
+    "status": "Аукцион",
+    "x": 1674.01,
+    "y": -2122.19,
+    "price": 4000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 404,
+    "server_id": 7,
+    "type": "house",
+    "name": "bndq #10",
+    "owner": "Wiu_Wiu",
+    "status": "Аукцион",
+    "x": 2416.56,
+    "y": 17.9109,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 816,
     "server_id": 7,
     "type": "house",
     "name": "Дом",
-    "owner": "Государство",
+    "owner": "Artem_Negev",
     "status": "Аукцион",
-    "x": 1645.49,
-    "y": 2127.9,
-    "price": 10000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1173,
-    "server_id": 7,
-    "type": "house",
-    "name": "Ну занят и занят , чО орать то?",
-    "owner": "Mother_Teresa",
-    "status": "Аукцион",
-    "x": -2541.44,
-    "y": -118.7259,
-    "price": 4500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1746,
-    "server_id": 7,
-    "type": "house",
-    "name": "Чичинхаус",
-    "owner": "Konstantin_Pinko",
-    "status": "Аукцион",
-    "x": 1422.25,
-    "y": 2026.89,
-    "price": 2000000000,
+    "x": -2688.33,
+    "y": -175.0939,
+    "price": 3000000000,
     "district": "Сан-Андреас"
   },
   {
