@@ -2184,18 +2184,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 183,
-    "server_id": 2,
-    "type": "house",
-    "name": "Stics",
-    "owner": "Sherlock_Stics",
-    "status": "Занято",
-    "x": 694.833,
-    "y": -1690.29,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 184,
     "server_id": 2,
     "type": "house",
@@ -7611,7 +7599,7 @@
     "id": 635,
     "server_id": 2,
     "type": "house",
-    "name": "обменяю на другой домик",
+    "name": "house мики хорошего",
     "owner": "Burger_Shotik",
     "status": "Занято",
     "x": -369.302,
@@ -15444,18 +15432,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1289,
-    "server_id": 2,
-    "type": "house",
-    "name": "Stics",
-    "owner": "Sherlock_Stics",
-    "status": "Занято",
-    "x": -2597.33,
-    "y": 968.8829,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1290,
     "server_id": 2,
     "type": "house",
@@ -15667,18 +15643,6 @@
     "owner": "Derrick_Reed",
     "status": "Занято",
     "x": -2340.2,
-    "y": 656.7349,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1308,
-    "server_id": 2,
-    "type": "house",
-    "name": "Stics",
-    "owner": "Sherlock_Stics",
-    "status": "Занято",
-    "x": -2358.5,
     "y": 656.7349,
     "price": 0,
     "district": "Сан-Андреас"
@@ -16304,6 +16268,18 @@
     "status": "Занято",
     "x": 2683.44,
     "y": -1216.11,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1361,
+    "server_id": 2,
+    "type": "house",
+    "name": "Archangel House",
+    "owner": "Opium_DarkSide",
+    "status": "Занято",
+    "x": 2670.28,
+    "y": -1220.63,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18968,18 +18944,6 @@
     "status": "Занято",
     "x": -2282.42,
     "y": 1046.79,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1585,
-    "server_id": 2,
-    "type": "house",
-    "name": "Stics",
-    "owner": "Sherlock_Stics",
-    "status": "Занято",
-    "x": -2282.53,
-    "y": 916.767,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23936,19 +23900,43 @@
     "status": "Аукцион",
     "x": 2023.29,
     "y": -1053.16,
-    "price": 9000000228,
+    "price": 8000000228,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1361,
+    "id": 183,
     "server_id": 2,
     "type": "house",
-    "name": "Archangel House",
-    "owner": "Opium_DarkSide",
+    "name": "Stics",
+    "owner": "Sherlock_Stics",
     "status": "Аукцион",
-    "x": 2670.28,
-    "y": -1220.63,
-    "price": 1500000123,
+    "x": 694.833,
+    "y": -1690.29,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1289,
+    "server_id": 2,
+    "type": "house",
+    "name": "Stics",
+    "owner": "Sherlock_Stics",
+    "status": "Аукцион",
+    "x": -2597.33,
+    "y": 968.8829,
+    "price": 2100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1308,
+    "server_id": 2,
+    "type": "house",
+    "name": "Stics",
+    "owner": "Sherlock_Stics",
+    "status": "Аукцион",
+    "x": -2358.5,
+    "y": 656.7349,
+    "price": 2100000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23964,15 +23952,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 5,
+    "id": 1585,
     "server_id": 2,
-    "type": "business",
-    "name": "Бар",
-    "owner": "Tony_Revals",
+    "type": "house",
+    "name": "Stics",
+    "owner": "Sherlock_Stics",
     "status": "Аукцион",
-    "x": 2309.79,
-    "y": -1643.68,
-    "price": 665000,
+    "x": -2282.53,
+    "y": 916.767,
+    "price": 4000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24188,6 +24176,18 @@
     "status": "Занято",
     "x": 1836.41,
     "y": -1682.44,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 5,
+    "server_id": 2,
+    "type": "business",
+    "name": "Бар",
+    "owner": "Tony_Revals",
+    "status": "Занято",
+    "x": 2309.79,
+    "y": -1643.68,
     "price": 0,
     "district": "Сан-Андреас"
   },

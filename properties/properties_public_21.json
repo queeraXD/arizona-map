@@ -3507,7 +3507,7 @@
     "id": 292,
     "server_id": 21,
     "type": "house",
-    "name": "ПОШЕЛ НАХУЙ",
+    "name": "Дом",
     "owner": "Ayato_Kimura",
     "status": "Занято",
     "x": 2479.2,
@@ -7044,18 +7044,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 587,
-    "server_id": 21,
-    "type": "house",
-    "name": "ааа",
-    "owner": "Hanoyama_Traore",
-    "status": "Занято",
-    "x": -604.3229,
-    "y": 2716.72,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 588,
     "server_id": 21,
     "type": "house",
@@ -8832,18 +8820,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 736,
-    "server_id": 21,
-    "type": "house",
-    "name": "дом володи",
-    "owner": "Mine_Overlord",
-    "status": "Занято",
-    "x": -2899.14,
-    "y": 1026.71,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 737,
     "server_id": 21,
     "type": "house",
@@ -9436,7 +9412,7 @@
     "server_id": 21,
     "type": "house",
     "name": "<3 Devil Dynasty<3",
-    "owner": "Angel_Skylover",
+    "owner": "Alfred_Devil",
     "status": "Занято",
     "x": -2513.51,
     "y": 885.7399,
@@ -9760,7 +9736,7 @@
     "server_id": 21,
     "type": "house",
     "name": "Morenno",
-    "owner": "John_Diamond",
+    "owner": "Zloy_Mtabi",
     "status": "Занято",
     "x": -2723.28,
     "y": -166.408,
@@ -11100,18 +11076,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 926,
-    "server_id": 21,
-    "type": "house",
-    "name": "ппп",
-    "owner": "Hanoyama_Traore",
-    "status": "Занято",
-    "x": -2307.24,
-    "y": 944.2639,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 927,
     "server_id": 21,
     "type": "house",
@@ -11920,7 +11884,7 @@
     "server_id": 21,
     "type": "house",
     "name": "Сф дом",
-    "owner": "Alex_Zelenskiy",
+    "owner": "Masha_Crime",
     "status": "Занято",
     "x": -2321.64,
     "y": 797.465,
@@ -19056,6 +19020,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1589,
+    "server_id": 21,
+    "type": "house",
+    "name": "НАБОР АРХИТЕКТОРА",
+    "owner": "Ruslanovichi_Arias",
+    "status": "Занято",
+    "x": -2187.21,
+    "y": 795.7009,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1590,
     "server_id": 21,
     "type": "house",
@@ -20496,18 +20472,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1710,
-    "server_id": 21,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Hanoyama_Traore",
-    "status": "Занято",
-    "x": 2012.64,
-    "y": 2132.91,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1711,
     "server_id": 21,
     "type": "house",
@@ -21924,15 +21888,63 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1589,
+    "id": 587,
     "server_id": 21,
     "type": "house",
-    "name": "НАБОР АРХИТЕКТОРА",
-    "owner": "Ruslanovichi_Arias",
+    "name": "ааа",
+    "owner": "Hanoyama_Traore",
     "status": "Аукцион",
-    "x": -2187.21,
-    "y": 795.7009,
-    "price": 2800123123,
+    "x": -604.3229,
+    "y": 2716.72,
+    "price": 120000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 736,
+    "server_id": 21,
+    "type": "house",
+    "name": "дом володи",
+    "owner": "Blue_Game",
+    "status": "Аукцион",
+    "x": -2899.14,
+    "y": 1026.71,
+    "price": 120000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 926,
+    "server_id": 21,
+    "type": "house",
+    "name": "ппп",
+    "owner": "Hanoyama_Traore",
+    "status": "Аукцион",
+    "x": -2307.24,
+    "y": 944.2639,
+    "price": 180000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1710,
+    "server_id": 21,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Hanoyama_Traore",
+    "status": "Аукцион",
+    "x": 2012.64,
+    "y": 2132.91,
+    "price": 120000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 462,
+    "server_id": 21,
+    "type": "business",
+    "name": "Лодочный базар",
+    "owner": "Papa_Aqyla",
+    "status": "Аукцион",
+    "x": 2285.5,
+    "y": 559.439,
+    "price": 555555,
     "district": "Сан-Андреас"
   },
   {

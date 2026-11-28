@@ -3532,7 +3532,7 @@
     "server_id": 22,
     "type": "house",
     "name": "ROSS",
-    "owner": "Jgun_Terply",
+    "owner": "Rina_Ross",
     "status": "Занято",
     "x": 2347.94,
     "y": -1202.84,
@@ -5556,18 +5556,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 463,
-    "server_id": 22,
-    "type": "house",
-    "name": "майнинг",
-    "owner": "Carl_Dust",
-    "status": "Занято",
-    "x": 2206.36,
-    "y": 656.3729,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 464,
     "server_id": 22,
     "type": "house",
@@ -6600,6 +6588,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 550,
+    "server_id": 22,
+    "type": "house",
+    "name": "Pussi House",
+    "owner": "Mussi_Pussi",
+    "status": "Занято",
+    "x": 618.3629,
+    "y": 1168.83,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 551,
     "server_id": 22,
     "type": "house",
@@ -6632,6 +6632,18 @@
     "status": "Занято",
     "x": 378.1589,
     "y": 1123.55,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 554,
+    "server_id": 22,
+    "type": "house",
+    "name": "Гараж+подвалы",
+    "owner": "Mussi_Pussi",
+    "status": "Занято",
+    "x": 352.9729,
+    "y": 1099.58,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6812,6 +6824,30 @@
     "status": "Занято",
     "x": 452.07,
     "y": 1246.99,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 570,
+    "server_id": 22,
+    "type": "house",
+    "name": "Pussi House",
+    "owner": "Mussi_Pussi",
+    "status": "Занято",
+    "x": 467.118,
+    "y": 1297.86,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 571,
+    "server_id": 22,
+    "type": "house",
+    "name": "Pussi House",
+    "owner": "Mussi_Pussi",
+    "status": "Занято",
+    "x": 532.2399,
+    "y": 1301.69,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11280,18 +11316,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 944,
-    "server_id": 22,
-    "type": "house",
-    "name": "OLDMONEY",
-    "owner": "Gary_Oldman",
-    "status": "Занято",
-    "x": -2295.25,
-    "y": 969.6619,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 945,
     "server_id": 22,
     "type": "house",
@@ -11312,18 +11336,6 @@
     "status": "Занято",
     "x": -2282.42,
     "y": 999.619,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 947,
-    "server_id": 22,
-    "type": "house",
-    "name": "OLDMONEY2",
-    "owner": "Gary_Oldman",
-    "status": "Занято",
-    "x": -2239.15,
-    "y": 943.854,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11456,18 +11468,6 @@
     "status": "Занято",
     "x": -2158.75,
     "y": 786.197,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 960,
-    "server_id": 22,
-    "type": "house",
-    "name": "Ross",
-    "owner": "Carl_Dust",
-    "status": "Занято",
-    "x": -2158.94,
-    "y": 769.9379,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20536,7 +20536,7 @@
     "server_id": 22,
     "type": "house",
     "name": "Revival Squad",
-    "owner": "Lourens_Revival",
+    "owner": "Jackson_Coldsimens",
     "status": "Занято",
     "x": 2476.25,
     "y": -1398.81,
@@ -20620,7 +20620,7 @@
     "server_id": 22,
     "type": "house",
     "name": "Revival Squad",
-    "owner": "Lourens_Revival",
+    "owner": "Jackson_Coldsimens",
     "status": "Занято",
     "x": 2495.4,
     "y": -1398.82,
@@ -21984,51 +21984,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 550,
+    "id": 944,
     "server_id": 22,
     "type": "house",
-    "name": "Pussi House",
-    "owner": "Mussi_Pussi",
-    "status": "Аукцион",
-    "x": 618.3629,
-    "y": 1168.83,
-    "price": 900000000,
+    "name": "OLDMONEY",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -2295.25,
+    "y": 969.6619,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
-    "id": 554,
+    "id": 947,
     "server_id": 22,
     "type": "house",
-    "name": "Гараж+подвалы",
-    "owner": "Mussi_Pussi",
-    "status": "Аукцион",
-    "x": 352.9729,
-    "y": 1099.58,
-    "price": 900000000,
+    "name": "OLDMONEY2",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -2239.15,
+    "y": 943.854,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
-    "id": 570,
+    "id": 463,
     "server_id": 22,
     "type": "house",
-    "name": "Pussi House",
-    "owner": "Mussi_Pussi",
+    "name": "майнинг",
+    "owner": "Carl_Dust",
     "status": "Аукцион",
-    "x": 467.118,
-    "y": 1297.86,
-    "price": 900000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 571,
-    "server_id": 22,
-    "type": "house",
-    "name": "Pussi House",
-    "owner": "Mussi_Pussi",
-    "status": "Аукцион",
-    "x": 532.2399,
-    "y": 1301.69,
-    "price": 900000000,
+    "x": 2206.36,
+    "y": 656.3729,
+    "price": 999999999,
     "district": "Сан-Андреас"
   },
   {
@@ -22041,6 +22029,18 @@
     "x": -2239.31,
     "y": 962.374,
     "price": 1500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 960,
+    "server_id": 22,
+    "type": "house",
+    "name": "Ross",
+    "owner": "Carl_Dust",
+    "status": "Аукцион",
+    "x": -2158.94,
+    "y": 769.9379,
+    "price": 999999999,
     "district": "Сан-Андреас"
   },
   {

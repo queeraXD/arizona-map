@@ -3408,6 +3408,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 284,
+    "server_id": 9,
+    "type": "house",
+    "name": "-Collins Corporation-",
+    "owner": "Billie_EiIish",
+    "status": "Занято",
+    "x": 2462.37,
+    "y": -1011.12,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 285,
     "server_id": 9,
     "type": "house",
@@ -11632,7 +11644,7 @@
     "server_id": 9,
     "type": "house",
     "name": "Bulochka",
-    "owner": "Sky_Bulochka",
+    "owner": "Yaponchik_Lee",
     "status": "Занято",
     "x": -2348.76,
     "y": 2423.25,
@@ -23916,27 +23928,63 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 284,
+    "id": 35,
     "server_id": 9,
-    "type": "house",
-    "name": "-Collins Corporation-",
-    "owner": "Payper_Lovit",
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Skupka_Neftebaza",
     "status": "Аукцион",
-    "x": 2462.37,
-    "y": -1011.12,
-    "price": 200123123,
+    "x": 1367.55,
+    "y": 248.241,
+    "price": 430000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 300,
+    "id": 290,
     "server_id": 9,
     "type": "business",
-    "name": "Отель",
-    "owner": "Filip_Alvarez",
+    "name": "Магазин 24/7",
+    "owner": "Skupka_Neftebaza",
     "status": "Аукцион",
-    "x": 1858.639,
-    "y": 2159.243,
-    "price": 800000,
+    "x": 2097.67,
+    "y": 2224.31,
+    "price": 500000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 324,
+    "server_id": 9,
+    "type": "business",
+    "name": "Рыболовный магазин",
+    "owner": "Skupka_Neftebaza",
+    "status": "Аукцион",
+    "x": -1354.1,
+    "y": 2057.64,
+    "price": 500000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 325,
+    "server_id": 9,
+    "type": "business",
+    "name": "Рыболовный магазин",
+    "owner": "Skupka_Neftebaza",
+    "status": "Аукцион",
+    "x": -2057.44,
+    "y": -2464.48,
+    "price": 500000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 326,
+    "server_id": 9,
+    "type": "business",
+    "name": "Рыболовный магазин",
+    "owner": "Skupka_Neftebaza",
+    "status": "Аукцион",
+    "x": 1566.83,
+    "y": 23.2989,
+    "price": 500000,
     "district": "Сан-Андреас"
   },
   {
@@ -24780,18 +24828,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 290,
-    "server_id": 9,
-    "type": "business",
-    "name": "Магазин 24/7",
-    "owner": "Skupka_Neftebaza",
-    "status": "Занято",
-    "x": 2097.67,
-    "y": 2224.31,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 298,
     "server_id": 9,
     "type": "business",
@@ -25556,18 +25592,6 @@
     "status": "Занято",
     "x": 810.979,
     "y": -1616.12,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 35,
-    "server_id": 9,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Skupka_Neftebaza",
-    "status": "Занято",
-    "x": 1367.55,
-    "y": 248.241,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -26640,6 +26664,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 300,
+    "server_id": 9,
+    "type": "business",
+    "name": "Отель",
+    "owner": "Filip_Alvarez",
+    "status": "Занято",
+    "x": 1858.639,
+    "y": 2159.243,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 321,
     "server_id": 9,
     "type": "business",
@@ -27052,7 +27088,7 @@
     "server_id": 9,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Hamann_Benzo",
+    "owner": "Obscured_ByRain",
     "status": "Занято",
     "x": 196.119,
     "y": -116.76,
@@ -27812,42 +27848,6 @@
     "status": "Занято",
     "x": 2489.24,
     "y": 2123.59,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 324,
-    "server_id": 9,
-    "type": "business",
-    "name": "Рыболовный магазин",
-    "owner": "Skupka_Neftebaza",
-    "status": "Занято",
-    "x": -1354.1,
-    "y": 2057.64,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 325,
-    "server_id": 9,
-    "type": "business",
-    "name": "Рыболовный магазин",
-    "owner": "Skupka_Neftebaza",
-    "status": "Занято",
-    "x": -2057.44,
-    "y": -2464.48,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 326,
-    "server_id": 9,
-    "type": "business",
-    "name": "Рыболовный магазин",
-    "owner": "Skupka_Neftebaza",
-    "status": "Занято",
-    "x": 1566.83,
-    "y": 23.2989,
     "price": 0,
     "district": "Сан-Андреас"
   },
