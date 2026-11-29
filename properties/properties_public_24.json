@@ -3984,30 +3984,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 332,
-    "server_id": 24,
-    "type": "house",
-    "name": "Monopoly Outlaw INS",
-    "owner": "Tenzel_Outlaw",
-    "status": "Занято",
-    "x": 758.6879,
-    "y": 375.0509,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 333,
-    "server_id": 24,
-    "type": "house",
-    "name": "Monopoly Outlaw INS",
-    "owner": "Tenzel_Outlaw",
-    "status": "Занято",
-    "x": 787.895,
-    "y": 376.4259,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 334,
     "server_id": 24,
     "type": "house",
@@ -9624,6 +9600,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 802,
+    "server_id": 24,
+    "type": "house",
+    "name": "Шкаф полный, некуда забрать.",
+    "owner": "Dill_Polor",
+    "status": "Занято",
+    "x": -2321.73,
+    "y": 820.036,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 803,
     "server_id": 24,
     "type": "house",
@@ -10011,7 +9999,7 @@
     "id": 835,
     "server_id": 24,
     "type": "house",
-    "name": "faust home",
+    "name": "DIAVOLO",
     "owner": "Gustafplug_Diavolo",
     "status": "Занято",
     "x": -2281.59,
@@ -15207,8 +15195,8 @@
     "id": 1270,
     "server_id": 24,
     "type": "house",
-    "name": "Moore corporation",
-    "owner": "Samuel_Moore",
+    "name": "[$] Jameli Monopoly [$]",
+    "owner": "Jameli_Tolipova",
     "status": "Занято",
     "x": -2639.4,
     "y": 168.569,
@@ -16628,6 +16616,18 @@
     "status": "Занято",
     "x": 1115.72,
     "y": -1562.69,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1389,
+    "server_id": 24,
+    "type": "house",
+    "name": "Home Garcia",
+    "owner": "Evan_Garcia",
+    "status": "Занято",
+    "x": 1115.72,
+    "y": -1570.0,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18344,6 +18344,18 @@
     "status": "Занято",
     "x": -2355.59,
     "y": 251.6069,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1533,
+    "server_id": 24,
+    "type": "house",
+    "name": "[$] Garcia Monopoly Mason[$]",
+    "owner": "Evan_Garcia",
+    "status": "Занято",
+    "x": -2355.53,
+    "y": 246.6649,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20928,18 +20940,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1750,
-    "server_id": 24,
-    "type": "house",
-    "name": "8 lvl SF ",
-    "owner": "PodLovKamatov",
-    "status": "Занято",
-    "x": -1970.38,
-    "y": 1222.44,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1751,
     "server_id": 24,
     "type": "house",
@@ -21688,7 +21688,7 @@
     "server_id": 24,
     "type": "house",
     "name": "Дом",
-    "owner": "Karatel_Benzo",
+    "owner": "Mikhail_Kalashnikov",
     "status": "Занято",
     "x": -77.3988,
     "y": 977.606,
@@ -21964,7 +21964,7 @@
     "server_id": 24,
     "type": "house",
     "name": "Дом",
-    "owner": "Karatel_Benzo",
+    "owner": "Mikhail_Kalashnikov",
     "status": "Занято",
     "x": 6.7789,
     "y": 1011.7,
@@ -21996,15 +21996,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 802,
+    "id": 332,
     "server_id": 24,
     "type": "house",
-    "name": "Шкаф полный, некуда забрать.",
-    "owner": "Dill_Polor",
+    "name": "Monopoly Outlaw INS",
+    "owner": "Tenzel_Outlaw",
     "status": "Аукцион",
-    "x": -2321.73,
-    "y": 820.036,
-    "price": 310000000,
+    "x": 758.6879,
+    "y": 375.0509,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 333,
+    "server_id": 24,
+    "type": "house",
+    "name": "Monopoly Outlaw INS",
+    "owner": "Tenzel_Outlaw",
+    "status": "Аукцион",
+    "x": 787.895,
+    "y": 376.4259,
+    "price": 500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22016,31 +22028,19 @@
     "status": "Аукцион",
     "x": -1842.22,
     "y": 1114.76,
-    "price": 250000000,
+    "price": 222222222,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1389,
+    "id": 1750,
     "server_id": 24,
     "type": "house",
-    "name": "Home Garcia",
-    "owner": "Evan_Garcia",
+    "name": "8 lvl SF ",
+    "owner": "PodLovKamatov",
     "status": "Аукцион",
-    "x": 1115.72,
-    "y": -1570.0,
-    "price": 1100000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1533,
-    "server_id": 24,
-    "type": "house",
-    "name": "[$] Garcia Monopoly Mason[$]",
-    "owner": "Evan_Garcia",
-    "status": "Аукцион",
-    "x": -2355.53,
-    "y": 246.6649,
-    "price": 270000,
+    "x": -1970.38,
+    "y": 1222.44,
+    "price": 450123123,
     "district": "Сан-Андреас"
   },
   {

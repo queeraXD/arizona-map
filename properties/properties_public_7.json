@@ -1680,6 +1680,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 140,
+    "server_id": 7,
+    "type": "house",
+    "name": "Обитель Зла ",
+    "owner": "Roger_Davis",
+    "status": "Занято",
+    "x": 1674.01,
+    "y": -2122.19,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 141,
     "server_id": 7,
     "type": "house",
@@ -4335,8 +4347,8 @@
     "id": 362,
     "server_id": 7,
     "type": "house",
-    "name": "Deposit Coalition from Mesa ©®",
-    "owner": "Adam_Leslie",
+    "name": "Вкусняшка KitKat",
+    "owner": "Kit_Katov",
     "status": "Занято",
     "x": 849.689,
     "y": -1519.95,
@@ -6248,18 +6260,6 @@
     "status": "Занято",
     "x": 1639.79,
     "y": 2102.8,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 522,
-    "server_id": 7,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Sergey_Dikiy",
-    "status": "Занято",
-    "x": 1645.49,
-    "y": 2127.9,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -17424,18 +17424,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1454,
-    "server_id": 7,
-    "type": "house",
-    "name": "Deposit Coalition from Mesa ©®",
-    "owner": "Volsheb_Nik",
-    "status": "Занято",
-    "x": 898.4819,
-    "y": -1472.83,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1455,
     "server_id": 7,
     "type": "house",
@@ -20924,18 +20912,6 @@
     "status": "Занято",
     "x": 1422.25,
     "y": 2026.99,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1746,
-    "server_id": 7,
-    "type": "house",
-    "name": "Чичинхаус",
-    "owner": "Konstantin_Pinko",
-    "status": "Занято",
-    "x": 1422.25,
-    "y": 2026.89,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25524,15 +25500,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 140,
+    "id": 522,
     "server_id": 7,
     "type": "house",
-    "name": "Обитель Зла ",
-    "owner": "Roger_Davis",
+    "name": "Дом",
+    "owner": "Sergey_Dikiy",
     "status": "Аукцион",
-    "x": 1674.01,
-    "y": -2122.19,
-    "price": 4300000000,
+    "x": 1645.49,
+    "y": 2127.9,
+    "price": 3000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25540,11 +25516,35 @@
     "server_id": 7,
     "type": "house",
     "name": "Дом",
-    "owner": "Artem_Negev",
+    "owner": "Pashtet_Malboro",
     "status": "Аукцион",
     "x": -2688.33,
     "y": -175.0939,
-    "price": 20000000,
+    "price": 3000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1454,
+    "server_id": 7,
+    "type": "house",
+    "name": "Deposit Coalition from Mesa ©®",
+    "owner": "Volsheb_Nik",
+    "status": "Аукцион",
+    "x": 898.4819,
+    "y": -1472.83,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1746,
+    "server_id": 7,
+    "type": "house",
+    "name": "Чичинхаус",
+    "owner": "Pashtet_Malboro",
+    "status": "Аукцион",
+    "x": 1422.25,
+    "y": 2026.89,
+    "price": 2500000000,
     "district": "Сан-Андреас"
   },
   {
