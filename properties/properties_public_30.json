@@ -2484,6 +2484,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 208,
+    "server_id": 30,
+    "type": "house",
+    "name": "Дом Авардоса",
+    "owner": "Nord_Divizion",
+    "status": "Занято",
+    "x": 1298.77,
+    "y": -799.3189,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 209,
     "server_id": 30,
     "type": "house",
@@ -2619,7 +2631,7 @@
     "id": 220,
     "server_id": 30,
     "type": "house",
-    "name": "[$] Interpanic Family [$]",
+    "name": "<3Дом Челси<3",
     "owner": "Chelsy_Smile",
     "status": "Занято",
     "x": 808.908,
@@ -6004,7 +6016,7 @@
     "server_id": 30,
     "type": "house",
     "name": "Домик Danila",
-    "owner": "Daniil_Sadness",
+    "owner": "Winston_Destroids",
     "status": "Занято",
     "x": 1341.49,
     "y": 1930.03,
@@ -6663,8 +6675,8 @@
     "id": 558,
     "server_id": 30,
     "type": "house",
-    "name": "Закладки",
-    "owner": "William_McCallister",
+    "name": "Finesse #1",
+    "owner": "Diamond_RolePlay",
     "status": "Занято",
     "x": 312.3569,
     "y": 1068.43,
@@ -16128,6 +16140,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1349,
+    "server_id": 30,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Norman_Moon",
+    "status": "Занято",
+    "x": 1500.82,
+    "y": 2535.38,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1350,
     "server_id": 30,
     "type": "house",
@@ -21456,6 +21480,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1804,
+    "server_id": 30,
+    "type": "house",
+    "name": "Finesse #2",
+    "owner": "Diamond_RolePlay",
+    "status": "Занято",
+    "x": 2629.87,
+    "y": 2185.54,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1805,
     "server_id": 30,
     "type": "house",
@@ -22672,23 +22708,11 @@
     "server_id": 30,
     "type": "house",
     "name": "   ",
-    "owner": "Kotyonok_Ra",
+    "owner": "Enzo_Santoro",
     "status": "Аукцион",
     "x": 2467.61,
     "y": -1200.41,
-    "price": 1700000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 208,
-    "server_id": 30,
-    "type": "house",
-    "name": "Дом Авардоса",
-    "owner": "Nord_Divizion",
-    "status": "Аукцион",
-    "x": 1298.77,
-    "y": -799.3189,
-    "price": 3333333,
+    "price": 1500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22728,30 +22752,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1349,
-    "server_id": 30,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Norman_Moon",
-    "status": "Аукцион",
-    "x": 1500.82,
-    "y": 2535.38,
-    "price": 2500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1804,
-    "server_id": 30,
-    "type": "house",
-    "name": "0rt3g4",
-    "owner": "Egli_Turinabol",
-    "status": "Аукцион",
-    "x": 2629.87,
-    "y": 2185.54,
-    "price": 100000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1894,
     "server_id": 30,
     "type": "house",
@@ -22773,6 +22773,18 @@
     "x": 2014.82,
     "y": 1107.02,
     "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 85,
+    "server_id": 30,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Kik_Men",
+    "status": "Аукцион",
+    "x": -1213.8,
+    "y": 1830.33,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22809,18 +22821,6 @@
     "x": -2013.727,
     "y": -1012.418,
     "price": 10000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 252,
-    "server_id": 30,
-    "type": "business",
-    "name": "АЗС/Магазин механики",
-    "owner": "Azazel_First",
-    "status": "Аукцион",
-    "x": -2975.86,
-    "y": 623.271,
-    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24288,6 +24288,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 252,
+    "server_id": 30,
+    "type": "business",
+    "name": "АЗС/Магазин механики",
+    "owner": "Azazel_First",
+    "status": "Занято",
+    "x": -2975.86,
+    "y": 623.271,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 253,
     "server_id": 30,
     "type": "business",
@@ -24608,18 +24620,6 @@
     "status": "Занято",
     "x": -858.014,
     "y": 1535.4,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 85,
-    "server_id": 30,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Kik_Men",
-    "status": "Занято",
-    "x": -1213.8,
-    "y": 1830.33,
     "price": 0,
     "district": "Сан-Андреас"
   },

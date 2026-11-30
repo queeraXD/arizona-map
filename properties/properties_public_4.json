@@ -2676,6 +2676,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 223,
+    "server_id": 4,
+    "type": "house",
+    "name": "(Дом 223)(Kolyan_Ivanov)",
+    "owner": "Kolyan_Ivanov",
+    "status": "Занято",
+    "x": 867.6599,
+    "y": -717.242,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 224,
     "server_id": 4,
     "type": "house",
@@ -3036,6 +3048,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 254,
+    "server_id": 4,
+    "type": "house",
+    "name": "Cutler",
+    "owner": "James_Cutler",
+    "status": "Занято",
+    "x": 2373.96,
+    "y": 71.0979,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 255,
     "server_id": 4,
     "type": "house",
@@ -3092,6 +3116,18 @@
     "status": "Занято",
     "x": 2089.57,
     "y": -995.971,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 260,
+    "server_id": 4,
+    "type": "house",
+    "name": "Cutler",
+    "owner": "James_Cutler",
+    "status": "Занято",
+    "x": 2374.05,
+    "y": 42.1341,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11760,6 +11796,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 988,
+    "server_id": 4,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Lucien_Eanes",
+    "status": "Занято",
+    "x": -2048.14,
+    "y": 820.2219,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 989,
     "server_id": 4,
     "type": "house",
@@ -15472,7 +15520,7 @@
     "server_id": 4,
     "type": "house",
     "name": "Хата чефира",
-    "owner": "Misha_Hooch",
+    "owner": "Mark_Coffe",
     "status": "Занято",
     "x": -2738.31,
     "y": 797.512,
@@ -16280,6 +16328,18 @@
     "status": "Занято",
     "x": 1408.28,
     "y": 1996.36,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1367,
+    "server_id": 4,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Lucien_Eanes",
+    "status": "Занято",
+    "x": 1408.24,
+    "y": 2003.91,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18663,8 +18723,8 @@
     "id": 1566,
     "server_id": 4,
     "type": "house",
-    "name": "gsx",
-    "owner": "Raffaile_Grand",
+    "name": "Тихое местечко",
+    "owner": "Violetta_Reez",
     "status": "Занято",
     "x": 1564.59,
     "y": 2565.43,
@@ -24144,18 +24204,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 2023,
-    "server_id": 4,
-    "type": "house",
-    "name": "(ДОМ 2023)(Kolyan_Ivanov)",
-    "owner": "Kolyan_Ivanov",
-    "status": "Занято",
-    "x": 2357.05,
-    "y": 1038.76,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 2024,
     "server_id": 4,
     "type": "house",
@@ -25140,42 +25188,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 223,
-    "server_id": 4,
-    "type": "house",
-    "name": "GOTTI",
-    "owner": "Sad_Kawaii",
-    "status": "Аукцион",
-    "x": 867.6599,
-    "y": -717.242,
-    "price": 6000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 254,
-    "server_id": 4,
-    "type": "house",
-    "name": "Cutler",
-    "owner": "James_Cutler",
-    "status": "Аукцион",
-    "x": 2373.96,
-    "y": 71.0979,
-    "price": 150000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 260,
-    "server_id": 4,
-    "type": "house",
-    "name": "Cutler",
-    "owner": "James_Cutler",
-    "status": "Аукцион",
-    "x": 2374.05,
-    "y": 42.1341,
-    "price": 150000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 377,
     "server_id": 4,
     "type": "house",
@@ -25224,18 +25236,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 988,
-    "server_id": 4,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Lucien_Eanes",
-    "status": "Аукцион",
-    "x": -2048.14,
-    "y": 820.2219,
-    "price": 300000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1358,
     "server_id": 4,
     "type": "house",
@@ -25248,15 +25248,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1367,
+    "id": 2023,
     "server_id": 4,
     "type": "house",
-    "name": "Дом",
-    "owner": "Lucien_Eanes",
+    "name": "(ДОМ 2023)(Kolyan_Ivanov)",
+    "owner": "Mark_Coffe",
     "status": "Аукцион",
-    "x": 1408.24,
-    "y": 2003.91,
-    "price": 300000000,
+    "x": 2357.05,
+    "y": 1038.76,
+    "price": 200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 57,
+    "server_id": 4,
+    "type": "business",
+    "name": "Аренда транспорта",
+    "owner": "Ramil_Orlov",
+    "status": "Аукцион",
+    "x": 2085.84,
+    "y": 2486.25,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -27476,18 +27488,6 @@
     "status": "Занято",
     "x": 1671.52,
     "y": 1814.33,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 57,
-    "server_id": 4,
-    "type": "business",
-    "name": "Аренда транспорта",
-    "owner": "Ramil_Orlov",
-    "status": "Занято",
-    "x": 2085.84,
-    "y": 2486.25,
     "price": 0,
     "district": "Сан-Андреас"
   },

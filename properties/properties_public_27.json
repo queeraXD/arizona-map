@@ -300,18 +300,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 25,
-    "server_id": 27,
-    "type": "house",
-    "name": "Берлога",
-    "owner": "Kenake_Sparkquz",
-    "status": "Занято",
-    "x": 2250.11,
-    "y": -1280.4,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 26,
     "server_id": 27,
     "type": "house",
@@ -5559,8 +5547,8 @@
     "id": 463,
     "server_id": 27,
     "type": "house",
-    "name": "вась",
-    "owner": "Limitka_Brabus",
+    "name": "Дом",
+    "owner": "Michail_Shtyh",
     "status": "Занято",
     "x": 2206.36,
     "y": 656.3729,
@@ -8372,6 +8360,18 @@
     "status": "Занято",
     "x": 1362.71,
     "y": 2525.57,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 698,
+    "server_id": 27,
+    "type": "house",
+    "name": "[PROVINCIA]",
+    "owner": "Lucius_Capone",
+    "status": "Занято",
+    "x": 1407.6,
+    "y": 2524.46,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11316,18 +11316,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 944,
-    "server_id": 27,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Hiroto_BumbleBee",
-    "status": "Занято",
-    "x": -2295.25,
-    "y": 969.6619,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 945,
     "server_id": 27,
     "type": "house",
@@ -11540,6 +11528,18 @@
     "status": "Занято",
     "x": -2168.74,
     "y": 743.76,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 963,
+    "server_id": 27,
+    "type": "house",
+    "name": "Штаб квартира WSMR",
+    "owner": "Grigory_Weaver",
+    "status": "Занято",
+    "x": -2187.12,
+    "y": 743.71,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12972,6 +12972,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1083,
+    "server_id": 27,
+    "type": "house",
+    "name": "деп условия",
+    "owner": "Andriy_Shellby",
+    "status": "Занято",
+    "x": -2844.68,
+    "y": 921.177,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1084,
     "server_id": 27,
     "type": "house",
@@ -13064,6 +13076,18 @@
     "status": "Занято",
     "x": -2129.67,
     "y": 894.8569,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1092,
+    "server_id": 27,
+    "type": "house",
+    "name": "Akim Home",
+    "owner": "Nazar_Cappone",
+    "status": "Занято",
+    "x": -2174.27,
+    "y": 903.0449,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22848,6 +22872,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1909,
+    "server_id": 27,
+    "type": "house",
+    "name": "Дом Якимовичей",
+    "owner": "Emmanuel_Collins",
+    "status": "Занято",
+    "x": 1775.03,
+    "y": 2870.96,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1910,
     "server_id": 27,
     "type": "house",
@@ -24384,51 +24420,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 698,
+    "id": 25,
+    "server_id": 27,
+    "type": "house",
+    "name": "Берлога",
+    "owner": "Kenake_Sparkquz",
+    "status": "Аукцион",
+    "x": 2250.11,
+    "y": -1280.4,
+    "price": 1500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 944,
     "server_id": 27,
     "type": "house",
     "name": "Дом",
-    "owner": "Pretty_Girls",
+    "owner": "Hiroto_BumbleBee",
     "status": "Аукцион",
-    "x": 1407.6,
-    "y": 2524.46,
-    "price": 1000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 963,
-    "server_id": 27,
-    "type": "house",
-    "name": "Очень крутой домик",
-    "owner": "Pretty_Girls",
-    "status": "Аукцион",
-    "x": -2187.12,
-    "y": 743.71,
-    "price": 400000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1083,
-    "server_id": 27,
-    "type": "house",
-    "name": "деп условия",
-    "owner": "Kenake_Sparkquz",
-    "status": "Аукцион",
-    "x": -2844.68,
-    "y": 921.177,
-    "price": 500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1092,
-    "server_id": 27,
-    "type": "house",
-    "name": "Akim Home",
-    "owner": "Sharawar_BumBlebee",
-    "status": "Аукцион",
-    "x": -2174.27,
-    "y": 903.0449,
-    "price": 350123123,
+    "x": -2295.25,
+    "y": 969.6619,
+    "price": 350000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24440,19 +24452,7 @@
     "status": "Аукцион",
     "x": 2358.59,
     "y": 962.8369,
-    "price": 500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1909,
-    "server_id": 27,
-    "type": "house",
-    "name": "Дом Якимовичей",
-    "owner": "Aska_Yakimovich",
-    "status": "Аукцион",
-    "x": 1775.03,
-    "y": 2870.96,
-    "price": 300000000,
+    "price": 400000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24464,7 +24464,7 @@
     "status": "Аукцион",
     "x": 1804.92,
     "y": 2834.83,
-    "price": 700000000,
+    "price": 500000000,
     "district": "Сан-Андреас"
   },
   {

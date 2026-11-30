@@ -2475,8 +2475,8 @@
     "id": 206,
     "server_id": 15,
     "type": "house",
-    "name": "ekzorcistov cult",
-    "owner": "Vlad_Ekzorcistov",
+    "name": "knight...",
+    "owner": "Main_Knight",
     "status": "Занято",
     "x": 1442.25,
     "y": -629.4719,
@@ -5360,6 +5360,18 @@
     "status": "Занято",
     "x": 2440.64,
     "y": -1057.33,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 447,
+    "server_id": 15,
+    "type": "house",
+    "name": "winter ",
+    "owner": "Kay_Lirika",
+    "status": "Занято",
+    "x": 2457.76,
+    "y": -1054.57,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15780,18 +15792,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1317,
-    "server_id": 15,
-    "type": "house",
-    "name": "Rakuzan",
-    "owner": "Cruel_Rakuzan",
-    "status": "Занято",
-    "x": 1105.59,
-    "y": -1562.68,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1318,
     "server_id": 15,
     "type": "house",
@@ -21312,15 +21312,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 447,
+    "id": 1317,
     "server_id": 15,
     "type": "house",
-    "name": "FANTA MONOPOLY",
-    "owner": "MissEx_McCloud",
+    "name": "Rakuzan",
+    "owner": "Cruel_Rakuzan",
     "status": "Аукцион",
-    "x": 2457.76,
-    "y": -1054.57,
-    "price": 450123123,
+    "x": 1105.59,
+    "y": -1562.68,
+    "price": 150123,
     "district": "Сан-Андреас"
   },
   {
