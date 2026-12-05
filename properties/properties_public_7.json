@@ -1632,18 +1632,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 136,
-    "server_id": 7,
-    "type": "house",
-    "name": ":sad:Rockfeller House:sad: ",
-    "owner": "Aleksandr_Rockfeler",
-    "status": "Занято",
-    "x": 1711.53,
-    "y": -2101.56,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 137,
     "server_id": 7,
     "type": "house",
@@ -4068,18 +4056,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 339,
-    "server_id": 7,
-    "type": "house",
-    "name": "---МК---",
-    "owner": "Dmytro_Nanashko",
-    "status": "Занято",
-    "x": 2482.03,
-    "y": 1526.01,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 340,
     "server_id": 7,
     "type": "house",
@@ -6159,7 +6135,7 @@
     "id": 513,
     "server_id": 7,
     "type": "house",
-    "name": "sudo rm -rf /*",
+    "name": "--FIRST Empire--",
     "owner": "Kai_Mason",
     "status": "Занято",
     "x": 1548.62,
@@ -6356,6 +6332,18 @@
     "status": "Занято",
     "x": 1992.58,
     "y": 2764.63,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 530,
+    "server_id": 7,
+    "type": "house",
+    "name": "Ферма 10 лвл",
+    "owner": "Mother_Teresa",
+    "status": "Занято",
+    "x": 1967.26,
+    "y": 2766.48,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11112,6 +11100,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 928,
+    "server_id": 7,
+    "type": "house",
+    "name": "8-е Видеокарты",
+    "owner": "Mother_Teresa",
+    "status": "Занято",
+    "x": -2240.36,
+    "y": 1054.17,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 929,
     "server_id": 7,
     "type": "house",
@@ -15380,6 +15380,18 @@
     "status": "Занято",
     "x": -2542.5,
     "y": 942.624,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1286,
+    "server_id": 7,
+    "type": "house",
+    "name": "Майнинг 10-х видюх",
+    "owner": "Mother_Teresa",
+    "status": "Занято",
+    "x": -2542.51,
+    "y": 951.1409,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22368,6 +22380,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1870,
+    "server_id": 7,
+    "type": "house",
+    "name": "Склад Терезы",
+    "owner": "Mother_Teresa",
+    "status": "Занято",
+    "x": 2781.94,
+    "y": -1333.44,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1871,
     "server_id": 7,
     "type": "house",
@@ -25464,15 +25488,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 530,
+    "id": 136,
     "server_id": 7,
     "type": "house",
-    "name": "Ферма 10 лвл",
-    "owner": "Mother_Teresa",
+    "name": ":sad:Rockfeller House:sad: ",
+    "owner": "Aleksandr_Rockfeler",
     "status": "Аукцион",
-    "x": 1967.26,
-    "y": 2766.48,
-    "price": 7000000000,
+    "x": 1711.53,
+    "y": -2101.56,
+    "price": 2500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 339,
+    "server_id": 7,
+    "type": "house",
+    "name": "---МК---",
+    "owner": "Dmytro_Nanashko",
+    "status": "Аукцион",
+    "x": 2482.03,
+    "y": 1526.01,
+    "price": 600000,
     "district": "Сан-Андреас"
   },
   {
@@ -25488,39 +25524,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 928,
-    "server_id": 7,
-    "type": "house",
-    "name": "8-е Видеокарты",
-    "owner": "Mother_Teresa",
-    "status": "Аукцион",
-    "x": -2240.36,
-    "y": 1054.17,
-    "price": 5000000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1209,
     "server_id": 7,
     "type": "house",
     "name": "Домик",
-    "owner": "Mara_Fon",
+    "owner": "Pashtet_Malboro",
     "status": "Аукцион",
     "x": -2351.14,
     "y": 1317.97,
-    "price": 2000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1286,
-    "server_id": 7,
-    "type": "house",
-    "name": "Майнинг 10-х видюх",
-    "owner": "Mother_Teresa",
-    "status": "Аукцион",
-    "x": -2542.51,
-    "y": 951.1409,
-    "price": 4500000000,
+    "price": 3500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25533,30 +25545,6 @@
     "x": 2441.54,
     "y": 1213.45,
     "price": 2500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1870,
-    "server_id": 7,
-    "type": "house",
-    "name": "Склад Терезы",
-    "owner": "Mother_Teresa",
-    "status": "Аукцион",
-    "x": 2781.94,
-    "y": -1333.44,
-    "price": 4500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 197,
-    "server_id": 7,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Mega_Fame",
-    "status": "Аукцион",
-    "x": -2400.04,
-    "y": 337.43,
-    "price": 5555555555,
     "district": "Сан-Андреас"
   },
   {
@@ -28556,6 +28544,18 @@
     "status": "Занято",
     "x": -2681.61,
     "y": 583.93,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 197,
+    "server_id": 7,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Marshall_Sterling",
+    "status": "Занято",
+    "x": -2400.04,
+    "y": 337.43,
     "price": 0,
     "district": "Сан-Андреас"
   },

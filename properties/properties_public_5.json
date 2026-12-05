@@ -456,6 +456,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 38,
+    "server_id": 5,
+    "type": "house",
+    "name": "Аптека №38",
+    "owner": "Piff_Puff",
+    "status": "Занято",
+    "x": 2387.86,
+    "y": -1328.4,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 39,
     "server_id": 5,
     "type": "house",
@@ -6924,6 +6936,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 578,
+    "server_id": 5,
+    "type": "house",
+    "name": "Дача Кенчика",
+    "owner": "Ken_Nakamura",
+    "status": "Занято",
+    "x": -232.7579,
+    "y": 2807.55,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 579,
     "server_id": 5,
     "type": "house",
@@ -9003,8 +9027,8 @@
     "id": 752,
     "server_id": 5,
     "type": "house",
-    "name": "кашу кушай, папу слушай",
-    "owner": "Asenktertu_Almsee",
+    "name": "Дом",
+    "owner": "Egor_Zapasikov",
     "status": "Занято",
     "x": -2641.07,
     "y": 935.7189,
@@ -12300,6 +12324,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1030,
+    "server_id": 5,
+    "type": "house",
+    "name": "прокачен шкаф за аз",
+    "owner": "Hiro_Parks",
+    "status": "Занято",
+    "x": -2872.28,
+    "y": 697.359,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1031,
     "server_id": 5,
     "type": "house",
@@ -12536,18 +12572,6 @@
     "status": "Занято",
     "x": -2789.17,
     "y": -181.2189,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1051,
-    "server_id": 5,
-    "type": "house",
-    "name": "подвальчик от бони",
-    "owner": "Boney_Red",
-    "status": "Занято",
-    "x": -2790.47,
-    "y": -168.281,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15244,7 +15268,7 @@
     "server_id": 5,
     "type": "house",
     "name": "Дом Ananasika Ебать",
-    "owner": "Kosmos_Lucky",
+    "owner": "Night_Sosiska",
     "status": "Занято",
     "x": -2438.22,
     "y": 1141.01,
@@ -17140,7 +17164,7 @@
     "server_id": 5,
     "type": "house",
     "name": "Обитель Третья",
-    "owner": "Remus_Rookwood",
+    "owner": "Barry_Desouza",
     "status": "Занято",
     "x": 2690.54,
     "y": -1200.02,
@@ -23940,6 +23964,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 2004,
+    "server_id": 5,
+    "type": "house",
+    "name": "Washington",
+    "owner": "Magnus_Washington",
+    "status": "Занято",
+    "x": 2613.64,
+    "y": 2062.77,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 2006,
     "server_id": 5,
     "type": "house",
@@ -24391,18 +24427,6 @@
     "owner": "Bishop_SaintLouis",
     "status": "Занято",
     "x": 2556.39,
-    "y": 2203.05,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 2044,
-    "server_id": 5,
-    "type": "house",
-    "name": "Майнинг Ферма",
-    "owner": "Alberto_Ricci",
-    "status": "Занято",
-    "x": 2565.74,
     "y": 2203.05,
     "price": 0,
     "district": "Сан-Андреас"
@@ -24984,30 +25008,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 38,
-    "server_id": 5,
-    "type": "house",
-    "name": "Цивильный домик)",
-    "owner": "Государство",
-    "status": "Аукцион",
-    "x": 2387.86,
-    "y": -1328.4,
-    "price": 10000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 578,
-    "server_id": 5,
-    "type": "house",
-    "name": "Дача Кенчика",
-    "owner": "Ken_Nakamura",
-    "status": "Аукцион",
-    "x": -232.7579,
-    "y": 2807.55,
-    "price": 600000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 964,
     "server_id": 5,
     "type": "house",
@@ -25044,15 +25044,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1030,
+    "id": 1051,
     "server_id": 5,
     "type": "house",
-    "name": "прокачен шкаф за аз",
-    "owner": "Wonder_Full",
+    "name": "подвальчик от бони",
+    "owner": "Klansy_May",
     "status": "Аукцион",
-    "x": -2872.28,
-    "y": 697.359,
-    "price": 700000000,
+    "x": -2790.47,
+    "y": -168.281,
+    "price": 850500123,
     "district": "Сан-Андреас"
   },
   {
@@ -25064,7 +25064,7 @@
     "status": "Аукцион",
     "x": 1809.42,
     "y": -1299.39,
-    "price": 1200000000,
+    "price": 1000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25092,18 +25092,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 2004,
-    "server_id": 5,
-    "type": "house",
-    "name": "Domination Fam",
-    "owner": "Asenktertu_Almsee",
-    "status": "Аукцион",
-    "x": 2613.64,
-    "y": 2062.77,
-    "price": 300123123,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 2005,
     "server_id": 5,
     "type": "house",
@@ -25112,7 +25100,19 @@
     "status": "Аукцион",
     "x": 2613.64,
     "y": 2070.19,
-    "price": 1000000000,
+    "price": 1100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 2044,
+    "server_id": 5,
+    "type": "house",
+    "name": "Майнинг Ферма",
+    "owner": "Alberto_Ricci",
+    "status": "Аукцион",
+    "x": 2565.74,
+    "y": 2203.05,
+    "price": 450000000,
     "district": "Сан-Андреас"
   },
   {

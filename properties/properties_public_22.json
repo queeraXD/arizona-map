@@ -3951,7 +3951,7 @@
     "id": 329,
     "server_id": 22,
     "type": "house",
-    "name": "Курятник Лоуренса",
+    "name": "Revival Squad",
     "owner": "Lourens_Revival",
     "status": "Занято",
     "x": 309.5,
@@ -4932,18 +4932,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 411,
-    "server_id": 22,
-    "type": "house",
-    "name": "Треп Хата холастяков с 11",
-    "owner": "Akira_Death",
-    "status": "Занято",
-    "x": 1415.14,
-    "y": 324.105,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 412,
     "server_id": 22,
     "type": "house",
@@ -5740,7 +5728,7 @@
     "server_id": 22,
     "type": "house",
     "name": "НАБОР АРХ. ОДИН НЕ В МОНОПОИИ",
-    "owner": "Labubu_Owner",
+    "owner": "Andrey_Chikotilo",
     "status": "Занято",
     "x": 1698.24,
     "y": 155.5399,
@@ -6836,6 +6824,18 @@
     "status": "Занято",
     "x": 452.07,
     "y": 1246.99,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 570,
+    "server_id": 22,
+    "type": "house",
+    "name": "Pussi House",
+    "owner": "Mussi_Pussi",
+    "status": "Занято",
+    "x": 467.118,
+    "y": 1297.86,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11344,7 +11344,7 @@
     "server_id": 22,
     "type": "house",
     "name": "Crypto",
-    "owner": "Sos_Krutoy",
+    "owner": "Ice_Kennady",
     "status": "Занято",
     "x": -2239.15,
     "y": 943.854,
@@ -16056,6 +16056,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1340,
+    "server_id": 22,
+    "type": "house",
+    "name": "1340",
+    "owner": "Labubu_Owner",
+    "status": "Занято",
+    "x": 2469.18,
+    "y": -1278.3,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1341,
+    "server_id": 22,
+    "type": "house",
+    "name": "1341",
+    "owner": "Labubu_Owner",
+    "status": "Занято",
+    "x": 2470.37,
+    "y": -1295.48,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1342,
     "server_id": 22,
     "type": "house",
@@ -19560,6 +19584,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1634,
+    "server_id": 22,
+    "type": "house",
+    "name": "1634",
+    "owner": "Andrey_Chikotilo",
+    "status": "Занято",
+    "x": 2433.93,
+    "y": -1320.71,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1635,
     "server_id": 22,
     "type": "house",
@@ -21984,15 +22020,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 570,
+    "id": 411,
     "server_id": 22,
     "type": "house",
-    "name": "Pussi House",
-    "owner": "Mussi_Pussi",
+    "name": "Треп Хата холастяков с 11",
+    "owner": "Akira_Death",
     "status": "Аукцион",
-    "x": 467.118,
-    "y": 1297.86,
-    "price": 900000000,
+    "x": 1415.14,
+    "y": 324.105,
+    "price": 200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22004,55 +22040,19 @@
     "status": "Аукцион",
     "x": -2621.68,
     "y": 802.908,
-    "price": 1000123123,
+    "price": 600123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1340,
-    "server_id": 22,
-    "type": "house",
-    "name": "1340",
-    "owner": "Andrey_Chikotilo",
-    "status": "Аукцион",
-    "x": 2469.18,
-    "y": -1278.3,
-    "price": 1000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1341,
-    "server_id": 22,
-    "type": "house",
-    "name": "1341",
-    "owner": "Andrey_Chikotilo",
-    "status": "Аукцион",
-    "x": 2470.37,
-    "y": -1295.48,
-    "price": 1000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1634,
-    "server_id": 22,
-    "type": "house",
-    "name": "1634",
-    "owner": "Andrey_Chikotilo",
-    "status": "Аукцион",
-    "x": 2433.93,
-    "y": -1320.71,
-    "price": 800000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 203,
+    "id": 313,
     "server_id": 22,
     "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Hood_Richh",
+    "name": "Body Shop",
+    "owner": "Государство",
     "status": "Аукцион",
-    "x": 1433.75,
-    "y": -1739.79,
-    "price": 350000,
+    "x": 1332.48,
+    "y": -1120.468,
+    "price": 10000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25128,6 +25128,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 203,
+    "server_id": 22,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Hood_Richh",
+    "status": "Занято",
+    "x": 1433.75,
+    "y": -1739.79,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 204,
     "server_id": 22,
     "type": "business",
@@ -25844,18 +25856,6 @@
     "status": "Занято",
     "x": 641.4393,
     "y": -494.824,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 313,
-    "server_id": 22,
-    "type": "business",
-    "name": "Body Shop",
-    "owner": "Aint_Sober",
-    "status": "Занято",
-    "x": 1332.48,
-    "y": -1120.468,
     "price": 0,
     "district": "Сан-Андреас"
   },
