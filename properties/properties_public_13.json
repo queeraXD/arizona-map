@@ -1344,18 +1344,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 112,
-    "server_id": 13,
-    "type": "house",
-    "name": "Евген Гетто",
-    "owner": "Hattori_Vendigo",
-    "status": "Занято",
-    "x": 2241.99,
-    "y": -1882.29,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 113,
     "server_id": 13,
     "type": "house",
@@ -3584,18 +3572,6 @@
     "status": "Занято",
     "x": 2092.26,
     "y": -1067.44,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 299,
-    "server_id": 13,
-    "type": "house",
-    "name": "ГаражХ5лифт Улдушение Ремонт",
-    "owner": "Kedroviy_Oreh",
-    "status": "Занято",
-    "x": 2101.94,
-    "y": -1075.22,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6900,18 +6876,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 575,
-    "server_id": 13,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Timofey_Grou",
-    "status": "Занято",
-    "x": -155.673,
-    "y": 2758.71,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 576,
     "server_id": 13,
     "type": "house",
@@ -8532,18 +8496,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 711,
-    "server_id": 13,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Sugar_Rush",
-    "status": "Занято",
-    "x": 1607.08,
-    "y": 2679.27,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 712,
     "server_id": 13,
     "type": "house",
@@ -9244,7 +9196,7 @@
     "server_id": 13,
     "type": "house",
     "name": "Илья Галанте",
-    "owner": "Infection_Invisible",
+    "owner": "Deca_Melo",
     "status": "Занято",
     "x": -2594.19,
     "y": 785.1649,
@@ -9356,18 +9308,6 @@
     "status": "Занято",
     "x": -2568.95,
     "y": 794.1749,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 780,
-    "server_id": 13,
-    "type": "house",
-    "name": "sky",
-    "owner": "Kine_Wester",
-    "status": "Занято",
-    "x": -2541.29,
-    "y": 733.153,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20104,7 +20044,7 @@
     "server_id": 13,
     "type": "house",
     "name": "Дом",
-    "owner": "Keny_Berzloy",
+    "owner": "Badshah_Leciq",
     "status": "Занято",
     "x": 2006.88,
     "y": 2132.9,
@@ -20739,7 +20679,7 @@
     "id": 1729,
     "server_id": 13,
     "type": "house",
-    "name": "помойка",
+    "name": "Дом",
     "owner": "Victor_Forest",
     "status": "Занято",
     "x": 263.6849,
@@ -21956,18 +21896,6 @@
     "status": "Занято",
     "x": 1804.92,
     "y": 2834.83,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1832,
-    "server_id": 13,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Young_Scam",
-    "status": "Занято",
-    "x": 1803.39,
-    "y": 2855.49,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23280,27 +23208,87 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 112,
+    "server_id": 13,
+    "type": "house",
+    "name": "Евген Гетто",
+    "owner": "Hattori_Vendigo",
+    "status": "Аукцион",
+    "x": 2241.99,
+    "y": -1882.29,
+    "price": 650000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 299,
+    "server_id": 13,
+    "type": "house",
+    "name": "ГаражХ5лифт Улдушение Ремонт",
+    "owner": "Kedroviy_Oreh",
+    "status": "Аукцион",
+    "x": 2101.94,
+    "y": -1075.22,
+    "price": 350123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 575,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Timofey_Grou",
+    "status": "Аукцион",
+    "x": -155.673,
+    "y": 2758.71,
+    "price": 300000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 711,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Sugar_Rush",
+    "status": "Аукцион",
+    "x": 1607.08,
+    "y": 2679.27,
+    "price": 1200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 780,
+    "server_id": 13,
+    "type": "house",
+    "name": "sky",
+    "owner": "Obo_Nilson",
+    "status": "Аукцион",
+    "x": -2541.29,
+    "y": 733.153,
+    "price": 300123123,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1260,
     "server_id": 13,
     "type": "house",
     "name": "Дом",
-    "owner": "Roman_Xlebec",
+    "owner": "Alexander_Gang",
     "status": "Аукцион",
     "x": -2321.81,
     "y": 679.963,
-    "price": 275000000,
+    "price": 300000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 249,
+    "id": 1832,
     "server_id": 13,
-    "type": "business",
-    "name": "АЗС/Магазин механики",
-    "owner": "Roman_Xlebec",
+    "type": "house",
+    "name": "Дом",
+    "owner": "Young_Scam",
     "status": "Аукцион",
-    "x": 111.076,
-    "y": -1782.68,
-    "price": 7250000000,
+    "x": 1803.39,
+    "y": 2855.49,
+    "price": 400000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24704,6 +24692,18 @@
     "status": "Занято",
     "x": 2637.25,
     "y": 1129.68,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 249,
+    "server_id": 13,
+    "type": "business",
+    "name": "АЗС/Магазин механики",
+    "owner": "Roman_Xlebec",
+    "status": "Занято",
+    "x": 111.076,
+    "y": -1782.68,
     "price": 0,
     "district": "Сан-Андреас"
   },

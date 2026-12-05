@@ -544,7 +544,7 @@
     "server_id": 30,
     "type": "house",
     "name": "   ",
-    "owner": "naldon",
+    "owner": "Amato_Addams",
     "status": "Занято",
     "x": 2467.61,
     "y": -1200.41,
@@ -2636,6 +2636,18 @@
     "status": "Занято",
     "x": 785.828,
     "y": -828.3469,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 220,
+    "server_id": 30,
+    "type": "house",
+    "name": "pechenkin gang",
+    "owner": "Ilya_Pechenkin",
+    "status": "Занято",
+    "x": 808.908,
+    "y": -759.291,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -7344,6 +7356,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 613,
+    "server_id": 30,
+    "type": "house",
+    "name": "Home4",
+    "owner": "Azazel_First",
+    "status": "Занято",
+    "x": -881.6329,
+    "y": 1562.08,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 614,
     "server_id": 30,
     "type": "house",
@@ -8127,7 +8151,7 @@
     "id": 679,
     "server_id": 30,
     "type": "house",
-    "name": "Only",
+    "name": "Home3",
     "owner": "Azazel_First",
     "status": "Занято",
     "x": 986.426,
@@ -8559,7 +8583,7 @@
     "id": 715,
     "server_id": 30,
     "type": "house",
-    "name": "Home",
+    "name": "AzazelHome",
     "owner": "Azazel_First",
     "status": "Занято",
     "x": 1580.14,
@@ -10064,18 +10088,6 @@
     "status": "Занято",
     "x": -2188.13,
     "y": 1107.64,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 841,
-    "server_id": 30,
-    "type": "house",
-    "name": "AMURA",
-    "owner": "Eldos_Kazah",
-    "status": "Занято",
-    "x": -2208.08,
-    "y": 1108.05,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -16332,18 +16344,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1363,
-    "server_id": 30,
-    "type": "house",
-    "name": "Monopoly Trace 1 (Тавер)",
-    "owner": "Sambu_Cuper",
-    "status": "Занято",
-    "x": 1105.59,
-    "y": -1569.98,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1364,
     "server_id": 30,
     "type": "house",
@@ -18939,7 +18939,7 @@
     "id": 1580,
     "server_id": 30,
     "type": "house",
-    "name": "Подселяю 1кк час",
+    "name": "Память о Кирилле",
     "owner": "Gast_Webster",
     "status": "Занято",
     "x": -2843.69,
@@ -19819,18 +19819,6 @@
     "owner": "Matthew_Fox",
     "status": "Занято",
     "x": 2473.24,
-    "y": -1366.2,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1658,
-    "server_id": 30,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Artem_Evgenovich",
-    "status": "Занято",
-    "x": 2476.37,
     "y": -1366.2,
     "price": 0,
     "district": "Сан-Андреас"
@@ -21564,18 +21552,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1809,
-    "server_id": 30,
-    "type": "house",
-    "name": "[$] Emberheart Empire [$]",
-    "owner": "Jallif_Murdercrips",
-    "status": "Занято",
-    "x": 2610.33,
-    "y": 2142.27,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1810,
     "server_id": 30,
     "type": "house",
@@ -22728,27 +22704,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 220,
+    "id": 841,
     "server_id": 30,
     "type": "house",
-    "name": "<3Molodoy<3",
-    "owner": "Molodoy_Ronin",
+    "name": "AMURA",
+    "owner": "Государство",
     "status": "Аукцион",
-    "x": 808.908,
-    "y": -759.291,
-    "price": 7000000000,
+    "x": -2208.08,
+    "y": 1108.05,
+    "price": 10000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 613,
+    "id": 1363,
     "server_id": 30,
     "type": "house",
-    "name": "kaenjil :D",
-    "owner": "James_Joyce",
+    "name": "Monopoly Trace 1 (Тавер)",
+    "owner": "Sambu_Cuper",
     "status": "Аукцион",
-    "x": -881.6329,
-    "y": 1562.08,
-    "price": 1000000000,
+    "x": 1105.59,
+    "y": -1569.98,
+    "price": 3000123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1658,
+    "server_id": 30,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Artem_Evgenovich",
+    "status": "Аукцион",
+    "x": 2476.37,
+    "y": -1366.2,
+    "price": 1500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1809,
+    "server_id": 30,
+    "type": "house",
+    "name": "[$] Emberheart Empire [$]",
+    "owner": "Государство",
+    "status": "Аукцион",
+    "x": 2610.33,
+    "y": 2142.27,
+    "price": 10000000,
     "district": "Сан-Андреас"
   },
   {
