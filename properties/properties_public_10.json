@@ -7228,7 +7228,7 @@
     "server_id": 10,
     "type": "house",
     "name": "Жилье Булавки",
-    "owner": "NeBulava_Chuma",
+    "owner": "Bulava_Chuma",
     "status": "Занято",
     "x": -1532.87,
     "y": 2656.68,
@@ -11480,6 +11480,18 @@
     "status": "Занято",
     "x": -2229.52,
     "y": 934.32,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 959,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Otorvalo_Nogu",
+    "status": "Занято",
+    "x": -2158.75,
+    "y": 786.197,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -16896,6 +16908,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1411,
+    "server_id": 10,
+    "type": "house",
+    "name": "Pes fam",
+    "owner": "Matteo_Shard",
+    "status": "Занято",
+    "x": 1618.7,
+    "y": 2610.03,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1412,
     "server_id": 10,
     "type": "house",
@@ -18496,7 +18520,7 @@
     "server_id": 10,
     "type": "house",
     "name": "трэп хата",
-    "owner": "3axap",
+    "owner": "Otorvalo_Nogu",
     "status": "Занято",
     "x": -2238.31,
     "y": 1117.49,
@@ -23292,18 +23316,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 959,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": -2158.75,
-    "y": 786.197,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 778,
     "server_id": 10,
     "type": "house",
@@ -23313,18 +23325,6 @@
     "x": -2550.67,
     "y": 794.174,
     "price": 10000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1411,
-    "server_id": 10,
-    "type": "house",
-    "name": "Pes fam",
-    "owner": "Vlad_Lovec",
-    "status": "Аукцион",
-    "x": 1618.7,
-    "y": 2610.03,
-    "price": 100000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23349,18 +23349,6 @@
     "x": 2629.61,
     "y": 2029.23,
     "price": 10000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 96,
-    "server_id": 10,
-    "type": "business",
-    "name": "Магазин аксессуаров",
-    "owner": "Looksmaxxer_Dima",
-    "status": "Аукцион",
-    "x": 2131.88,
-    "y": -1151.32,
-    "price": 420000,
     "district": "Сан-Андреас"
   },
   {
@@ -25700,6 +25688,18 @@
     "status": "Занято",
     "x": 1833.77,
     "y": -1843.24,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 96,
+    "server_id": 10,
+    "type": "business",
+    "name": "Магазин аксессуаров",
+    "owner": "Looksmaxxer_Dima",
+    "status": "Занято",
+    "x": 2131.88,
+    "y": -1151.32,
     "price": 0,
     "district": "Сан-Андреас"
   },

@@ -1500,6 +1500,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 125,
+    "server_id": 14,
+    "type": "house",
+    "name": "Дача Катчера",
+    "owner": "Catcher_Tatsuki",
+    "status": "Занято",
+    "x": 1851.87,
+    "y": -2135.13,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 126,
     "server_id": 14,
     "type": "house",
@@ -1668,18 +1680,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 140,
-    "server_id": 14,
-    "type": "house",
-    "name": "Дом Жонсона ",
-    "owner": "Jin_Tonik",
-    "status": "Занято",
-    "x": 1674.01,
-    "y": -2122.19,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 141,
     "server_id": 14,
     "type": "house",
@@ -1700,18 +1700,6 @@
     "status": "Занято",
     "x": 1326.27,
     "y": -1090.67,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 143,
-    "server_id": 14,
-    "type": "house",
-    "name": "инта гринча, покупайте",
-    "owner": "Jin_Tonik",
-    "status": "Занято",
-    "x": 1326.18,
-    "y": -1067.59,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6636,18 +6624,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 554,
-    "server_id": 14,
-    "type": "house",
-    "name": "Домик Андрея",
-    "owner": "Andrey_Mat",
-    "status": "Занято",
-    "x": 352.9729,
-    "y": 1099.58,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 555,
     "server_id": 14,
     "type": "house",
@@ -9476,6 +9452,18 @@
     "status": "Занято",
     "x": -2583.75,
     "y": 896.255,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 791,
+    "server_id": 14,
+    "type": "house",
+    "name": "FullHouse",
+    "owner": "Alex_Freegamer",
+    "status": "Занято",
+    "x": -2566.54,
+    "y": 896.6409,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23664,27 +23652,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 125,
+    "id": 140,
     "server_id": 14,
     "type": "house",
-    "name": "Дача Катчера",
-    "owner": "Catcher_Tatsuki",
+    "name": "Дом Жонсона ",
+    "owner": "Jin_Tonik",
     "status": "Аукцион",
-    "x": 1851.87,
-    "y": -2135.13,
-    "price": 1800000000,
+    "x": 1674.01,
+    "y": -2122.19,
+    "price": 2200000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 791,
+    "id": 143,
     "server_id": 14,
     "type": "house",
-    "name": "FullHouse",
-    "owner": "Lunar_Client",
+    "name": "инта гринча, покупайте",
+    "owner": "Jin_Tonik",
     "status": "Аукцион",
-    "x": -2566.54,
-    "y": 896.6409,
-    "price": 400123123,
+    "x": 1326.18,
+    "y": -1067.59,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 554,
+    "server_id": 14,
+    "type": "house",
+    "name": "Домик Андрея",
+    "owner": "Andrey_Mat",
+    "status": "Аукцион",
+    "x": 352.9729,
+    "y": 1099.58,
+    "price": 700000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23692,11 +23692,23 @@
     "server_id": 14,
     "type": "house",
     "name": "ДОМ ДЛЯ БЛАТНЫХ",
-    "owner": "Vladislav_Morales",
+    "owner": "Tro_Pic",
     "status": "Аукцион",
     "x": 2476.43,
     "y": -1383.37,
-    "price": 150000000,
+    "price": 300123000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 83,
+    "server_id": 14,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Kedroviy_Oreh",
+    "status": "Аукцион",
+    "x": 1872.26,
+    "y": 2071.74,
+    "price": 8123123123,
     "district": "Сан-Андреас"
   },
   {
@@ -25448,18 +25460,6 @@
     "status": "Занято",
     "x": 1879.19,
     "y": 2339.5,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 83,
-    "server_id": 14,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Kedroviy_Oreh",
-    "status": "Занято",
-    "x": 1872.26,
-    "y": 2071.74,
     "price": 0,
     "district": "Сан-Андреас"
   },
