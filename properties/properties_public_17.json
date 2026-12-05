@@ -3352,7 +3352,7 @@
     "server_id": 17,
     "type": "house",
     "name": "Дом",
-    "owner": "Lirika_Grigoryan",
+    "owner": "Ikkaku_Madarame",
     "status": "Занято",
     "x": 2194.16,
     "y": -1000.94,
@@ -4827,7 +4827,7 @@
     "id": 402,
     "server_id": 17,
     "type": "house",
-    "name": "Домик с любовью <3",
+    "name": "Автогонки",
     "owner": "Jackson_Sparks",
     "status": "Занято",
     "x": 2448.44,
@@ -9708,6 +9708,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 809,
+    "server_id": 17,
+    "type": "house",
+    "name": "tik tok spuxx samp",
+    "owner": "Kevin_Scramleto",
+    "status": "Занято",
+    "x": -2720.98,
+    "y": -120.787,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 810,
     "server_id": 17,
     "type": "house",
@@ -12456,18 +12468,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1039,
-    "server_id": 17,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Kigo_Hozyainov",
-    "status": "Занято",
-    "x": -1732.18,
-    "y": 1114.92,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1040,
     "server_id": 17,
     "type": "house",
@@ -12620,6 +12620,18 @@
     "status": "Занято",
     "x": -2793.14,
     "y": -127.049,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1053,
+    "server_id": 17,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Ikkaku_Madarame",
+    "status": "Занято",
+    "x": -1930.04,
+    "y": 1190.53,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15219,7 +15231,7 @@
     "id": 1271,
     "server_id": 17,
     "type": "house",
-    "name": "Ритуля <3",
+    "name": "Автогонки",
     "owner": "Jackson_Sparks",
     "status": "Занято",
     "x": -2477.21,
@@ -19276,7 +19288,7 @@
     "server_id": 17,
     "type": "house",
     "name": "Дом",
-    "owner": "Aranc_Qez",
+    "owner": "Jackson_Sparks",
     "status": "Занято",
     "x": 2357.05,
     "y": 1021.74,
@@ -21060,18 +21072,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1763,
-    "server_id": 17,
-    "type": "house",
-    "name": "Цирковой купол",
-    "owner": "Angelic_Patience",
-    "status": "Занято",
-    "x": 857.466,
-    "y": -978.8699,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1764,
     "server_id": 17,
     "type": "house",
@@ -21116,18 +21116,6 @@
     "status": "Занято",
     "x": 154.1269,
     "y": -1946.62,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1768,
-    "server_id": 17,
-    "type": "house",
-    "name": "Цирковой купол",
-    "owner": "Angelic_Patience",
-    "status": "Занято",
-    "x": 738.971,
-    "y": -1418.51,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21356,6 +21344,18 @@
     "status": "Занято",
     "x": 1754.49,
     "y": 2736.01,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1788,
+    "server_id": 17,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Elliss_Gremury",
+    "status": "Занято",
+    "x": 1751.44,
+    "y": 2747.34,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22428,27 +22428,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 809,
-    "server_id": 17,
-    "type": "house",
-    "name": "tik tok spuxx samp",
-    "owner": "Lirika_Grigoryan",
-    "status": "Аукцион",
-    "x": -2720.98,
-    "y": -120.787,
-    "price": 200000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1053,
+    "id": 1039,
     "server_id": 17,
     "type": "house",
     "name": "Дом",
-    "owner": "Lirika_Grigoryan",
+    "owner": "Kigo_Hozyainov",
     "status": "Аукцион",
-    "x": -1930.04,
-    "y": 1190.53,
-    "price": 300000000,
+    "x": -1732.18,
+    "y": 1114.92,
+    "price": 150000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22464,15 +22452,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1788,
+    "id": 1763,
     "server_id": 17,
     "type": "house",
-    "name": "Дом",
-    "owner": "Elliss_Gremury",
+    "name": "Цирковой купол",
+    "owner": "Angelic_Patience",
     "status": "Аукцион",
-    "x": 1751.44,
-    "y": 2747.34,
-    "price": 200000000,
+    "x": 857.466,
+    "y": -978.8699,
+    "price": 3000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1768,
+    "server_id": 17,
+    "type": "house",
+    "name": "Цирковой купол",
+    "owner": "Angelic_Patience",
+    "status": "Аукцион",
+    "x": 738.971,
+    "y": -1418.51,
+    "price": 5000000000,
     "district": "Сан-Андреас"
   },
   {
