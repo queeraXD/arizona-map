@@ -3264,18 +3264,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 272,
-    "server_id": 8,
-    "type": "house",
-    "name": "Промышленник Wellerman.",
-    "owner": "Skott_Wio",
-    "status": "Занято",
-    "x": 2626.19,
-    "y": -1098.72,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 273,
     "server_id": 8,
     "type": "house",
@@ -11688,18 +11676,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 975,
-    "server_id": 8,
-    "type": "house",
-    "name": "TITOVSKIY | EMPIRE 73 RUS 3/5",
-    "owner": "Bigg_Bratok",
-    "status": "Занято",
-    "x": -2464.03,
-    "y": 2486.08,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 976,
     "server_id": 8,
     "type": "house",
@@ -15076,7 +15052,7 @@
     "server_id": 8,
     "type": "house",
     "name": "Хатка",
-    "owner": "William_Loper",
+    "owner": "TulchKyba_Savchenko",
     "status": "Занято",
     "x": -2872.46,
     "y": 697.51,
@@ -25776,6 +25752,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 272,
+    "server_id": 8,
+    "type": "house",
+    "name": "Промышленник Wellerman.",
+    "owner": "Skott_Wio",
+    "status": "Аукцион",
+    "x": 2626.19,
+    "y": -1098.72,
+    "price": 350000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 975,
+    "server_id": 8,
+    "type": "house",
+    "name": "TITOVSKIY | EMPIRE 73 RUS 3/5",
+    "owner": "Bigg_Bratok",
+    "status": "Аукцион",
+    "x": -2464.03,
+    "y": 2486.08,
+    "price": 350000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1342,
     "server_id": 8,
     "type": "house",
@@ -25784,31 +25784,7 @@
     "status": "Аукцион",
     "x": -2686.8,
     "y": 115.5299,
-    "price": 500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 184,
-    "server_id": 8,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Wayne_Lil",
-    "status": "Аукцион",
-    "x": 2351.41,
-    "y": 2405.59,
-    "price": 7000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 303,
-    "server_id": 8,
-    "type": "business",
-    "name": "Body Shop",
-    "owner": "Baira_Pernul",
-    "status": "Аукцион",
-    "x": -833.1396,
-    "y": 1622.985,
-    "price": 200000,
+    "price": 400000000,
     "district": "Сан-Андреас"
   },
   {
@@ -28656,6 +28632,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 184,
+    "server_id": 8,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Wayne_Lil",
+    "status": "Занято",
+    "x": 2351.41,
+    "y": 2405.59,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 185,
     "server_id": 8,
     "type": "business",
@@ -29480,6 +29468,18 @@
     "status": "Занято",
     "x": 156.6065,
     "y": 1149.47,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 303,
+    "server_id": 8,
+    "type": "business",
+    "name": "Body Shop",
+    "owner": "Baira_Pernul",
+    "status": "Занято",
+    "x": -833.1396,
+    "y": 1622.985,
     "price": 0,
     "district": "Сан-Андреас"
   },

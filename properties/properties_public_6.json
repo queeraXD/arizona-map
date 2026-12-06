@@ -11160,6 +11160,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 930,
+    "server_id": 6,
+    "type": "house",
+    "name": "Diego_House",
+    "owner": "Melvin_Popov",
+    "status": "Занято",
+    "x": -2186.98,
+    "y": 820.6229,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 931,
     "server_id": 6,
     "type": "house",
@@ -11559,7 +11571,7 @@
     "id": 964,
     "server_id": 6,
     "type": "house",
-    "name": "Zazu Майнинг (строиться подвал)",
+    "name": "Zazu Майнинг (фулл)",
     "owner": "Zazu_Pazle",
     "status": "Занято",
     "x": -2223.85,
@@ -12240,6 +12252,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1021,
+    "server_id": 6,
+    "type": "house",
+    "name": "Zazu Майнинг (нет подавала)",
+    "owner": "Zazu_Pazle",
+    "status": "Занято",
+    "x": -2351.16,
+    "y": 1299.53,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1022,
     "server_id": 6,
     "type": "house",
@@ -12536,18 +12560,6 @@
     "status": "Занято",
     "x": -1955.34,
     "y": 1272.99,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1047,
-    "server_id": 6,
-    "type": "house",
-    "name": "Guerra",
-    "owner": "Ded_Nightfall",
-    "status": "Занято",
-    "x": -1970.34,
-    "y": 1272.98,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14412,6 +14424,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1203,
+    "server_id": 6,
+    "type": "house",
+    "name": "Zazu Майнинг (нет подавала)",
+    "owner": "Zazu_Pazle",
+    "status": "Занято",
+    "x": -2590.53,
+    "y": -158.498,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1204,
     "server_id": 6,
     "type": "house",
@@ -14919,7 +14943,7 @@
     "id": 1246,
     "server_id": 6,
     "type": "house",
-    "name": "Zazu Майнинг (пустой)",
+    "name": "Zazu Майнинг (фулл)",
     "owner": "Zazu_Pazle",
     "status": "Занято",
     "x": -2477.25,
@@ -24492,51 +24516,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 930,
+    "id": 1047,
     "server_id": 6,
     "type": "house",
-    "name": "Diego_House",
-    "owner": "Eda_Pass",
+    "name": "Guerra",
+    "owner": "Ded_Nightfall",
     "status": "Аукцион",
-    "x": -2186.98,
-    "y": 820.6229,
-    "price": 100123213,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1021,
-    "server_id": 6,
-    "type": "house",
-    "name": "майнинг 1",
-    "owner": "Reptilian_Club",
-    "status": "Аукцион",
-    "x": -2351.16,
-    "y": 1299.53,
-    "price": 200000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1203,
-    "server_id": 6,
-    "type": "house",
-    "name": "SaitoQQ",
-    "owner": "Sergo_Tohok",
-    "status": "Аукцион",
-    "x": -2590.53,
-    "y": -158.498,
-    "price": 1000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 122,
-    "server_id": 6,
-    "type": "business",
-    "name": "Аренда транспорта",
-    "owner": "Icegergert_Siemens",
-    "status": "Аукцион",
-    "x": -1967.24,
-    "y": 296.392,
-    "price": 1100000,
+    "x": -1970.34,
+    "y": 1272.98,
+    "price": 700000000,
     "district": "Сан-Андреас"
   },
   {
@@ -26780,6 +26768,18 @@
     "status": "Занято",
     "x": -19.209,
     "y": 1175.23,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 122,
+    "server_id": 6,
+    "type": "business",
+    "name": "Аренда транспорта",
+    "owner": "Icegergert_Siemens",
+    "status": "Занято",
+    "x": -1967.24,
+    "y": 296.392,
     "price": 0,
     "district": "Сан-Андреас"
   },

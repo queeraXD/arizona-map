@@ -8520,18 +8520,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 710,
-    "server_id": 18,
-    "type": "house",
-    "name": "Коттедж Казань",
-    "owner": "Dania_Delamor",
-    "status": "Занято",
-    "x": 1610.94,
-    "y": 2648.2,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 711,
     "server_id": 18,
     "type": "house",
@@ -10604,30 +10592,6 @@
     "status": "Занято",
     "x": -2076.27,
     "y": -2312.41,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 885,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Asvad_Gasparov",
-    "status": "Занято",
-    "x": -2238.8,
-    "y": -2424.21,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 886,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Asvad_Gasparov",
-    "status": "Занято",
-    "x": -2214.31,
-    "y": -2451.65,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14600,18 +14564,6 @@
     "status": "Занято",
     "x": -2840.23,
     "y": 884.5809,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1218,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Asvad_Gasparov",
-    "status": "Занято",
-    "x": -2843.22,
-    "y": 904.4119,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18864,6 +18816,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1573,
+    "server_id": 18,
+    "type": "house",
+    "name": "Shaw Empire",
+    "owner": "Conor_Shaw",
+    "status": "Занято",
+    "x": 2751.5,
+    "y": -1936.37,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1574,
     "server_id": 18,
     "type": "house",
@@ -22200,15 +22164,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1573,
+    "id": 885,
     "server_id": 18,
     "type": "house",
-    "name": "Shaw Empire",
-    "owner": "Conor_Shaw",
+    "name": "Дом",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -2238.8,
+    "y": -2424.21,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 886,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -2214.31,
+    "y": -2451.65,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1218,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -2843.22,
+    "y": 904.4119,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 710,
+    "server_id": 18,
+    "type": "house",
+    "name": "Коттедж Казань",
+    "owner": "Dania_Delamor",
     "status": "Аукцион",
-    "x": 2751.5,
-    "y": -1936.37,
-    "price": 5000000000,
+    "x": 1610.94,
+    "y": 2648.2,
+    "price": 3500000000,
     "district": "Сан-Андреас"
   },
   {
