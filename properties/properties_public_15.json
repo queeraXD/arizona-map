@@ -6024,6 +6024,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 502,
+    "server_id": 15,
+    "type": "house",
+    "name": "Juanside Family ",
+    "owner": "David_Robers",
+    "status": "Занято",
+    "x": 1364.3,
+    "y": 1931.64,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 503,
     "server_id": 15,
     "type": "house",
@@ -6932,18 +6944,6 @@
     "status": "Занято",
     "x": -232.7579,
     "y": 2807.55,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 579,
-    "server_id": 15,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Morty_Smid",
-    "status": "Занято",
-    "x": -2240.52,
-    "y": 786.0869,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -8752,7 +8752,7 @@
     "server_id": 15,
     "type": "house",
     "name": "Koresh Sqwad",
-    "owner": "Laer_Red",
+    "owner": "Hanoyama_Traore",
     "status": "Занято",
     "x": 1618.29,
     "y": 2801.71,
@@ -8764,7 +8764,7 @@
     "server_id": 15,
     "type": "house",
     "name": "макима 3",
-    "owner": "Laer_Red",
+    "owner": "Alexander_Extreme",
     "status": "Занято",
     "x": 1588.46,
     "y": 2797.61,
@@ -11487,7 +11487,7 @@
     "id": 959,
     "server_id": 15,
     "type": "house",
-    "name": "Хата Пингвинов",
+    "name": "Майнинг 10 лв",
     "owner": "Pharaoh_McCloud",
     "status": "Занято",
     "x": -2158.75,
@@ -15780,18 +15780,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1317,
-    "server_id": 15,
-    "type": "house",
-    "name": "Rakuzan",
-    "owner": "Cruel_Rakuzan",
-    "status": "Занято",
-    "x": 1105.59,
-    "y": -1562.68,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1318,
     "server_id": 15,
     "type": "house",
@@ -17320,7 +17308,7 @@
     "server_id": 15,
     "type": "house",
     "name": "дом KENDO ",
-    "owner": "Kendo_Risson",
+    "owner": "Iflexick_Doc",
     "status": "Занято",
     "x": 161.5729,
     "y": -1455.81,
@@ -21312,15 +21300,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 502,
+    "id": 579,
     "server_id": 15,
     "type": "house",
-    "name": "wasap",
-    "owner": "Martino_Coda",
+    "name": "Дом",
+    "owner": "Iflexick_Doc",
     "status": "Аукцион",
-    "x": 1364.3,
-    "y": 1931.64,
-    "price": 300000000,
+    "x": -2240.52,
+    "y": 786.0869,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1317,
+    "server_id": 15,
+    "type": "house",
+    "name": "Rakuzan",
+    "owner": "Cruel_Rakuzan",
+    "status": "Аукцион",
+    "x": 1105.59,
+    "y": -1562.68,
+    "price": 150123,
     "district": "Сан-Андреас"
   },
   {

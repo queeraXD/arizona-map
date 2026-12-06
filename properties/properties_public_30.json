@@ -648,18 +648,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 54,
-    "server_id": 30,
-    "type": "house",
-    "name": "Антимонополия Конин-0",
-    "owner": "Techno_Music",
-    "status": "Занято",
-    "x": 2152.22,
-    "y": -1446.34,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 55,
     "server_id": 30,
     "type": "house",
@@ -680,18 +668,6 @@
     "status": "Занято",
     "x": 2150.71,
     "y": -1419.14,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 57,
-    "server_id": 30,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Medya_Supra",
-    "status": "Занято",
-    "x": 2151.18,
-    "y": -1400.69,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6504,18 +6480,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 542,
-    "server_id": 30,
-    "type": "house",
-    "name": "домик",
-    "owner": "Jamal_Saidaev",
-    "status": "Занято",
-    "x": 1969.7,
-    "y": 2663.35,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 543,
     "server_id": 30,
     "type": "house",
@@ -11452,7 +11416,7 @@
     "server_id": 30,
     "type": "house",
     "name": "Шалаш танкограда",
-    "owner": "Takeru_Segawa",
+    "owner": "Danil_Drova",
     "status": "Занято",
     "x": -2159.6,
     "y": 946.984,
@@ -19836,18 +19800,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1658,
-    "server_id": 30,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Artem_Evgenovich",
-    "status": "Занято",
-    "x": 2476.37,
-    "y": -1366.2,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1659,
     "server_id": 30,
     "type": "house",
@@ -21720,18 +21672,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1822,
-    "server_id": 30,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Kasha_Lot",
-    "status": "Занято",
-    "x": 2572.22,
-    "y": 2213.07,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1823,
     "server_id": 30,
     "type": "house",
@@ -22740,6 +22680,42 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 54,
+    "server_id": 30,
+    "type": "house",
+    "name": "Антимонополия Конин-0",
+    "owner": "Techno_Music",
+    "status": "Аукцион",
+    "x": 2152.22,
+    "y": -1446.34,
+    "price": 1500123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 57,
+    "server_id": 30,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Medya_Supra",
+    "status": "Аукцион",
+    "x": 2151.18,
+    "y": -1400.69,
+    "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 542,
+    "server_id": 30,
+    "type": "house",
+    "name": "домик",
+    "owner": "Jamal_Saidaev",
+    "status": "Аукцион",
+    "x": 1969.7,
+    "y": 2663.35,
+    "price": 1500000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 841,
     "server_id": 30,
     "type": "house",
@@ -22752,6 +22728,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1658,
+    "server_id": 30,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Artem_Evgenovich",
+    "status": "Аукцион",
+    "x": 2476.37,
+    "y": -1366.2,
+    "price": 1000000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1809,
     "server_id": 30,
     "type": "house",
@@ -22761,6 +22749,18 @@
     "x": 2610.33,
     "y": 2142.27,
     "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1822,
+    "server_id": 30,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Kasha_Lot",
+    "status": "Аукцион",
+    "x": 2572.22,
+    "y": 2213.07,
+    "price": 888888888,
     "district": "Сан-Андреас"
   },
   {
