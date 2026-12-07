@@ -4416,18 +4416,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 368,
-    "server_id": 4,
-    "type": "house",
-    "name": "zzz",
-    "owner": "Zaza_Cult",
-    "status": "Занято",
-    "x": 1187.44,
-    "y": -1260.88,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 369,
     "server_id": 4,
     "type": "house",
@@ -4520,18 +4508,6 @@
     "status": "Занято",
     "x": 2236.42,
     "y": 167.7779,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 377,
-    "server_id": 4,
-    "type": "house",
-    "name": "Продается Дом",
-    "owner": "Doctor_Infernales",
-    "status": "Занято",
-    "x": 2258.04,
-    "y": 167.8099,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6800,6 +6776,18 @@
     "status": "Занято",
     "x": 232.205,
     "y": 1151.6,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 567,
+    "server_id": 4,
+    "type": "house",
+    "name": "Pride Empire ",
+    "owner": "Orpheus_Romanov",
+    "status": "Занято",
+    "x": 386.686,
+    "y": 1272.14,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15948,18 +15936,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1332,
-    "server_id": 4,
-    "type": "house",
-    "name": "Депозит Алекс Баринов",
-    "owner": "Augustina_Darkside",
-    "status": "Занято",
-    "x": 2652.53,
-    "y": 713.3179,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1333,
     "server_id": 4,
     "type": "house",
@@ -16263,8 +16239,8 @@
     "id": 1358,
     "server_id": 4,
     "type": "house",
-    "name": "Продается дом",
-    "owner": "Doctor_Infernales",
+    "name": "Medusa Squad",
+    "owner": "Augustina_Darkside",
     "status": "Занято",
     "x": 2285.88,
     "y": 161.7709,
@@ -16364,6 +16340,18 @@
     "status": "Занято",
     "x": 1408.28,
     "y": 1996.36,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1367,
+    "server_id": 4,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Orochimaru_Uchiha",
+    "status": "Занято",
+    "x": 1408.24,
+    "y": 2003.91,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -17228,6 +17216,18 @@
     "status": "Занято",
     "x": 2066.96,
     "y": -1562.18,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1440,
+    "server_id": 4,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Lucien_Eanes",
+    "status": "Занято",
+    "x": 2066.8,
+    "y": -1554.09,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25212,15 +25212,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 567,
+    "id": 368,
     "server_id": 4,
     "type": "house",
-    "name": "Даттуевы House",
-    "owner": "martinerose",
+    "name": "zzz",
+    "owner": "Zaza_Cult",
     "status": "Аукцион",
-    "x": 386.686,
-    "y": 1272.14,
-    "price": 300000000,
+    "x": 1187.44,
+    "y": -1260.88,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 377,
+    "server_id": 4,
+    "type": "house",
+    "name": "Продается Дом",
+    "owner": "Doctor_Infernales",
+    "status": "Аукцион",
+    "x": 2258.04,
+    "y": 167.8099,
+    "price": 6000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25236,27 +25248,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1367,
+    "id": 1332,
     "server_id": 4,
     "type": "house",
     "name": "Дом",
-    "owner": "Orochimaru_Uchiha",
+    "owner": "Doctor_Infernales",
     "status": "Аукцион",
-    "x": 1408.24,
-    "y": 2003.91,
-    "price": 350000000,
+    "x": 2652.53,
+    "y": 713.3179,
+    "price": 300000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1440,
+    "id": 342,
     "server_id": 4,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Lucien_Eanes",
+    "type": "business",
+    "name": "Нефтевышка",
+    "owner": "[18]Absense_Mind",
     "status": "Аукцион",
-    "x": 2066.8,
-    "y": -1554.09,
-    "price": 200000000,
+    "x": 353.425,
+    "y": 1314.14,
+    "price": 1000000,
     "district": "Сан-Андреас"
   },
   {
@@ -28924,7 +28936,7 @@
     "server_id": 4,
     "type": "business",
     "name": "Лотерейная",
-    "owner": "[09]Fly_Ing",
+    "owner": "Jonik_Carmone",
     "status": "Занято",
     "x": 1288.7,
     "y": 271.232,
@@ -29345,18 +29357,6 @@
     "type": "business",
     "name": "Нефтевышка",
     "owner": "Vadim_Richmond",
-    "status": "Занято",
-    "x": 353.425,
-    "y": 1314.14,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 342,
-    "server_id": 4,
-    "type": "business",
-    "name": "Нефтевышка",
-    "owner": "[18]Absense_Mind",
     "status": "Занято",
     "x": 353.425,
     "y": 1314.14,

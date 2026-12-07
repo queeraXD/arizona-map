@@ -6060,6 +6060,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 505,
+    "server_id": 1,
+    "type": "house",
+    "name": "деп условия",
+    "owner": "Vitalya_Bunker",
+    "status": "Занято",
+    "x": 1364.25,
+    "y": 1969.15,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 506,
     "server_id": 1,
     "type": "house",
@@ -6488,18 +6500,6 @@
     "status": "Занято",
     "x": 1518.73,
     "y": -92.9521,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 542,
-    "server_id": 1,
-    "type": "house",
-    "name": "Пещерка MyHomeRP",
-    "owner": "Inj_Ury",
-    "status": "Занято",
-    "x": 1969.7,
-    "y": 2663.35,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -7340,18 +7340,6 @@
     "status": "Занято",
     "x": -830.166,
     "y": 1589.46,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 613,
-    "server_id": 1,
-    "type": "house",
-    "name": "pes family",
-    "owner": "Inj_Ury",
-    "status": "Занято",
-    "x": -881.6329,
-    "y": 1562.08,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -13032,18 +13020,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1088,
-    "server_id": 1,
-    "type": "house",
-    "name": "pes family",
-    "owner": "Inj_Ury",
-    "status": "Занято",
-    "x": -2590.84,
-    "y": -95.8955,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1089,
     "server_id": 1,
     "type": "house",
@@ -16359,8 +16335,8 @@
     "id": 1365,
     "server_id": 1,
     "type": "house",
-    "name": "Под Майнинг Ферму",
-    "owner": "Sega_XxL",
+    "name": "control.",
+    "owner": "Rennes_Capri",
     "status": "Занято",
     "x": 2068.14,
     "y": -1588.84,
@@ -23364,18 +23340,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1951,
-    "server_id": 1,
-    "type": "house",
-    "name": "Sega_XxL (TikTok)",
-    "owner": "Sega_XxL",
-    "status": "Занято",
-    "x": 2620.35,
-    "y": 2130.28,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1952,
     "server_id": 1,
     "type": "house",
@@ -24156,15 +24120,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 505,
+    "id": 542,
     "server_id": 1,
     "type": "house",
-    "name": "деп условия",
-    "owner": "Cedy_Morris",
+    "name": "pes family",
+    "owner": "Inj_Ury",
     "status": "Аукцион",
-    "x": 1364.25,
-    "y": 1969.15,
-    "price": 1990000000,
+    "x": 1969.7,
+    "y": 2663.35,
+    "price": 2500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 613,
+    "server_id": 1,
+    "type": "house",
+    "name": "pes family",
+    "owner": "Inj_Ury",
+    "status": "Аукцион",
+    "x": -881.6329,
+    "y": 1562.08,
+    "price": 1700000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1088,
+    "server_id": 1,
+    "type": "house",
+    "name": "pes family",
+    "owner": "Inj_Ury",
+    "status": "Аукцион",
+    "x": -2590.84,
+    "y": -95.8955,
+    "price": 1900000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1951,
+    "server_id": 1,
+    "type": "house",
+    "name": "Sega_XxL (TikTok)",
+    "owner": "Sega_XxL",
+    "status": "Аукцион",
+    "x": 2620.35,
+    "y": 2130.28,
+    "price": 2490000000,
     "district": "Сан-Андреас"
   },
   {

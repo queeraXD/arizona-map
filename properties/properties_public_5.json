@@ -12120,18 +12120,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1010,
-    "server_id": 5,
-    "type": "house",
-    "name": "фул",
-    "owner": "Wonder_Full",
-    "status": "Занято",
-    "x": -1728.19,
-    "y": 1138.95,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1011,
     "server_id": 5,
     "type": "house",
@@ -12164,18 +12152,6 @@
     "status": "Занято",
     "x": -1732.33,
     "y": 1115.53,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1014,
-    "server_id": 5,
-    "type": "house",
-    "name": "McDuck",
-    "owner": "Wonder_Full",
-    "status": "Занято",
-    "x": -2904.76,
-    "y": 1112.11,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25113,6 +25089,30 @@
     "x": 7.3323,
     "y": 1012.12,
     "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1010,
+    "server_id": 5,
+    "type": "house",
+    "name": "фул",
+    "owner": "Wonder_Full",
+    "status": "Аукцион",
+    "x": -1728.19,
+    "y": 1138.95,
+    "price": 750000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1014,
+    "server_id": 5,
+    "type": "house",
+    "name": "McDuck",
+    "owner": "Wonder_Full",
+    "status": "Аукцион",
+    "x": -2904.76,
+    "y": 1112.11,
+    "price": 750000000,
     "district": "Сан-Андреас"
   },
   {
