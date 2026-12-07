@@ -4416,6 +4416,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 368,
+    "server_id": 4,
+    "type": "house",
+    "name": "zzz",
+    "owner": "Zaza_Cult",
+    "status": "Занято",
+    "x": 1187.44,
+    "y": -1260.88,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 369,
     "server_id": 4,
     "type": "house",
@@ -4704,18 +4716,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 394,
-    "server_id": 4,
-    "type": "house",
-    "name": "Продается Дом",
-    "owner": "Doctor_Infernales",
-    "status": "Занято",
-    "x": 2197.81,
-    "y": -60.608,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 395,
     "server_id": 4,
     "type": "house",
@@ -4752,18 +4752,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 398,
-    "server_id": 4,
-    "type": "house",
-    "name": "Продается Дом",
-    "owner": "Doctor_Infernales",
-    "status": "Занято",
-    "x": 2367.38,
-    "y": -48.8526,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 399,
     "server_id": 4,
     "type": "house",
@@ -4784,18 +4772,6 @@
     "status": "Занято",
     "x": 2415.43,
     "y": -51.5713,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 401,
-    "server_id": 4,
-    "type": "house",
-    "name": "Продается Дом",
-    "owner": "Doctor_Infernales",
-    "status": "Занято",
-    "x": 2438.82,
-    "y": -54.6911,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15456,6 +15432,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1291,
+    "server_id": 4,
+    "type": "house",
+    "name": "Space Marine и Starkiller",
+    "owner": "Alan_Harvey",
+    "status": "Занято",
+    "x": -2661.74,
+    "y": 722.254,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1292,
     "server_id": 4,
     "type": "house",
@@ -15936,6 +15924,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1332,
+    "server_id": 4,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Insider_Wireless",
+    "status": "Занято",
+    "x": 2652.53,
+    "y": 713.3179,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1333,
     "server_id": 4,
     "type": "house",
@@ -16348,7 +16348,7 @@
     "server_id": 4,
     "type": "house",
     "name": "Дом",
-    "owner": "Orochimaru_Uchiha",
+    "owner": "Insider_Wireless",
     "status": "Занято",
     "x": 1408.24,
     "y": 2003.91,
@@ -25212,18 +25212,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 368,
-    "server_id": 4,
-    "type": "house",
-    "name": "zzz",
-    "owner": "Zaza_Cult",
-    "status": "Аукцион",
-    "x": 1187.44,
-    "y": -1260.88,
-    "price": 10000000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 377,
     "server_id": 4,
     "type": "house",
@@ -25236,39 +25224,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1291,
+    "id": 394,
     "server_id": 4,
     "type": "house",
-    "name": "Space Marine и Starkiller",
-    "owner": "Государство",
-    "status": "Аукцион",
-    "x": -2661.74,
-    "y": 722.254,
-    "price": 10000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1332,
-    "server_id": 4,
-    "type": "house",
-    "name": "Дом",
+    "name": "Продается Дом",
     "owner": "Doctor_Infernales",
     "status": "Аукцион",
-    "x": 2652.53,
-    "y": 713.3179,
-    "price": 300000000,
+    "x": 2197.81,
+    "y": -60.608,
+    "price": 6000000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 342,
+    "id": 398,
     "server_id": 4,
-    "type": "business",
-    "name": "Нефтевышка",
-    "owner": "[18]Absense_Mind",
+    "type": "house",
+    "name": "Продается Дом",
+    "owner": "Doctor_Infernales",
     "status": "Аукцион",
-    "x": 353.425,
-    "y": 1314.14,
-    "price": 1000000,
+    "x": 2367.38,
+    "y": -48.8526,
+    "price": 6000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 401,
+    "server_id": 4,
+    "type": "house",
+    "name": "Продается Дом",
+    "owner": "Doctor_Infernales",
+    "status": "Аукцион",
+    "x": 2438.82,
+    "y": -54.6911,
+    "price": 6000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -29357,6 +29345,18 @@
     "type": "business",
     "name": "Нефтевышка",
     "owner": "Vadim_Richmond",
+    "status": "Занято",
+    "x": 353.425,
+    "y": 1314.14,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 342,
+    "server_id": 4,
+    "type": "business",
+    "name": "Нефтевышка",
+    "owner": "[18]Absense_Mind",
     "status": "Занято",
     "x": 353.425,
     "y": 1314.14,

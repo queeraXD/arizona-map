@@ -1212,6 +1212,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 101,
+    "server_id": 14,
+    "type": "house",
+    "name": "<3 Sovhoz Corporation <3",
+    "owner": "Winter_Black",
+    "status": "Занято",
+    "x": 2650.38,
+    "y": -2021.82,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 102,
     "server_id": 14,
     "type": "house",
@@ -3340,7 +3352,7 @@
     "server_id": 14,
     "type": "house",
     "name": "???",
-    "owner": "Shnyuk_Fid",
+    "owner": "Bogdan_Cuerto",
     "status": "Занято",
     "x": 2194.16,
     "y": -1000.94,
@@ -5320,7 +5332,7 @@
     "server_id": 14,
     "type": "house",
     "name": "Дом",
-    "owner": "Shnyuk_Fid",
+    "owner": "Bogdan_Cuerto",
     "status": "Занято",
     "x": 2355.7,
     "y": -1039.24,
@@ -14968,7 +14980,7 @@
     "server_id": 14,
     "type": "house",
     "name": "Дом",
-    "owner": "Analny_Deboshir",
+    "owner": "Did_Inside",
     "status": "Занято",
     "x": -2351.14,
     "y": 1244.64,
@@ -18536,18 +18548,6 @@
     "status": "Занято",
     "x": -2597.31,
     "y": 2364.64,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1546,
-    "server_id": 14,
-    "type": "house",
-    "name": "здам в арунду тел.6608820",
-    "owner": "Lunar_Client",
-    "status": "Занято",
-    "x": 2621.06,
-    "y": 719.5269,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23688,15 +23688,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 101,
+    "id": 1546,
     "server_id": 14,
     "type": "house",
-    "name": "<3 Sovhoz Corporation <3",
-    "owner": "Winter_Black",
+    "name": "здам в арунду тел.6608820",
+    "owner": "Lunar_Client",
     "status": "Аукцион",
-    "x": 2650.38,
-    "y": -2021.82,
-    "price": 66666,
+    "x": 2621.06,
+    "y": 719.5269,
+    "price": 450123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 83,
+    "server_id": 14,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Tro_Pic",
+    "status": "Аукцион",
+    "x": 1872.26,
+    "y": 2071.74,
+    "price": 8500123000,
     "district": "Сан-Андреас"
   },
   {
@@ -25452,18 +25464,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 83,
-    "server_id": 14,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Tro_Pic",
-    "status": "Занято",
-    "x": 1872.26,
-    "y": 2071.74,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 84,
     "server_id": 14,
     "type": "business",
@@ -25504,7 +25504,7 @@
     "server_id": 14,
     "type": "business",
     "name": "Закусочная",
-    "owner": "[09]Ban_Kir",
+    "owner": "Sergio_Tohok",
     "status": "Занято",
     "x": -1816.68,
     "y": 617.577,

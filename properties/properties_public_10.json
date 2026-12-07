@@ -1908,18 +1908,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 159,
-    "server_id": 10,
-    "type": "house",
-    "name": "Домик Тои",
-    "owner": "Toya_Benson",
-    "status": "Занято",
-    "x": 1196.02,
-    "y": -1017.04,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 160,
     "server_id": 10,
     "type": "house",
@@ -6288,6 +6276,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 524,
+    "server_id": 10,
+    "type": "house",
+    "name": "Vanore Corp",
+    "owner": "Derry_Vanore",
+    "status": "Занято",
+    "x": 1596.98,
+    "y": 2147.31,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 525,
     "server_id": 10,
     "type": "house",
@@ -7844,18 +7844,6 @@
     "status": "Занято",
     "x": 2065.71,
     "y": 650.2559,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 655,
-    "server_id": 10,
-    "type": "house",
-    "name": "Домик Тои",
-    "owner": "Toya_Benson",
-    "status": "Занято",
-    "x": 2013.32,
-    "y": 730.669,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14724,18 +14712,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1229,
-    "server_id": 10,
-    "type": "house",
-    "name": "Домик Тои",
-    "owner": "Toya_Benson",
-    "status": "Занято",
-    "x": -2433.99,
-    "y": 1274.15,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1230,
     "server_id": 10,
     "type": "house",
@@ -15571,18 +15547,6 @@
     "owner": "Giorgio_Ferrari",
     "status": "Занято",
     "x": -2558.65,
-    "y": -198.798,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1300,
-    "server_id": 10,
-    "type": "house",
-    "name": "Cullen Group || by Karma.Noire ",
-    "owner": "Toya_Benson",
-    "status": "Занято",
-    "x": -2541.46,
     "y": -198.798,
     "price": 0,
     "district": "Сан-Андреас"
@@ -17392,7 +17356,7 @@
     "server_id": 10,
     "type": "house",
     "name": "Four House Zireael",
-    "owner": "[15]Sakura_Morita",
+    "owner": "Mega_Fame",
     "status": "Занято",
     "x": 2454.18,
     "y": -964.918,
@@ -21988,7 +21952,7 @@
     "server_id": 10,
     "type": "house",
     "name": " < $ Karleone $ >",
-    "owner": "[15]Sakura_Morita",
+    "owner": "Sirius_Cybernetik",
     "status": "Занято",
     "x": 2473.07,
     "y": -1359.1,
@@ -22083,7 +22047,7 @@
     "id": 1842,
     "server_id": 10,
     "type": "house",
-    "name": "Уютик Kamisata",
+    "name": "склад 1",
     "owner": "Night_Parliament",
     "status": "Занято",
     "x": 1745.42,
@@ -22532,18 +22496,6 @@
     "status": "Занято",
     "x": 2623.65,
     "y": 2046.96,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1880,
-    "server_id": 10,
-    "type": "house",
-    "name": "Домик Тои",
-    "owner": "Toya_Benson",
-    "status": "Занято",
-    "x": 2623.65,
-    "y": 2056.25,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23340,15 +23292,75 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 524,
+    "id": 159,
     "server_id": 10,
     "type": "house",
-    "name": "Pes fam morkovka lovec",
-    "owner": "Boss_Sfok",
+    "name": "Домик Тои",
+    "owner": "Toya_Benson",
     "status": "Аукцион",
-    "x": 1596.98,
-    "y": 2147.31,
-    "price": 10123123,
+    "x": 1196.02,
+    "y": -1017.04,
+    "price": 250000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 655,
+    "server_id": 10,
+    "type": "house",
+    "name": "Домик Тои",
+    "owner": "Toya_Benson",
+    "status": "Аукцион",
+    "x": 2013.32,
+    "y": 730.669,
+    "price": 250000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1229,
+    "server_id": 10,
+    "type": "house",
+    "name": "Домик Тои",
+    "owner": "Toya_Benson",
+    "status": "Аукцион",
+    "x": -2433.99,
+    "y": 1274.15,
+    "price": 250000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1300,
+    "server_id": 10,
+    "type": "house",
+    "name": "Cullen Group || by Karma.Noire ",
+    "owner": "Toya_Benson",
+    "status": "Аукцион",
+    "x": -2541.46,
+    "y": -198.798,
+    "price": 250000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1880,
+    "server_id": 10,
+    "type": "house",
+    "name": "Домик Тои",
+    "owner": "Toya_Benson",
+    "status": "Аукцион",
+    "x": 2623.65,
+    "y": 2056.25,
+    "price": 250000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 49,
+    "server_id": 10,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Vulfi_Karleone",
+    "status": "Аукцион",
+    "x": 2045.05,
+    "y": -1908.03,
+    "price": 330123,
     "district": "Сан-Андреас"
   },
   {
@@ -25016,18 +25028,6 @@
     "status": "Занято",
     "x": 1567.98,
     "y": -1897.55,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 49,
-    "server_id": 10,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Vulfi_Karleone",
-    "status": "Занято",
-    "x": 2045.05,
-    "y": -1908.03,
     "price": 0,
     "district": "Сан-Андреас"
   },
