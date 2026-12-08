@@ -2364,6 +2364,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 197,
+    "server_id": 28,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Artem_Cuerto",
+    "status": "Занято",
+    "x": 1440.39,
+    "y": -926.2199,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 198,
     "server_id": 28,
     "type": "house",
@@ -9052,7 +9064,7 @@
     "server_id": 28,
     "type": "house",
     "name": "Kuzia",
-    "owner": "Sanechka_Kuznetcov",
+    "owner": "Eingespert_Mitallen",
     "status": "Занято",
     "x": -2726.67,
     "y": 822.992,
@@ -9736,7 +9748,7 @@
     "server_id": 28,
     "type": "house",
     "name": "Homik",
-    "owner": "Danyok_Kolbasenko",
+    "owner": "Kigo_Hozyainov",
     "status": "Занято",
     "x": -2621.01,
     "y": -173.2859,
@@ -13728,6 +13740,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1151,
+    "server_id": 28,
+    "type": "house",
+    "name": "Sherman Dynasty",
+    "owner": "Suicide_Christ",
+    "status": "Занято",
+    "x": 282.868,
+    "y": -1618.47,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1152,
+    "server_id": 28,
+    "type": "house",
+    "name": "Амбар",
+    "owner": "Monskre_Recklezz",
+    "status": "Занято",
+    "x": 289.6879,
+    "y": -1619.58,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1153,
     "server_id": 28,
     "type": "house",
@@ -14248,7 +14284,7 @@
     "server_id": 28,
     "type": "house",
     "name": "davis hata",
-    "owner": "Benito_Cabrera",
+    "owner": "Feldan_Lizalov",
     "status": "Занято",
     "x": -2792.84,
     "y": 85.0083,
@@ -18268,7 +18304,7 @@
     "server_id": 28,
     "type": "house",
     "name": "Soprano Mafia",
-    "owner": "Vertey_Soprano",
+    "owner": "Tony_Soprano",
     "status": "Занято",
     "x": 1455.92,
     "y": 751.0,
@@ -20392,7 +20428,7 @@
     "server_id": 28,
     "type": "house",
     "name": "Tacehico",
-    "owner": "Unwritten_Reply",
+    "owner": "Ray_Jay",
     "status": "Занято",
     "x": 2469.69,
     "y": 1003.58,
@@ -21044,18 +21080,6 @@
     "status": "Занято",
     "x": 1913.96,
     "y": -2021.47,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1767,
-    "server_id": 28,
-    "type": "house",
-    "name": "Trap House",
-    "owner": "Freeman_Mullins",
-    "status": "Занято",
-    "x": 1916.83,
-    "y": -2028.42,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22224,18 +22248,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 197,
-    "server_id": 28,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 1440.39,
-    "y": -926.2199,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1866,
     "server_id": 28,
     "type": "house",
@@ -22308,30 +22320,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1151,
-    "server_id": 28,
-    "type": "house",
-    "name": "Sherman Dynasty",
-    "owner": "Suicide_Christ",
-    "status": "Аукцион",
-    "x": 282.868,
-    "y": -1618.47,
-    "price": 60000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1152,
-    "server_id": 28,
-    "type": "house",
-    "name": "Амбар",
-    "owner": "Suicide_Christ",
-    "status": "Аукцион",
-    "x": 289.6879,
-    "y": -1619.58,
-    "price": 60000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1235,
     "server_id": 28,
     "type": "house",
@@ -22377,6 +22365,18 @@
     "x": -789.7039,
     "y": 2765.24,
     "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1767,
+    "server_id": 28,
+    "type": "house",
+    "name": "Trap House",
+    "owner": "Freeman_Mullins",
+    "status": "Аукцион",
+    "x": 1916.83,
+    "y": -2028.42,
+    "price": 400000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23068,7 +23068,7 @@
     "server_id": 28,
     "type": "business",
     "name": "Магазин 24/7",
-    "owner": "Petro_Vich",
+    "owner": "Carl_Mamaxov",
     "status": "Занято",
     "x": -227.385,
     "y": 2711.95,
@@ -25540,7 +25540,7 @@
     "server_id": 28,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Eingespert_Mitallen",
+    "owner": "Timurka_Medovskiy",
     "status": "Занято",
     "x": 2327.86,
     "y": 2421.25,

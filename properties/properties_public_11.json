@@ -11056,7 +11056,7 @@
     "server_id": 11,
     "type": "house",
     "name": "Zambidis",
-    "owner": "Katsper_Maletskiy",
+    "owner": "Gleb_Kolbasenko",
     "status": "Занято",
     "x": -2280.46,
     "y": 1130.83,
@@ -11144,6 +11144,18 @@
     "status": "Занято",
     "x": -2017.64,
     "y": 1017.06,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 930,
+    "server_id": 11,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Wuu_Monopoly",
+    "status": "Занято",
+    "x": -2017.23,
+    "y": 1000.07,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -17892,18 +17904,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1505,
-    "server_id": 11,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Raiska",
-    "status": "Занято",
-    "x": 2454.18,
-    "y": -965.052,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1506,
     "server_id": 11,
     "type": "house",
@@ -18508,7 +18508,7 @@
     "server_id": 11,
     "type": "house",
     "name": "Apartments Wren Monopoly",
-    "owner": "Wren_Monopoly",
+    "owner": "Muctep_Monopoly",
     "status": "Занято",
     "x": -2402.42,
     "y": 886.0239,
@@ -24468,18 +24468,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 930,
-    "server_id": 11,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": -2017.23,
-    "y": 1000.07,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1087,
     "server_id": 11,
     "type": "house",
@@ -24624,6 +24612,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1505,
+    "server_id": 11,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Raiska",
+    "status": "Аукцион",
+    "x": 2454.18,
+    "y": -965.052,
+    "price": 200123123,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1546,
     "server_id": 11,
     "type": "house",
@@ -24632,7 +24632,7 @@
     "status": "Аукцион",
     "x": -2372.53,
     "y": 632.3989,
-    "price": 100000000,
+    "price": 50000000,
     "district": "Сан-Андреас"
   },
   {
