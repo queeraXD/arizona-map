@@ -5811,7 +5811,7 @@
     "id": 484,
     "server_id": 20,
     "type": "house",
-    "name": "Хата Вагнера",
+    "name": "MONOPOLY 1",
     "owner": "Lorian_Barrington",
     "status": "Занято",
     "x": 2177.28,
@@ -8892,6 +8892,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 741,
+    "server_id": 20,
+    "type": "house",
+    "name": "Логово главаря Rifa ",
+    "owner": "Aleks_Kalashnikov",
+    "status": "Занято",
+    "x": -2860.27,
+    "y": 835.6959,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 742,
     "server_id": 20,
     "type": "house",
@@ -9368,18 +9380,6 @@
     "status": "Занято",
     "x": -2541.25,
     "y": 750.9169,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 782,
-    "server_id": 20,
-    "type": "house",
-    "name": "подвал с вент,гараж.",
-    "owner": "Messi_Orig",
-    "status": "Занято",
-    "x": -2541.25,
-    "y": 785.179,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10016,6 +10016,18 @@
     "status": "Занято",
     "x": -2281.59,
     "y": 873.2329,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 836,
+    "server_id": 20,
+    "type": "house",
+    "name": "Подвал, подв с вент, гараж 5 м",
+    "owner": "Aleks_Kalashnikov",
+    "status": "Занято",
+    "x": -2284.87,
+    "y": 849.708,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12024,6 +12036,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1004,
+    "server_id": 20,
+    "type": "house",
+    "name": "FamilyKnight 3",
+    "owner": "Kigo_Hozyainov",
+    "status": "Занято",
+    "x": -2396.78,
+    "y": 1132.47,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1005,
     "server_id": 20,
     "type": "house",
@@ -12152,18 +12176,6 @@
     "status": "Занято",
     "x": -2478.95,
     "y": 1141.58,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1016,
-    "server_id": 20,
-    "type": "house",
-    "name": "FamilyKnight 6",
-    "owner": "Night_Sosiska",
-    "status": "Занято",
-    "x": -2423.81,
-    "y": 1138.93,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19371,7 +19383,7 @@
     "id": 1618,
     "server_id": 20,
     "type": "house",
-    "name": "здесь обитает DRAKYLA",
+    "name": "кузя 1/2",
     "owner": "Easy_Cash",
     "status": "Занято",
     "x": 2011.0,
@@ -19443,7 +19455,7 @@
     "id": 1624,
     "server_id": 20,
     "type": "house",
-    "name": "КУЗЯ",
+    "name": "кузя 2/2",
     "owner": "Easy_Cash",
     "status": "Занято",
     "x": 2003.69,
@@ -22308,39 +22320,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 741,
+    "id": 782,
     "server_id": 20,
     "type": "house",
-    "name": "Логово главаря Rifa ",
-    "owner": "Aleks_Kalashnikov",
+    "name": "подвал с вент,гараж.",
+    "owner": "Messi_Orig",
     "status": "Аукцион",
-    "x": -2860.27,
-    "y": 835.6959,
-    "price": 799999999,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 836,
-    "server_id": 20,
-    "type": "house",
-    "name": "Подвал, подв с вент, гараж 5 м",
-    "owner": "Aleks_Kalashnikov",
-    "status": "Аукцион",
-    "x": -2284.87,
-    "y": 849.708,
-    "price": 799999999,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1004,
-    "server_id": 20,
-    "type": "house",
-    "name": "FamilyKnight 3",
-    "owner": "Kigo_Hozyainov",
-    "status": "Аукцион",
-    "x": -2396.78,
-    "y": 1132.47,
+    "x": -2541.25,
+    "y": 785.179,
     "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1016,
+    "server_id": 20,
+    "type": "house",
+    "name": "FamilyKnight 6",
+    "owner": "Night_Sosiska",
+    "status": "Аукцион",
+    "x": -2423.81,
+    "y": 1138.93,
+    "price": 350123123,
     "district": "Сан-Андреас"
   },
   {
@@ -22353,18 +22353,6 @@
     "x": -2524.33,
     "y": -118.7269,
     "price": 10000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 183,
-    "server_id": 20,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Choko_Pie",
-    "status": "Аукцион",
-    "x": 1575.5,
-    "y": 1844.07,
-    "price": 8000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25196,6 +25184,18 @@
     "status": "Занято",
     "x": 1104.78,
     "y": 1380.93,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 183,
+    "server_id": 20,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Choko_Pie",
+    "status": "Занято",
+    "x": 1575.5,
+    "y": 1844.07,
     "price": 0,
     "district": "Сан-Андреас"
   },

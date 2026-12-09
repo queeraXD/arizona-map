@@ -5580,6 +5580,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 465,
+    "server_id": 6,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Ded_Nightfall",
+    "status": "Занято",
+    "x": 2258.07,
+    "y": 655.861,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 466,
     "server_id": 6,
     "type": "house",
@@ -14416,7 +14428,7 @@
     "server_id": 6,
     "type": "house",
     "name": "Шкаф мади зияды",
-    "owner": "Last_Attempt",
+    "owner": "Aleks_Falcone",
     "status": "Занято",
     "x": -2590.53,
     "y": -186.242,
@@ -24516,15 +24528,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 465,
+    "id": 252,
     "server_id": 6,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Ded_Nightfall",
+    "type": "business",
+    "name": "АЗС/Магазин механики",
+    "owner": "Kseniia_Sokolova",
     "status": "Аукцион",
-    "x": 2258.07,
-    "y": 655.861,
-    "price": 1500000000,
+    "x": -2975.86,
+    "y": 623.271,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 352,
+    "server_id": 6,
+    "type": "business",
+    "name": "Магазин аксессуаров",
+    "owner": "Kseniia_Sokolova",
+    "status": "Аукцион",
+    "x": 1256.55,
+    "y": 274.927,
+    "price": 320000,
     "district": "Сан-Андреас"
   },
   {
@@ -25968,18 +25992,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 252,
-    "server_id": 6,
-    "type": "business",
-    "name": "АЗС/Магазин механики",
-    "owner": "Kseniia_Sokolova",
-    "status": "Занято",
-    "x": -2975.86,
-    "y": 623.271,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 253,
     "server_id": 6,
     "type": "business",
@@ -26924,18 +26936,6 @@
     "status": "Занято",
     "x": 1071.66,
     "y": -1438.98,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 352,
-    "server_id": 6,
-    "type": "business",
-    "name": "Магазин аксессуаров",
-    "owner": "Kseniia_Sokolova",
-    "status": "Занято",
-    "x": 1256.55,
-    "y": 274.927,
     "price": 0,
     "district": "Сан-Андреас"
   },
