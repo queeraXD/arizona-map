@@ -4356,18 +4356,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 363,
-    "server_id": 14,
-    "type": "house",
-    "name": "$$ DEF HOUSE $$",
-    "owner": "Def_Defoster",
-    "status": "Занято",
-    "x": 822.473,
-    "y": -1505.52,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 364,
     "server_id": 14,
     "type": "house",
@@ -10552,7 +10540,7 @@
     "server_id": 14,
     "type": "house",
     "name": "набор архитектора",
-    "owner": "Kolya_Chinazes",
+    "owner": "Kolya_Spirt",
     "status": "Занято",
     "x": 2807.98,
     "y": -1176.4,
@@ -10564,7 +10552,7 @@
     "server_id": 14,
     "type": "house",
     "name": "набор архитектора",
-    "owner": "Kolya_Chinazes",
+    "owner": "Kolya_Spirt",
     "status": "Занято",
     "x": 2808.02,
     "y": -1190.33,
@@ -15604,7 +15592,7 @@
     "server_id": 14,
     "type": "house",
     "name": "набор архитектора",
-    "owner": "Kolya_Chinazes",
+    "owner": "Kolya_Spirt",
     "status": "Занято",
     "x": -2661.6,
     "y": 722.254,
@@ -17528,6 +17516,18 @@
     "status": "Занято",
     "x": 2750.39,
     "y": -1205.63,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1463,
+    "server_id": 14,
+    "type": "house",
+    "name": "Мой домик 1",
+    "owner": "Dmitriy_Lazarevich",
+    "status": "Занято",
+    "x": 2775.96,
+    "y": -1245.37,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22576,7 +22576,7 @@
     "server_id": 14,
     "type": "house",
     "name": "<3 dragonborn dynasty <3",
-    "owner": "Timurka_Personaliwe",
+    "owner": "Viper_Darkness",
     "status": "Занято",
     "x": 2476.43,
     "y": -1383.37,
@@ -23664,6 +23664,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 363,
+    "server_id": 14,
+    "type": "house",
+    "name": "$$ DEF HOUSE $$",
+    "owner": "Def_Defoster",
+    "status": "Аукцион",
+    "x": 822.473,
+    "y": -1505.52,
+    "price": 6000000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 554,
     "server_id": 14,
     "type": "house",
@@ -23685,42 +23697,6 @@
     "x": -2665.71,
     "y": 722.254,
     "price": 800000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1463,
-    "server_id": 14,
-    "type": "house",
-    "name": "Мой домик 1",
-    "owner": "Nik_Mortan",
-    "status": "Аукцион",
-    "x": 2775.96,
-    "y": -1245.37,
-    "price": 400000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 189,
-    "server_id": 14,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Tro_Pic",
-    "status": "Аукцион",
-    "x": -1981.62,
-    "y": 174.636,
-    "price": 10000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 249,
-    "server_id": 14,
-    "type": "business",
-    "name": "АЗС/Магазин механики",
-    "owner": "Kigo_Hozyainov",
-    "status": "Аукцион",
-    "x": 111.076,
-    "y": -1782.68,
-    "price": 5500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25124,6 +25100,18 @@
     "status": "Занято",
     "x": 2637.25,
     "y": 1129.68,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 249,
+    "server_id": 14,
+    "type": "business",
+    "name": "АЗС/Магазин механики",
+    "owner": "Stanislav_Crips",
+    "status": "Занято",
+    "x": 111.076,
+    "y": -1782.68,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -26612,6 +26600,18 @@
     "status": "Занято",
     "x": -88.37,
     "y": 101.05,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 189,
+    "server_id": 14,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Tro_Pic",
+    "status": "Занято",
+    "x": -1981.62,
+    "y": 174.636,
     "price": 0,
     "district": "Сан-Андреас"
   },
