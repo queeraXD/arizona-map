@@ -448,7 +448,7 @@
     "server_id": 18,
     "type": "house",
     "name": "консы топ ",
-    "owner": "Gan_West",
+    "owner": "Sakura_Sakurai",
     "status": "Занято",
     "x": 2389.73,
     "y": -1346.03,
@@ -6112,7 +6112,7 @@
     "server_id": 18,
     "type": "house",
     "name": "Дом",
-    "owner": "Asvad_Gasparov",
+    "owner": "Beit_Shaw",
     "status": "Занято",
     "x": -2219.84,
     "y": -2400.34,
@@ -6916,7 +6916,7 @@
     "server_id": 18,
     "type": "house",
     "name": "Дом",
-    "owner": "Yehor_Linch",
+    "owner": "Markus_Blaze",
     "status": "Занято",
     "x": -165.173,
     "y": 2768.39,
@@ -11556,18 +11556,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 964,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Daniyar_Shaw",
-    "status": "Занято",
-    "x": -2630.02,
-    "y": 2427.56,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 965,
     "server_id": 18,
     "type": "house",
@@ -11908,7 +11896,7 @@
     "server_id": 18,
     "type": "house",
     "name": "tvizova ^^",
-    "owner": "Kuda_Sai",
+    "owner": "Effy_Unhatristura",
     "status": "Занято",
     "x": -2551.78,
     "y": 2267.08,
@@ -14920,7 +14908,7 @@
     "server_id": 18,
     "type": "house",
     "name": "tvizova^^",
-    "owner": "Kuda_Sai",
+    "owner": "Effy_Unhatristura",
     "status": "Занято",
     "x": -2383.14,
     "y": 1336.37,
@@ -17160,18 +17148,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1431,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом Билитера",
-    "owner": "Daniyar_Shaw",
-    "status": "Занято",
-    "x": 884.517,
-    "y": 2321.9,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1432,
     "server_id": 18,
     "type": "house",
@@ -17945,10 +17921,10 @@
     "type": "house",
     "name": "депка и подвал для видюх",
     "owner": "Nevermore_Heavenly",
-    "status": "Аукцион",
+    "status": "Занято",
     "x": 2601.05,
     "y": -1229.25,
-    "price": 3100000000,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
@@ -18032,18 +18008,6 @@
     "status": "Занято",
     "x": 2608.15,
     "y": -1224.68,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1504,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Insane_California",
-    "status": "Занято",
-    "x": 2608.15,
-    "y": -1233.48,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21048,18 +21012,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1755,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Burger_Maras",
-    "status": "Занято",
-    "x": 2620.62,
-    "y": 2185.54,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1756,
     "server_id": 18,
     "type": "house",
@@ -22212,6 +22164,78 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 964,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Daniyar_Shaw",
+    "status": "Аукцион",
+    "x": -2630.02,
+    "y": 2427.56,
+    "price": 2300000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1431,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом Билитера",
+    "owner": "Daniyar_Shaw",
+    "status": "Аукцион",
+    "x": 884.517,
+    "y": 2321.9,
+    "price": 3000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1504,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Night_Sosiska",
+    "status": "Аукцион",
+    "x": 2608.15,
+    "y": -1233.48,
+    "price": 2000123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1755,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Burger_Maras",
+    "status": "Аукцион",
+    "x": 2620.62,
+    "y": 2185.54,
+    "price": 2500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 103,
+    "server_id": 18,
+    "type": "business",
+    "name": "Магазин 24/7",
+    "owner": "Oliver_Simpson",
+    "status": "Аукцион",
+    "x": -1686.44,
+    "y": 1325.38,
+    "price": 370000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 274,
+    "server_id": 18,
+    "type": "business",
+    "name": "Спортивная площадка",
+    "owner": "Vex",
+    "status": "Аукцион",
+    "x": 674.577,
+    "y": -1864.8,
+    "price": 850000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 0,
     "server_id": 18,
     "type": "business",
@@ -22928,18 +22952,6 @@
     "status": "Занято",
     "x": -1735.96,
     "y": 897.68,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 103,
-    "server_id": 18,
-    "type": "business",
-    "name": "Магазин 24/7",
-    "owner": "Oliver_Simpson",
-    "status": "Занято",
-    "x": -1686.44,
-    "y": 1325.38,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25556,18 +25568,6 @@
     "status": "Занято",
     "x": 2092.65,
     "y": 2493.2,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 274,
-    "server_id": 18,
-    "type": "business",
-    "name": "Спортивная площадка",
-    "owner": "Vex",
-    "status": "Занято",
-    "x": 674.577,
-    "y": -1864.8,
     "price": 0,
     "district": "Сан-Андреас"
   },
