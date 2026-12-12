@@ -3420,18 +3420,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 285,
-    "server_id": 7,
-    "type": "house",
-    "name": "Ilya Pradovich",
-    "owner": "Sirius_Cybernetik",
-    "status": "Занято",
-    "x": 2219.28,
-    "y": -1031.06,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 286,
     "server_id": 7,
     "type": "house",
@@ -6192,6 +6180,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 517,
+    "server_id": 7,
+    "type": "house",
+    "name": "С набором архитектора",
+    "owner": "Pashtet_Malboro",
+    "status": "Занято",
+    "x": 1641.34,
+    "y": 2044.78,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 518,
     "server_id": 7,
     "type": "house",
@@ -8247,8 +8247,8 @@
     "id": 689,
     "server_id": 7,
     "type": "house",
-    "name": "Spataphore Crew",
-    "owner": "Eugene_Macedonsky",
+    "name": "Yamakasi",
+    "owner": "Maksim_Yamakasi",
     "status": "Занято",
     "x": 1313.78,
     "y": 2610.19,
@@ -8624,6 +8624,18 @@
     "status": "Занято",
     "x": 1626.67,
     "y": 2753.24,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 721,
+    "server_id": 7,
+    "type": "house",
+    "name": ":uf224: DREDD COMPANY.",
+    "owner": "Shadow_Dredd",
+    "status": "Занято",
+    "x": 2196.97,
+    "y": 1667.79,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15627,7 +15639,7 @@
     "id": 1306,
     "server_id": 7,
     "type": "house",
-    "name": "*Домик енота* (СФ)",
+    "name": "C набором архитектора в доме",
     "owner": "Alexandr_Weiss",
     "status": "Занято",
     "x": -2592.73,
@@ -18880,7 +18892,7 @@
     "server_id": 7,
     "type": "house",
     "name": "Дворец Крэка Фушей",
-    "owner": "Billy_Fuch",
+    "owner": "Brazilian_Phonk",
     "status": "Занято",
     "x": 1665.67,
     "y": 2569.42,
@@ -21180,6 +21192,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1770,
+    "server_id": 7,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Evgen_Chelak",
+    "status": "Занято",
+    "x": 1495.69,
+    "y": 2033.21,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1771,
     "server_id": 7,
     "type": "house",
@@ -23084,18 +23108,6 @@
     "status": "Занято",
     "x": 2473.14,
     "y": -1366.2,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1930,
-    "server_id": 7,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Gredi_Bong",
-    "status": "Занято",
-    "x": 2541.53,
-    "y": 1213.48,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25464,6 +25476,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 285,
+    "server_id": 7,
+    "type": "house",
+    "name": "Ilya Pradovich",
+    "owner": "Sirius_Cybernetik",
+    "status": "Аукцион",
+    "x": 2219.28,
+    "y": -1031.06,
+    "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 300,
     "server_id": 7,
     "type": "house",
@@ -25473,30 +25497,6 @@
     "x": 2109.6,
     "y": -1081.15,
     "price": 4500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 517,
-    "server_id": 7,
-    "type": "house",
-    "name": "С набором архитектора",
-    "owner": "Pashtet_Malboro",
-    "status": "Аукцион",
-    "x": 1641.34,
-    "y": 2044.78,
-    "price": 5000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 721,
-    "server_id": 7,
-    "type": "house",
-    "name": ":uf224: DREDD COMPANY.",
-    "owner": "Shadow_Dredd",
-    "status": "Аукцион",
-    "x": 2196.97,
-    "y": 1667.79,
-    "price": 3000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25524,15 +25524,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1770,
+    "id": 1930,
     "server_id": 7,
     "type": "house",
     "name": "Дом",
-    "owner": "Bossi_Uzz",
+    "owner": "Gredi_Bong",
     "status": "Аукцион",
-    "x": 1495.69,
-    "y": 2033.21,
-    "price": 1500000000,
+    "x": 2541.53,
+    "y": 1213.48,
+    "price": 2500000000,
     "district": "Сан-Андреас"
   },
   {

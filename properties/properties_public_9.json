@@ -1452,18 +1452,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 121,
-    "server_id": 9,
-    "type": "house",
-    "name": "lux",
-    "owner": "Philantrop_Miliarder",
-    "status": "Занято",
-    "x": 1854.06,
-    "y": -1914.52,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 122,
     "server_id": 9,
     "type": "house",
@@ -8324,6 +8312,18 @@
     "status": "Занято",
     "x": 1316.23,
     "y": 2524.48,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 694,
+    "server_id": 9,
+    "type": "house",
+    "name": "СССР",
+    "owner": "Trap_Jubrouni",
+    "status": "Занято",
+    "x": 1325.5,
+    "y": 2567.57,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23916,15 +23916,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 694,
+    "id": 121,
     "server_id": 9,
     "type": "house",
-    "name": "СССР",
-    "owner": "Chuck_Horris",
+    "name": "lux",
+    "owner": "Philantrop_Miliarder",
     "status": "Аукцион",
-    "x": 1325.5,
-    "y": 2567.57,
-    "price": 7000000000,
+    "x": 1854.06,
+    "y": -1914.52,
+    "price": 4000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 75,
+    "server_id": 9,
+    "type": "business",
+    "name": "Магазин 24/7",
+    "owner": "William_Lombardi",
+    "status": "Аукцион",
+    "x": 2556.26,
+    "y": 1872.19,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 85,
+    "server_id": 9,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "William_Lombardi",
+    "status": "Аукцион",
+    "x": -1213.8,
+    "y": 1830.33,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24584,18 +24608,6 @@
     "status": "Занято",
     "x": 2104.24,
     "y": 2678.92,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 75,
-    "server_id": 9,
-    "type": "business",
-    "name": "Магазин 24/7",
-    "owner": "William_Lombardi",
-    "status": "Занято",
-    "x": 2556.26,
-    "y": 1872.19,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25700,18 +25712,6 @@
     "status": "Занято",
     "x": -858.014,
     "y": 1535.4,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 85,
-    "server_id": 9,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "William_Lombardi",
-    "status": "Занято",
-    "x": -1213.8,
-    "y": 1830.33,
     "price": 0,
     "district": "Сан-Андреас"
   },
