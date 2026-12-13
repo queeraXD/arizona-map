@@ -5736,18 +5736,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 478,
-    "server_id": 22,
-    "type": "house",
-    "name": "Подвал Чикатило",
-    "owner": "Andrey_Chikotilo",
-    "status": "Занято",
-    "x": 1698.24,
-    "y": 155.5399,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 479,
     "server_id": 22,
     "type": "house",
@@ -10616,18 +10604,6 @@
     "status": "Занято",
     "x": -2076.27,
     "y": -2312.41,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 885,
-    "server_id": 22,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Artemy_Young",
-    "status": "Занято",
-    "x": -2238.8,
-    "y": -2424.21,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -17340,18 +17316,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1446,
-    "server_id": 22,
-    "type": "house",
-    "name": "Priora",
-    "owner": "Aleksey_Priora",
-    "status": "Занято",
-    "x": 885.4719,
-    "y": 1895.58,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1447,
     "server_id": 22,
     "type": "house",
@@ -17992,7 +17956,7 @@
     "server_id": 22,
     "type": "house",
     "name": "Это моя квартира",
-    "owner": "Sergei_Grandov",
+    "owner": "Vor_Vzabore",
     "status": "Занято",
     "x": -2361.51,
     "y": 246.619,
@@ -20088,18 +20052,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1675,
-    "server_id": 22,
-    "type": "house",
-    "name": "solo house",
-    "owner": "Hood_Richh",
-    "status": "Занято",
-    "x": 2357.05,
-    "y": 1010.9,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1676,
     "server_id": 22,
     "type": "house",
@@ -20708,18 +20660,6 @@
     "status": "Занято",
     "x": 2495.5,
     "y": -1391.7,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1727,
-    "server_id": 22,
-    "type": "house",
-    "name": "топ инта подвалы",
-    "owner": "Hood_Richh",
-    "status": "Занято",
-    "x": 2492.43,
-    "y": -1383.39,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21356,18 +21296,6 @@
     "status": "Занято",
     "x": -768.5269,
     "y": 2765.4,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1781,
-    "server_id": 22,
-    "type": "house",
-    "name": "Подвал для Крафта и Майнинга ",
-    "owner": "TristaKG_Trattila",
-    "status": "Занято",
-    "x": -775.414,
-    "y": 2765.34,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22032,6 +21960,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 478,
+    "server_id": 22,
+    "type": "house",
+    "name": "Подвал Чикатило",
+    "owner": "Andrey_Chikotilo",
+    "status": "Аукцион",
+    "x": 1698.24,
+    "y": 155.5399,
+    "price": 400000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 885,
+    "server_id": 22,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Artemy_Young",
+    "status": "Аукцион",
+    "x": -2238.8,
+    "y": -2424.21,
+    "price": 1000000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 918,
     "server_id": 22,
     "type": "house",
@@ -22040,7 +21992,55 @@
     "status": "Аукцион",
     "x": -2282.05,
     "y": 1023.01,
+    "price": 700000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1446,
+    "server_id": 22,
+    "type": "house",
+    "name": "Priora",
+    "owner": "Aleksey_Priora",
+    "status": "Аукцион",
+    "x": 885.4719,
+    "y": 1895.58,
+    "price": 750000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1675,
+    "server_id": 22,
+    "type": "house",
+    "name": "solo house",
+    "owner": "Hood_Richh",
+    "status": "Аукцион",
+    "x": 2357.05,
+    "y": 1010.9,
     "price": 800000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1727,
+    "server_id": 22,
+    "type": "house",
+    "name": "топ инта подвалы",
+    "owner": "Hood_Richh",
+    "status": "Аукцион",
+    "x": 2492.43,
+    "y": -1383.39,
+    "price": 800000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1781,
+    "server_id": 22,
+    "type": "house",
+    "name": "Подвал для Крафта и Майнинга ",
+    "owner": "TristaKG_Trattila",
+    "status": "Аукцион",
+    "x": -775.414,
+    "y": 2765.34,
+    "price": 300000000,
     "district": "Сан-Андреас"
   },
   {

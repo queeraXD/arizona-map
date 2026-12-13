@@ -4836,18 +4836,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 403,
-    "server_id": 14,
-    "type": "house",
-    "name": "TATSUKI SQuAD",
-    "owner": "Mesejoshi_Black",
-    "status": "Занято",
-    "x": 2411.22,
-    "y": -5.5777,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 404,
     "server_id": 14,
     "type": "house",
@@ -7656,6 +7644,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 638,
+    "server_id": 14,
+    "type": "house",
+    "name": "10 LVL + Набор Архитектора #3",
+    "owner": "Lunar_Client",
+    "status": "Занято",
+    "x": -328.5119,
+    "y": 1118.86,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 639,
     "server_id": 14,
     "type": "house",
@@ -8996,18 +8996,6 @@
     "status": "Занято",
     "x": -2652.27,
     "y": 841.7739,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 751,
-    "server_id": 14,
-    "type": "house",
-    "name": "Набор архитектора+деп",
-    "owner": "Suzuki_Sepia",
-    "status": "Занято",
-    "x": -2655.45,
-    "y": 985.7849,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10479,7 +10467,7 @@
     "id": 874,
     "server_id": 14,
     "type": "house",
-    "name": "VROTO X7 PRO",
+    "name": "МАЙНИНГ ФЕРМА",
     "owner": "Golden_Ramsy",
     "status": "Занято",
     "x": -279.2569,
@@ -11320,7 +11308,7 @@
     "server_id": 14,
     "type": "house",
     "name": "ФУЛ МАЙНИНГ ФЕРМА 8ЛВЛ БТК #6",
-    "owner": "Alexey_Tufvesson",
+    "owner": "[10]Shadow_Dreams",
     "status": "Занято",
     "x": -2295.25,
     "y": 969.6619,
@@ -18360,18 +18348,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1531,
-    "server_id": 14,
-    "type": "house",
-    "name": "Короля не убить",
-    "owner": "Valick_Defomin",
-    "status": "Занято",
-    "x": 782.799,
-    "y": -1464.39,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1532,
     "server_id": 14,
     "type": "house",
@@ -18664,7 +18640,7 @@
     "server_id": 14,
     "type": "house",
     "name": "Дома Темы",
-    "owner": "Nik_Mortan",
+    "owner": "Alex_Sax",
     "status": "Занято",
     "x": 2571.53,
     "y": 713.2839,
@@ -22392,18 +22368,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1872,
-    "server_id": 14,
-    "type": "house",
-    "name": "Deppow Imperia",
-    "owner": "Hold_Grey",
-    "status": "Занято",
-    "x": 2473.16,
-    "y": -1391.71,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1873,
     "server_id": 14,
     "type": "house",
@@ -22447,18 +22411,6 @@
     "owner": "Illuminat_Mason",
     "status": "Занято",
     "x": 2476.43,
-    "y": -1376.27,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1877,
-    "server_id": 14,
-    "type": "house",
-    "name": "Fort Boyard",
-    "owner": "Tro_Pic",
-    "status": "Занято",
-    "x": 2468.72,
     "y": -1376.27,
     "price": 0,
     "district": "Сан-Андреас"
@@ -23688,15 +23640,63 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 638,
+    "id": 403,
     "server_id": 14,
     "type": "house",
-    "name": "10 LVL + Набор Архитектора #3",
-    "owner": "Государство",
+    "name": "TATSUKI SQuAD",
+    "owner": "Mesejoshi_Black",
     "status": "Аукцион",
-    "x": -328.5119,
-    "y": 1118.86,
-    "price": 10000000,
+    "x": 2411.22,
+    "y": -5.5777,
+    "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 751,
+    "server_id": 14,
+    "type": "house",
+    "name": "Набор архитектора+деп",
+    "owner": "Suzuki_Sepia",
+    "status": "Аукцион",
+    "x": -2655.45,
+    "y": 985.7849,
+    "price": 5000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1531,
+    "server_id": 14,
+    "type": "house",
+    "name": "Короля не убить",
+    "owner": "Valick_Defomin",
+    "status": "Аукцион",
+    "x": 782.799,
+    "y": -1464.39,
+    "price": 700000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1872,
+    "server_id": 14,
+    "type": "house",
+    "name": "Deppow Imperia",
+    "owner": "Hold_Grey",
+    "status": "Аукцион",
+    "x": 2473.16,
+    "y": -1391.71,
+    "price": 550123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1877,
+    "server_id": 14,
+    "type": "house",
+    "name": "Fort Boyard",
+    "owner": "Tro_Pic",
+    "status": "Аукцион",
+    "x": 2468.72,
+    "y": -1376.27,
+    "price": 550123000,
     "district": "Сан-Андреас"
   },
   {
@@ -23724,15 +23724,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 182,
+    "id": 189,
     "server_id": 14,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Государство",
+    "owner": "Tro_Pic",
     "status": "Аукцион",
-    "x": 1104.78,
-    "y": 1380.93,
-    "price": 10000000,
+    "x": -1981.62,
+    "y": 174.636,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 202,
+    "server_id": 14,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Tro_Pic",
+    "status": "Аукцион",
+    "x": 1183.17,
+    "y": -1315.1,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24592,7 +24604,7 @@
     "server_id": 14,
     "type": "business",
     "name": "Магазин 24/7",
-    "owner": "Mirco_Diamond",
+    "owner": "Jet_Pak",
     "status": "Занято",
     "x": 2820.58,
     "y": -1602.87,
@@ -26512,7 +26524,7 @@
     "server_id": 14,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Mihey_Odesskiy",
+    "owner": "Anna_Exxtazy",
     "status": "Занято",
     "x": -63.12,
     "y": 1208.9,
@@ -26528,6 +26540,18 @@
     "status": "Занято",
     "x": 2029.71,
     "y": 986.64,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 182,
+    "server_id": 14,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Arina_McCoy",
+    "status": "Занято",
+    "x": 1104.78,
+    "y": 1380.93,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -26584,7 +26608,7 @@
     "server_id": 14,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Anna_Exxtazy",
+    "owner": "Mihey_Odesskiy",
     "status": "Занято",
     "x": 158.63,
     "y": -1812.59,
@@ -26600,18 +26624,6 @@
     "status": "Занято",
     "x": -88.37,
     "y": 101.05,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 189,
-    "server_id": 14,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Tro_Pic",
-    "status": "Занято",
-    "x": -1981.62,
-    "y": 174.636,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -26756,18 +26768,6 @@
     "status": "Занято",
     "x": -104.79,
     "y": -309.98,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 202,
-    "server_id": 14,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Tro_Pic",
-    "status": "Занято",
-    "x": 1183.17,
-    "y": -1315.1,
     "price": 0,
     "district": "Сан-Андреас"
   },
