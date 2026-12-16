@@ -2640,18 +2640,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 220,
-    "server_id": 17,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Matthew_McDuck",
-    "status": "Занято",
-    "x": 808.908,
-    "y": -759.291,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 221,
     "server_id": 17,
     "type": "house",
@@ -4040,6 +4028,18 @@
     "status": "Занято",
     "x": 783.875,
     "y": 353.0289,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 337,
+    "server_id": 17,
+    "type": "house",
+    "name": "sex shop",
+    "owner": "Priora_Black",
+    "status": "Занято",
+    "x": 772.468,
+    "y": 348.204,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6244,7 +6244,7 @@
     "server_id": 17,
     "type": "house",
     "name": "Дом",
-    "owner": "Kesha_Memory",
+    "owner": "Nicotine_Dealer",
     "status": "Занято",
     "x": 1639.79,
     "y": 2102.8,
@@ -8572,7 +8572,7 @@
     "server_id": 17,
     "type": "house",
     "name": "Дом",
-    "owner": "Arseniy_Pivo",
+    "owner": "Amail_Savchenko",
     "status": "Занято",
     "x": 1580.14,
     "y": 2708.88,
@@ -10028,18 +10028,6 @@
     "status": "Занято",
     "x": -2284.87,
     "y": 849.708,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 837,
-    "server_id": 17,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Chizhik_Pizhik",
-    "status": "Занято",
-    "x": -2285.11,
-    "y": 829.252,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14452,7 +14440,7 @@
     "server_id": 17,
     "type": "house",
     "name": "Mansory Home",
-    "owner": "Break_Mansory",
+    "owner": "Nicotine_Dealer",
     "status": "Занято",
     "x": -2791.58,
     "y": 130.641,
@@ -21460,7 +21448,7 @@
     "server_id": 17,
     "type": "house",
     "name": "Дом",
-    "owner": "Akira_Kaito",
+    "owner": "h3ronwat3r",
     "status": "Занято",
     "x": 1740.78,
     "y": 2863.36,
@@ -22452,15 +22440,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 337,
+    "id": 220,
     "server_id": 17,
     "type": "house",
-    "name": "sex shop",
-    "owner": "Silhouette_Glock",
+    "name": "Дом",
+    "owner": "Matthew_McDuck",
     "status": "Аукцион",
-    "x": 772.468,
-    "y": 348.204,
-    "price": 250000000,
+    "x": 808.908,
+    "y": -759.291,
+    "price": 4000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 837,
+    "server_id": 17,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Chizhik_Pizhik",
+    "status": "Аукцион",
+    "x": -2285.11,
+    "y": 829.252,
+    "price": 150123123,
     "district": "Сан-Андреас"
   },
   {
@@ -22472,7 +22472,19 @@
     "status": "Аукцион",
     "x": 1801.85,
     "y": 2823.5,
-    "price": 150000000,
+    "price": 100123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 172,
+    "server_id": 17,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Cortez_Banhammer",
+    "status": "Аукцион",
+    "x": 2330.59,
+    "y": 2533.61,
+    "price": 7000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24452,18 +24464,6 @@
     "status": "Занято",
     "x": 2169.41,
     "y": 2795.77,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 172,
-    "server_id": 17,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Cortez_Banhammer",
-    "status": "Занято",
-    "x": 2330.59,
-    "y": 2533.61,
     "price": 0,
     "district": "Сан-Андреас"
   },

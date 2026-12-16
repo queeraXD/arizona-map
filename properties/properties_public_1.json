@@ -6015,7 +6015,7 @@
     "id": 501,
     "server_id": 1,
     "type": "house",
-    "name": "SqFiga",
+    "name": "Здесь живёт 42 братуха",
     "owner": "Combino_Soriado",
     "status": "Занято",
     "x": 1364.67,
@@ -11316,6 +11316,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 944,
+    "server_id": 1,
+    "type": "house",
+    "name": "Дача Геральда",
+    "owner": "Despair_Empressions",
+    "status": "Занято",
+    "x": 2440.7,
+    "y": 1233.05,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 945,
     "server_id": 1,
     "type": "house",
@@ -12828,18 +12840,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1071,
-    "server_id": 1,
-    "type": "house",
-    "name": "Night Castle",
-    "owner": "Brandy_Barrington",
-    "status": "Занято",
-    "x": -2881.11,
-    "y": 790.275,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1072,
     "server_id": 1,
     "type": "house",
@@ -13000,7 +13000,7 @@
     "server_id": 1,
     "type": "house",
     "name": "GraySyndicate",
-    "owner": "Oscar_Extazy",
+    "owner": "Nikolai_Doserovich",
     "status": "Занято",
     "x": -2622.82,
     "y": -99.3328,
@@ -15492,6 +15492,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1296,
+    "server_id": 1,
+    "type": "house",
+    "name": "майнинг ферма №1",
+    "owner": "Romka_Fasik",
+    "status": "Занято",
+    "x": -2510.92,
+    "y": 1053.98,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1297,
     "server_id": 1,
     "type": "house",
@@ -16504,7 +16516,7 @@
     "server_id": 1,
     "type": "house",
     "name": "Sidd",
-    "owner": "Yung_Trapa",
+    "owner": "Linson_Prime",
     "status": "Занято",
     "x": 2700.21,
     "y": -1220.46,
@@ -21540,18 +21552,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1801,
-    "server_id": 1,
-    "type": "house",
-    "name": "Выкуплю Соседние дома, связь АО",
-    "owner": "Mini_Monimo",
-    "status": "Занято",
-    "x": 2495.1,
-    "y": -1366.51,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1802,
     "server_id": 1,
     "type": "house",
@@ -22664,6 +22664,18 @@
     "status": "Занято",
     "x": 1738.37,
     "y": 2861.63,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1897,
+    "server_id": 1,
+    "type": "house",
+    "name": "Ферма 1",
+    "owner": "Despair_Empressions",
+    "status": "Занято",
+    "x": 1751.46,
+    "y": 2868.7,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24096,15 +24108,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 944,
+    "id": 1071,
     "server_id": 1,
     "type": "house",
-    "name": "Дача Геральда",
-    "owner": "Despair_Empressions",
+    "name": "Night Castle",
+    "owner": "Brandy_Barrington",
     "status": "Аукцион",
-    "x": 2440.7,
-    "y": 1233.05,
-    "price": 1700000000,
+    "x": -2881.11,
+    "y": 790.275,
+    "price": 2000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24116,7 +24128,7 @@
     "status": "Аукцион",
     "x": 1817.63,
     "y": -1276.39,
-    "price": 1400000000,
+    "price": 1300000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24144,39 +24156,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1296,
+    "id": 1801,
     "server_id": 1,
     "type": "house",
-    "name": "майнинг ферма №1",
-    "owner": "Ragnar_Lodbrooc",
+    "name": "Выкуплю Соседние дома, связь АО",
+    "owner": "Mini_Monimo",
     "status": "Аукцион",
-    "x": -2510.92,
-    "y": 1053.98,
-    "price": 2500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1897,
-    "server_id": 1,
-    "type": "house",
-    "name": "Ферма 1",
-    "owner": "Despair_Empressions",
-    "status": "Аукцион",
-    "x": 1751.46,
-    "y": 2868.7,
-    "price": 1700000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 306,
-    "server_id": 1,
-    "type": "business",
-    "name": "Body Shop",
-    "owner": "Государство",
-    "status": "Аукцион",
-    "x": 2042.819,
-    "y": 2633.449,
-    "price": 10000000,
+    "x": 2495.1,
+    "y": -1366.51,
+    "price": 1000123123,
     "district": "Сан-Андреас"
   },
   {
@@ -27896,6 +27884,18 @@
     "status": "Занято",
     "x": 2837.842,
     "y": 1392.9,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 306,
+    "server_id": 1,
+    "type": "business",
+    "name": "Body Shop",
+    "owner": "Viktan_Tixan",
+    "status": "Занято",
+    "x": 2042.819,
+    "y": 2633.449,
     "price": 0,
     "district": "Сан-Андреас"
   },
