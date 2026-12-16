@@ -264,6 +264,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 22,
+    "server_id": 22,
+    "type": "house",
+    "name": "Полтавская Галушка",
+    "owner": "Rick_Ross",
+    "status": "Занято",
+    "x": 2191.59,
+    "y": -1275.87,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 23,
     "server_id": 22,
     "type": "house",
@@ -3400,7 +3412,7 @@
     "server_id": 22,
     "type": "house",
     "name": "подснежники",
-    "owner": "Kedroviy_Coldsimens",
+    "owner": "Denis_Way",
     "status": "Занято",
     "x": 2462.37,
     "y": -1011.12,
@@ -6028,7 +6040,7 @@
     "server_id": 22,
     "type": "house",
     "name": "Лилпипике",
-    "owner": "Dinislam_Revival",
+    "owner": "Sos_Krutoy",
     "status": "Занято",
     "x": 1341.49,
     "y": 1930.03,
@@ -6828,18 +6840,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 570,
-    "server_id": 22,
-    "type": "house",
-    "name": "Pussi House",
-    "owner": "Mussi_Pussi",
-    "status": "Занято",
-    "x": 467.118,
-    "y": 1297.86,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 571,
     "server_id": 22,
     "type": "house",
@@ -7124,18 +7124,6 @@
     "status": "Занято",
     "x": -1446.67,
     "y": 2636.7,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 595,
-    "server_id": 22,
-    "type": "house",
-    "name": "Luck",
-    "owner": "Lady_Luck",
-    "status": "Занято",
-    "x": -1444.99,
-    "y": 2653.32,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12459,8 +12447,8 @@
     "id": 1039,
     "server_id": 22,
     "type": "house",
-    "name": "Monsi",
-    "owner": "Monster_High",
+    "name": "Seti ks",
+    "owner": "Set_Himura",
     "status": "Занято",
     "x": -1732.18,
     "y": 1114.92,
@@ -20088,18 +20076,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1675,
-    "server_id": 22,
-    "type": "house",
-    "name": "solo house",
-    "owner": "Hood_Richh",
-    "status": "Занято",
-    "x": 2357.05,
-    "y": 1010.9,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1676,
     "server_id": 22,
     "type": "house",
@@ -21544,7 +21520,7 @@
     "server_id": 22,
     "type": "house",
     "name": "capone",
-    "owner": "Juan_Capone",
+    "owner": "Dely_Winston",
     "status": "Занято",
     "x": 102.345,
     "y": 977.08,
@@ -21844,7 +21820,7 @@
     "server_id": 22,
     "type": "house",
     "name": "Домик Дели:u1f4ab:",
-    "owner": "Dely_Winston",
+    "owner": "Juan_Capone",
     "status": "Занято",
     "x": -86.222,
     "y": 978.036,
@@ -22032,15 +22008,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 22,
+    "id": 570,
     "server_id": 22,
     "type": "house",
-    "name": "Полтавская Галушка",
-    "owner": "Vor_Vzabore",
+    "name": "Pussi House",
+    "owner": "Mussi_Pussi",
     "status": "Аукцион",
-    "x": 2191.59,
-    "y": -1275.87,
-    "price": 3500000000,
+    "x": 467.118,
+    "y": 1297.86,
+    "price": 900000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 595,
+    "server_id": 22,
+    "type": "house",
+    "name": "Luck",
+    "owner": "Lady_Luck",
+    "status": "Аукцион",
+    "x": -1444.99,
+    "y": 2653.32,
+    "price": 1000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1675,
+    "server_id": 22,
+    "type": "house",
+    "name": "solo house",
+    "owner": "Hood_Richh",
+    "status": "Аукцион",
+    "x": 2357.05,
+    "y": 1010.9,
+    "price": 750000000,
     "district": "Сан-Андреас"
   },
   {
