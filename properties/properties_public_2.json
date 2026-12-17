@@ -10368,11 +10368,23 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 865,
+    "server_id": 2,
+    "type": "house",
+    "name": "Татарстан АЛГА",
+    "owner": "Tatar_Nightmare",
+    "status": "Занято",
+    "x": -269.1889,
+    "y": 2504.93,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 866,
     "server_id": 2,
     "type": "house",
     "name": "kwericss",
-    "owner": "Lovec_Pisunov",
+    "owner": "Kriko_Kititsa",
     "status": "Занято",
     "x": -340.7749,
     "y": 2565.41,
@@ -10384,7 +10396,7 @@
     "server_id": 2,
     "type": "house",
     "name": "крутые чувики хаус",
-    "owner": "Kendall_DeWitt",
+    "owner": "Kriko_Kititsa",
     "status": "Занято",
     "x": -327.64,
     "y": 2570.87,
@@ -18676,7 +18688,7 @@
     "server_id": 2,
     "type": "house",
     "name": "LaMirka Gang Bang",
-    "owner": "Lamarka_Desert",
+    "owner": "Mira_Desert",
     "status": "Занято",
     "x": 2788.08,
     "y": 2229.48,
@@ -18688,7 +18700,7 @@
     "server_id": 2,
     "type": "house",
     "name": "LaMirka Gang Bang",
-    "owner": "Lamarka_Desert",
+    "owner": "Mira_Desert",
     "status": "Занято",
     "x": 2787.83,
     "y": 2229.48,
@@ -18700,7 +18712,7 @@
     "server_id": 2,
     "type": "house",
     "name": "LaMirka Gang Bang",
-    "owner": "Lamarka_Desert",
+    "owner": "Mira_Desert",
     "status": "Занято",
     "x": 2794.22,
     "y": 2221.93,
@@ -18712,7 +18724,7 @@
     "server_id": 2,
     "type": "house",
     "name": "LaMirka Gang Bang",
-    "owner": "Lamarka_Desert",
+    "owner": "Mira_Desert",
     "status": "Занято",
     "x": 2794.36,
     "y": 2260.94,
@@ -23940,18 +23952,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 865,
-    "server_id": 2,
-    "type": "house",
-    "name": "Дом кайфовских типов",
-    "owner": "Lovec_Pisunov",
-    "status": "Аукцион",
-    "x": -269.1889,
-    "y": 2504.93,
-    "price": 1000000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1909,
     "server_id": 2,
     "type": "house",
@@ -23964,15 +23964,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 295,
+    "id": 81,
     "server_id": 2,
     "type": "business",
     "name": "Закусочная",
-    "owner": "Vova_Alhamdulillah",
+    "owner": "Martin_Revazz",
     "status": "Аукцион",
-    "x": 2392.56,
-    "y": 2042.21,
-    "price": 333333,
+    "x": 2101.89,
+    "y": 2228.81,
+    "price": 415000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 196,
+    "server_id": 2,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Martin_Revazz",
+    "status": "Аукцион",
+    "x": -2681.61,
+    "y": 583.93,
+    "price": 425000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 350,
+    "server_id": 2,
+    "type": "business",
+    "name": "Магазин одежды",
+    "owner": "Martin_Revazz",
+    "status": "Аукцион",
+    "x": -2373.8,
+    "y": 910.117,
+    "price": 400000,
     "district": "Сан-Андреас"
   },
   {
@@ -24996,18 +25020,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 350,
-    "server_id": 2,
-    "type": "business",
-    "name": "Магазин одежды",
-    "owner": "Martin_Revazz",
-    "status": "Занято",
-    "x": -2373.8,
-    "y": 910.117,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 438,
     "server_id": 2,
     "type": "business",
@@ -25704,18 +25716,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 81,
-    "server_id": 2,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Martin_Revazz",
-    "status": "Занято",
-    "x": 2101.89,
-    "y": 2228.81,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 82,
     "server_id": 2,
     "type": "business",
@@ -26036,6 +26036,18 @@
     "status": "Занято",
     "x": 2472.77,
     "y": 2034.24,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 295,
+    "server_id": 2,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Vova_Alhamdulillah",
+    "status": "Занято",
+    "x": 2392.56,
+    "y": 2042.21,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -26948,18 +26960,6 @@
     "status": "Занято",
     "x": -1548.81,
     "y": 673.91,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 196,
-    "server_id": 2,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Martin_Revazz",
-    "status": "Занято",
-    "x": -2681.61,
-    "y": 583.93,
     "price": 0,
     "district": "Сан-Андреас"
   },

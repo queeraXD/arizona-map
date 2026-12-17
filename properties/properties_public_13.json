@@ -4560,18 +4560,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 380,
-    "server_id": 13,
-    "type": "house",
-    "name": "V_H",
-    "owner": "KaTacTpOqpA",
-    "status": "Занято",
-    "x": 2249.24,
-    "y": 111.165,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 381,
     "server_id": 13,
     "type": "house",
@@ -12216,6 +12204,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1018,
+    "server_id": 13,
+    "type": "house",
+    "name": "берлога",
+    "owner": "Corvette_Underwood",
+    "status": "Занято",
+    "x": -2541.3,
+    "y": 987.9089,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1019,
     "server_id": 13,
     "type": "house",
@@ -12836,18 +12836,6 @@
     "status": "Занято",
     "x": -2905.16,
     "y": 1165.02,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1071,
-    "server_id": 13,
-    "type": "house",
-    "name": "Pasquale corp.",
-    "owner": "Vlad_Vinshester",
-    "status": "Занято",
-    "x": -2905.1,
-    "y": 1154.62,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14688,18 +14676,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1225,
-    "server_id": 13,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Vlad_Vinshester",
-    "status": "Занято",
-    "x": -2904.81,
-    "y": 1111.64,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1226,
     "server_id": 13,
     "type": "house",
@@ -15103,6 +15079,18 @@
     "owner": "Muhammad_Magamedov",
     "status": "Занято",
     "x": -2340.08,
+    "y": 679.963,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1260,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Dota_Tri",
+    "status": "Занято",
+    "x": -2321.81,
     "y": 679.963,
     "price": 0,
     "district": "Сан-Андреас"
@@ -19584,18 +19572,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1634,
-    "server_id": 13,
-    "type": "house",
-    "name": "Arm",
-    "owner": "Nikitos_Tyt",
-    "status": "Занято",
-    "x": 2794.19,
-    "y": 2221.93,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1635,
     "server_id": 13,
     "type": "house",
@@ -21360,18 +21336,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1783,
-    "server_id": 13,
-    "type": "house",
-    "name": "Samurai",
-    "owner": "Kido_Samurai",
-    "status": "Занято",
-    "x": 2468.24,
-    "y": -1431.68,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1784,
     "server_id": 13,
     "type": "house",
@@ -22280,6 +22244,18 @@
     "status": "Занято",
     "x": 2639.13,
     "y": 2185.54,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1860,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Vladimir_Gubdenskiy",
+    "status": "Занято",
+    "x": 2647.11,
+    "y": 2233.06,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23244,39 +23220,63 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1018,
+    "id": 380,
     "server_id": 13,
     "type": "house",
-    "name": "берлога",
-    "owner": "Corvette_Underwood",
+    "name": "V_H",
+    "owner": "KaTacTpOqpA",
     "status": "Аукцион",
-    "x": -2541.3,
-    "y": 987.9089,
+    "x": 2249.24,
+    "y": 111.165,
+    "price": 250123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1071,
+    "server_id": 13,
+    "type": "house",
+    "name": "Pasquale corp.",
+    "owner": "Vlad_Vinshester",
+    "status": "Аукцион",
+    "x": -2905.1,
+    "y": 1154.62,
+    "price": 1000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1225,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Vlad_Vinshester",
+    "status": "Аукцион",
+    "x": -2904.81,
+    "y": 1111.64,
     "price": 300000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1260,
+    "id": 1634,
     "server_id": 13,
     "type": "house",
-    "name": "Дом",
-    "owner": "Serega_Yudin",
+    "name": "Arm",
+    "owner": "Nikitos_Tyt",
     "status": "Аукцион",
-    "x": -2321.81,
-    "y": 679.963,
-    "price": 250000000,
+    "x": 2794.19,
+    "y": 2221.93,
+    "price": 150123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1860,
+    "id": 1783,
     "server_id": 13,
     "type": "house",
-    "name": "Дом",
-    "owner": "Vladimir_Gubdenskiy",
+    "name": "Samurai",
+    "owner": "Kido_Samurai",
     "status": "Аукцион",
-    "x": 2647.11,
-    "y": 2233.06,
-    "price": 299999999,
+    "x": 2468.24,
+    "y": -1431.68,
+    "price": 500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23300,18 +23300,6 @@
     "status": "Аукцион",
     "x": -104.79,
     "y": -309.98,
-    "price": 10000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 314,
-    "server_id": 13,
-    "type": "business",
-    "name": "Body Shop",
-    "owner": "Denis_Mir",
-    "status": "Аукцион",
-    "x": 1004.554,
-    "y": -1356.182,
     "price": 10000000000,
     "district": "Сан-Андреас"
   },
@@ -27116,6 +27104,18 @@
     "status": "Занято",
     "x": 1332.48,
     "y": -1120.468,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 314,
+    "server_id": 13,
+    "type": "business",
+    "name": "Body Shop",
+    "owner": "InMy_Mind",
+    "status": "Занято",
+    "x": 1004.554,
+    "y": -1356.182,
     "price": 0,
     "district": "Сан-Андреас"
   },

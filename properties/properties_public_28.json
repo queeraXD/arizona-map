@@ -6244,7 +6244,7 @@
     "server_id": 28,
     "type": "house",
     "name": "дом Grozy",
-    "owner": "Grozy_Strelkov",
+    "owner": "Zahar_Skwizzik",
     "status": "Занято",
     "x": 1596.87,
     "y": 2093.57,
@@ -11368,7 +11368,7 @@
     "server_id": 28,
     "type": "house",
     "name": "чота чота чота чота",
-    "owner": "[07]Aleksandr_Rockfeler",
+    "owner": "Vitalya_Bob",
     "status": "Занято",
     "x": -2239.09,
     "y": 980.309,
@@ -11648,6 +11648,18 @@
     "status": "Занято",
     "x": -2398.35,
     "y": 2409.29,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 973,
+    "server_id": 28,
+    "type": "house",
+    "name": "Лудоманы Famaly",
+    "owner": "Petro_Vich",
+    "status": "Занято",
+    "x": -2478.74,
+    "y": 2488.76,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12519,7 +12531,7 @@
     "id": 1046,
     "server_id": 28,
     "type": "house",
-    "name": "Qwinside",
+    "name": "endervasya",
     "owner": "Diman_Ybivator",
     "status": "Занято",
     "x": -1872.44,
@@ -19080,18 +19092,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1593,
-    "server_id": 28,
-    "type": "house",
-    "name": "DEKKX",
-    "owner": "Sahsa_Bamovsky",
-    "status": "Занято",
-    "x": 1781.62,
-    "y": 2747.35,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1594,
     "server_id": 28,
     "type": "house",
@@ -19652,18 +19652,6 @@
     "status": "Занято",
     "x": 2824.04,
     "y": 2275.07,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1641,
-    "server_id": 28,
-    "type": "house",
-    "name": "Истинная Болгарка",
-    "owner": "Kagami_Devils",
-    "status": "Занято",
-    "x": 2816.49,
-    "y": 2274.91,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20712,18 +20700,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1729,
-    "server_id": 28,
-    "type": "house",
-    "name": "Хата",
-    "owner": "Kedroviy_Oreh",
-    "status": "Занято",
-    "x": 2615.11,
-    "y": -1220.63,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1730,
     "server_id": 28,
     "type": "house",
@@ -20732,18 +20708,6 @@
     "status": "Занято",
     "x": 2608.15,
     "y": -1220.52,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1731,
-    "server_id": 28,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Kagami_Devils",
-    "status": "Занято",
-    "x": 2615.11,
-    "y": -1229.28,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22368,15 +22332,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 973,
+    "id": 1593,
     "server_id": 28,
     "type": "house",
-    "name": "Лудоманы Famaly",
-    "owner": "Hud_Txd",
+    "name": "DEKKX",
+    "owner": "Sahsa_Bamovsky",
     "status": "Аукцион",
-    "x": -2478.74,
-    "y": 2488.76,
-    "price": 1000000,
+    "x": 1781.62,
+    "y": 2747.35,
+    "price": 50000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1641,
+    "server_id": 28,
+    "type": "house",
+    "name": "Истинная Болгарка",
+    "owner": "Kagami_Devils",
+    "status": "Аукцион",
+    "x": 2816.49,
+    "y": 2274.91,
+    "price": 20000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1729,
+    "server_id": 28,
+    "type": "house",
+    "name": "Хата",
+    "owner": "Kedroviy_Oreh",
+    "status": "Аукцион",
+    "x": 2615.11,
+    "y": -1220.63,
+    "price": 10123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1731,
+    "server_id": 28,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Kagami_Devils",
+    "status": "Аукцион",
+    "x": 2615.11,
+    "y": -1229.28,
+    "price": 20000000,
     "district": "Сан-Андреас"
   },
   {
@@ -26164,7 +26164,7 @@
     "server_id": 28,
     "type": "business",
     "name": "Body Shop",
-    "owner": "Viktor_Kolomenko",
+    "owner": "Sung_Zeng",
     "status": "Занято",
     "x": -20.8111,
     "y": -1548.59,

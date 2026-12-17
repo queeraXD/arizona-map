@@ -327,7 +327,7 @@
     "id": 27,
     "server_id": 21,
     "type": "house",
-    "name": " Arias<3",
+    "name": "Amashi<3",
     "owner": "Enzo_Amashi",
     "status": "Занято",
     "x": 2229.54,
@@ -351,7 +351,7 @@
     "id": 29,
     "server_id": 21,
     "type": "house",
-    "name": "Arias<3",
+    "name": "Amashi<3",
     "owner": "Dante_Amashi",
     "status": "Занято",
     "x": 2191.87,
@@ -3492,6 +3492,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 291,
+    "server_id": 21,
+    "type": "house",
+    "name": "ofisniki family",
+    "owner": "Vanek_Ofisnik",
+    "status": "Занято",
+    "x": 2498.96,
+    "y": -1065.56,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 292,
     "server_id": 21,
     "type": "house",
@@ -4371,8 +4383,8 @@
     "id": 365,
     "server_id": 21,
     "type": "house",
-    "name": "Дом",
-    "owner": "Neo_Reed",
+    "name": "Demons",
+    "owner": "Andrew_Demons",
     "status": "Занято",
     "x": 254.0599,
     "y": -274.3049,
@@ -6996,6 +7008,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 584,
+    "server_id": 21,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Vanek_Ofisnik",
+    "status": "Занято",
+    "x": -219.5899,
+    "y": 2767.46,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 585,
     "server_id": 21,
     "type": "house",
@@ -8176,7 +8200,7 @@
     "server_id": 21,
     "type": "house",
     "name": "Astra 1",
-    "owner": "Lin_Astra",
+    "owner": "Thomas_Reward",
     "status": "Занято",
     "x": 1225.28,
     "y": 2584.96,
@@ -8560,7 +8584,7 @@
     "server_id": 21,
     "type": "house",
     "name": "Дом Олдов",
-    "owner": "Klim_Oldov",
+    "owner": "Philarmonia_Art",
     "status": "Занято",
     "x": 1627.09,
     "y": 2711.79,
@@ -11000,6 +11024,18 @@
     "status": "Занято",
     "x": -2282.07,
     "y": 1089.04,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 922,
+    "server_id": 21,
+    "type": "house",
+    "name": "Grimm",
+    "owner": "Slava_Tesla",
+    "status": "Занято",
+    "x": -2280.46,
+    "y": 1130.83,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15248,6 +15284,18 @@
     "status": "Занято",
     "x": -2690.48,
     "y": 64.5195,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1277,
+    "server_id": 21,
+    "type": "house",
+    "name": "ofisnik family",
+    "owner": "Vanek_Ofisnik",
+    "status": "Занято",
+    "x": -2689.47,
+    "y": 57.0872,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20460,6 +20508,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1712,
+    "server_id": 21,
+    "type": "house",
+    "name": "аксы/обьекты",
+    "owner": "Vanek_Ofisnik",
+    "status": "Занято",
+    "x": 2022.71,
+    "y": 2132.91,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1713,
     "server_id": 21,
     "type": "house",
@@ -21852,30 +21912,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 291,
-    "server_id": 21,
-    "type": "house",
-    "name": "ofisniki family",
-    "owner": "Vanek_Ofisnik",
-    "status": "Аукцион",
-    "x": 2498.96,
-    "y": -1065.56,
-    "price": 100000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 584,
-    "server_id": 21,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Vanek_Ofisnik",
-    "status": "Аукцион",
-    "x": -219.5899,
-    "y": 2767.46,
-    "price": 50000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 614,
     "server_id": 21,
     "type": "house",
@@ -21897,42 +21933,6 @@
     "x": -886.291,
     "y": 1514.59,
     "price": 1000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 922,
-    "server_id": 21,
-    "type": "house",
-    "name": "Grimm",
-    "owner": "Slava_Tesla",
-    "status": "Аукцион",
-    "x": -2280.46,
-    "y": 1130.83,
-    "price": 599000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1277,
-    "server_id": 21,
-    "type": "house",
-    "name": "ofisnik family",
-    "owner": "Vanek_Ofisnik",
-    "status": "Аукцион",
-    "x": -2689.47,
-    "y": 57.0872,
-    "price": 100000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1712,
-    "server_id": 21,
-    "type": "house",
-    "name": "аксы/обьекты",
-    "owner": "Vanek_Ofisnik",
-    "status": "Аукцион",
-    "x": 2022.71,
-    "y": 2132.91,
-    "price": 50000000,
     "district": "Сан-Андреас"
   },
   {
