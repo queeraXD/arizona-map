@@ -9712,7 +9712,7 @@
     "server_id": 15,
     "type": "house",
     "name": "Дом",
-    "owner": "Death_Bringer",
+    "owner": "Vanechka_Implored",
     "status": "Занято",
     "x": -2720.98,
     "y": -120.787,
@@ -9740,6 +9740,18 @@
     "status": "Занято",
     "x": -2721.11,
     "y": -146.664,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 812,
+    "server_id": 15,
+    "type": "house",
+    "name": "money",
+    "owner": "IoIo_IoIo",
+    "status": "Занято",
+    "x": -2723.62,
+    "y": -162.701,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10656,18 +10668,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 890,
-    "server_id": 15,
-    "type": "house",
-    "name": "ferma  ",
-    "owner": "Uzbek_Escobar",
-    "status": "Занято",
-    "x": -2087.62,
-    "y": -2510.66,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 891,
     "server_id": 15,
     "type": "house",
@@ -11180,6 +11180,18 @@
     "status": "Занято",
     "x": -2094.28,
     "y": 745.752,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 934,
+    "server_id": 15,
+    "type": "house",
+    "name": "Дом лича",
+    "owner": "Reacher_Morgue",
+    "status": "Занято",
+    "x": -2112.64,
+    "y": 745.564,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15768,6 +15780,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1317,
+    "server_id": 15,
+    "type": "house",
+    "name": "Rakuzan",
+    "owner": "Cruel_Rakuzan",
+    "status": "Занято",
+    "x": 1105.59,
+    "y": -1562.68,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1318,
     "server_id": 15,
     "type": "house",
@@ -17064,6 +17088,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1426,
+    "server_id": 15,
+    "type": "house",
+    "name": "Деп Условия",
+    "owner": "Farmer_McCloud",
+    "status": "Занято",
+    "x": 1055.0,
+    "y": 2315.2,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1427,
     "server_id": 15,
     "type": "house",
@@ -17288,18 +17324,6 @@
     "status": "Занято",
     "x": 161.5729,
     "y": -1455.81,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1446,
-    "server_id": 15,
-    "type": "house",
-    "name": "|UZB MONOPOLY|",
-    "owner": "Uzbek_Escobar",
-    "status": "Занято",
-    "x": 345.091,
-    "y": -1298.09,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21276,51 +21300,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 812,
+    "id": 890,
     "server_id": 15,
     "type": "house",
-    "name": "money",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": -2723.62,
-    "y": -162.701,
-    "price": 0,
+    "name": "ferma  ",
+    "owner": "Uzbek_Escobar",
+    "status": "Аукцион",
+    "x": -2087.62,
+    "y": -2510.66,
+    "price": 900000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 934,
+    "id": 1446,
     "server_id": 15,
     "type": "house",
-    "name": "Дом лича",
-    "owner": "Reacher_Morgue",
+    "name": "|UZB MONOPOLY|",
+    "owner": "Uzbek_Escobar",
     "status": "Аукцион",
-    "x": -2112.64,
-    "y": 745.564,
-    "price": 500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1317,
-    "server_id": 15,
-    "type": "house",
-    "name": "Rakuzan",
-    "owner": "Cruel_Rakuzan",
-    "status": "Аукцион",
-    "x": 1105.59,
-    "y": -1562.68,
-    "price": 120123,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1426,
-    "server_id": 15,
-    "type": "house",
-    "name": "Деп Условия",
-    "owner": "Farmer_McCloud",
-    "status": "Аукцион",
-    "x": 1055.0,
-    "y": 2315.2,
-    "price": 77777777,
+    "x": 345.091,
+    "y": -1298.09,
+    "price": 1000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24340,7 +24340,7 @@
     "server_id": 15,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Peter_Bilt",
+    "owner": "Vanechka_Implored",
     "status": "Занято",
     "x": -1826.43,
     "y": -566.68,

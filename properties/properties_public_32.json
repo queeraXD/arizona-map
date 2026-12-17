@@ -2688,18 +2688,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 224,
-    "server_id": 32,
-    "type": "house",
-    "name": "набор архитектора",
-    "owner": "Bear_Brick",
-    "status": "Занято",
-    "x": 898.2739,
-    "y": -677.5339,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 225,
     "server_id": 32,
     "type": "house",
@@ -3063,7 +3051,7 @@
     "id": 255,
     "server_id": 32,
     "type": "house",
-    "name": "60ккк",
+    "name": "Дом",
     "owner": "Ruslyana_Dredd",
     "status": "Занято",
     "x": 2005.97,
@@ -9888,6 +9876,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 827,
+    "server_id": 32,
+    "type": "house",
+    "name": "Dungeon 10",
+    "owner": "Screem_Henderson",
+    "status": "Занято",
+    "x": -2724.29,
+    "y": -58.0475,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 828,
     "server_id": 32,
     "type": "house",
@@ -10227,7 +10227,7 @@
     "id": 856,
     "server_id": 32,
     "type": "house",
-    "name": "100ккк",
+    "name": "Дом",
     "owner": "Ruslyana_Dredd",
     "status": "Занято",
     "x": -693.2969,
@@ -10239,7 +10239,7 @@
     "id": 857,
     "server_id": 32,
     "type": "house",
-    "name": "100ккк",
+    "name": "Дом",
     "owner": "Ruslyana_Dredd",
     "status": "Занято",
     "x": -1289.37,
@@ -13260,18 +13260,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1110,
-    "server_id": 32,
-    "type": "house",
-    "name": "DyingLife HOUSE",
-    "owner": "Mag_Istro",
-    "status": "Занято",
-    "x": 1817.72,
-    "y": -1286.74,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1111,
     "server_id": 32,
     "type": "house",
@@ -15836,18 +15824,6 @@
     "status": "Занято",
     "x": 1447.38,
     "y": 361.768,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1325,
-    "server_id": 32,
-    "type": "house",
-    "name": "набор архитектора",
-    "owner": "Makap_Kopita",
-    "status": "Занято",
-    "x": 1461.16,
-    "y": 342.493,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20487,7 +20463,7 @@
     "id": 1741,
     "server_id": 32,
     "type": "house",
-    "name": "5ккк",
+    "name": "Дом",
     "owner": "Ruslyana_Dredd",
     "status": "Занято",
     "x": -838.924,
@@ -22512,15 +22488,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 827,
+    "id": 224,
     "server_id": 32,
     "type": "house",
-    "name": "Dungeon 10",
-    "owner": "Screem_Henderson",
+    "name": "набор архитектора",
+    "owner": "Bear_Brick",
     "status": "Аукцион",
-    "x": -2724.29,
-    "y": -58.0475,
-    "price": 1050000000,
+    "x": 898.2739,
+    "y": -677.5339,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1110,
+    "server_id": 32,
+    "type": "house",
+    "name": "DyingLife HOUSE",
+    "owner": "Mag_Istro",
+    "status": "Аукцион",
+    "x": 1817.72,
+    "y": -1286.74,
+    "price": 800000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1325,
+    "server_id": 32,
+    "type": "house",
+    "name": "набор архитектора",
+    "owner": "Makap_Kopita",
+    "status": "Аукцион",
+    "x": 1461.16,
+    "y": 342.493,
+    "price": 3123123123,
     "district": "Сан-Андреас"
   },
   {

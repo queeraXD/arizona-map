@@ -1912,7 +1912,7 @@
     "server_id": 10,
     "type": "house",
     "name": "Домик Тои",
-    "owner": "Wonder_Ful",
+    "owner": "Sladkaya_Hraznulka",
     "status": "Занято",
     "x": 1196.02,
     "y": -1017.04,
@@ -6336,6 +6336,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 528,
+    "server_id": 10,
+    "type": "house",
+    "name": "Baltassare Dynasty",
+    "owner": "Metka_Doma",
+    "status": "Занято",
+    "x": 2018.48,
+    "y": 2766.55,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 529,
     "server_id": 10,
     "type": "house",
@@ -7016,18 +7028,6 @@
     "status": "Занято",
     "x": -306.5914,
     "y": 2739.557,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 586,
-    "server_id": 10,
-    "type": "house",
-    "name": "immortals",
-    "owner": "Kaban_Melancholy",
-    "status": "Занято",
-    "x": -582.4019,
-    "y": 2712.93,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9344,18 +9344,6 @@
     "status": "Занято",
     "x": -2568.95,
     "y": 794.1749,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 780,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Kaban_Melancholy",
-    "status": "Занято",
-    "x": -2541.29,
-    "y": 733.153,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -16812,18 +16800,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1404,
-    "server_id": 10,
-    "type": "house",
-    "name": "babaya",
-    "owner": "Patch_Borov",
-    "status": "Занято",
-    "x": -2205.38,
-    "y": 744.0059,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1405,
     "server_id": 10,
     "type": "house",
@@ -17708,18 +17684,6 @@
     "status": "Занято",
     "x": -2591.18,
     "y": 944.3229,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1479,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Maloy_Borzyy",
-    "status": "Занято",
-    "x": -2591.17,
-    "y": 960.7509,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19104,6 +19068,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1595,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Denchik_Puma",
+    "status": "Занято",
+    "x": 2751.5,
+    "y": -1936.46,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1596,
     "server_id": 10,
     "type": "house",
@@ -19816,7 +19792,7 @@
     "server_id": 10,
     "type": "house",
     "name": "Домик Тои",
-    "owner": "Wonder_Ful",
+    "owner": "Sladkaya_Hraznulka",
     "status": "Занято",
     "x": 928.6149,
     "y": 2319.31,
@@ -23316,15 +23292,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 528,
+    "id": 1404,
     "server_id": 10,
     "type": "house",
-    "name": "Baltassare Dynasty",
-    "owner": "Metka_Doma",
+    "name": "babaya",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -2205.38,
+    "y": 744.0059,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 586,
+    "server_id": 10,
+    "type": "house",
+    "name": "immortals",
+    "owner": "Kaban_Melancholy",
     "status": "Аукцион",
-    "x": 2018.48,
-    "y": 2766.55,
-    "price": 200123123,
+    "x": -582.4019,
+    "y": 2712.93,
+    "price": 50000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 780,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Kaban_Melancholy",
+    "status": "Аукцион",
+    "x": -2541.29,
+    "y": 733.153,
+    "price": 120000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23340,15 +23340,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1595,
+    "id": 1479,
     "server_id": 10,
     "type": "house",
     "name": "Дом",
-    "owner": "Metka_Doma",
+    "owner": "Maloy_Borzyy",
     "status": "Аукцион",
-    "x": 2751.5,
-    "y": -1936.46,
-    "price": 200123123,
+    "x": -2591.17,
+    "y": 960.7509,
+    "price": 95000000,
     "district": "Сан-Андреас"
   },
   {
