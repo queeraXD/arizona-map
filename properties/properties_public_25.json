@@ -7068,6 +7068,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 589,
+    "server_id": 25,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Karina_Wright",
+    "status": "Занято",
+    "x": -672.9439,
+    "y": 2705.81,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 590,
     "server_id": 25,
     "type": "house",
@@ -9900,18 +9912,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 828,
-    "server_id": 25,
-    "type": "house",
-    "name": "Steiner",
-    "owner": "Icy_Steiner",
-    "status": "Занято",
-    "x": -2721.08,
-    "y": -44.7512,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 829,
     "server_id": 25,
     "type": "house",
@@ -10820,18 +10820,6 @@
     "status": "Занято",
     "x": -2130.12,
     "y": 942.562,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 906,
-    "server_id": 25,
-    "type": "house",
-    "name": "Own$ house",
-    "owner": "Atlantic_Runner",
-    "status": "Занято",
-    "x": -2126.7,
-    "y": 978.411,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12148,7 +12136,7 @@
     "server_id": 25,
     "type": "house",
     "name": "домик скуфа",
-    "owner": "Dimon_Gukovic",
+    "owner": "Dmitriiy_Wiggins",
     "status": "Занято",
     "x": -2541.3,
     "y": 987.9089,
@@ -12884,18 +12872,6 @@
     "status": "Занято",
     "x": -2884.2,
     "y": 995.635,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1080,
-    "server_id": 25,
-    "type": "house",
-    "name": "S. Lastdays",
-    "owner": "Kosynoki_Rambery",
-    "status": "Занято",
-    "x": -2876.04,
-    "y": 980.9829,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14616,18 +14592,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1226,
-    "server_id": 25,
-    "type": "house",
-    "name": "Alonsy 2 SF",
-    "owner": "Karina_Wright",
-    "status": "Занято",
-    "x": -2477.91,
-    "y": 1301.16,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1227,
     "server_id": 25,
     "type": "house",
@@ -15487,18 +15451,6 @@
     "owner": "Kenny_Gazof",
     "status": "Занято",
     "x": -2524.31,
-    "y": -145.865,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1299,
-    "server_id": 25,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Karina_Wright",
-    "status": "Занято",
-    "x": -2541.46,
     "y": -145.865,
     "price": 0,
     "district": "Сан-Андреас"
@@ -19896,18 +19848,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1667,
-    "server_id": 25,
-    "type": "house",
-    "name": "nerealov",
-    "owner": "Mateo_Vargas",
-    "status": "Занято",
-    "x": 2601.05,
-    "y": -1200.18,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1669,
     "server_id": 25,
     "type": "house",
@@ -22012,7 +21952,7 @@
     "server_id": 25,
     "type": "house",
     "name": "KC2D",
-    "owner": "Aleister_Crowley",
+    "owner": "Fernando_Capone",
     "status": "Занято",
     "x": 2468.44,
     "y": -1417.44,
@@ -23664,18 +23604,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 589,
-    "server_id": 25,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Karina_Wright",
-    "status": "Аукцион",
-    "x": -672.9439,
-    "y": 2705.81,
-    "price": 200000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 777,
     "server_id": 25,
     "type": "house",
@@ -23697,6 +23625,30 @@
     "x": -2540.21,
     "y": 883.2,
     "price": 250000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 828,
+    "server_id": 25,
+    "type": "house",
+    "name": "Steiner",
+    "owner": "Icy_Steiner",
+    "status": "Аукцион",
+    "x": -2721.08,
+    "y": -44.7512,
+    "price": 250000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 906,
+    "server_id": 25,
+    "type": "house",
+    "name": "Own$ house",
+    "owner": "Atlantic_Runner",
+    "status": "Аукцион",
+    "x": -2126.7,
+    "y": 978.411,
+    "price": 150123123,
     "district": "Сан-Андреас"
   },
   {
@@ -23724,6 +23676,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1080,
+    "server_id": 25,
+    "type": "house",
+    "name": "S. Lastdays",
+    "owner": "Kosynoki_Rambery",
+    "status": "Аукцион",
+    "x": -2876.04,
+    "y": 980.9829,
+    "price": 150000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1082,
     "server_id": 25,
     "type": "house",
@@ -23748,6 +23712,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1226,
+    "server_id": 25,
+    "type": "house",
+    "name": "Alonsy 2 SF",
+    "owner": "Karina_Wright",
+    "status": "Аукцион",
+    "x": -2477.91,
+    "y": 1301.16,
+    "price": 200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1299,
+    "server_id": 25,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Karina_Wright",
+    "status": "Аукцион",
+    "x": -2541.46,
+    "y": -145.865,
+    "price": 200000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1465,
     "server_id": 25,
     "type": "house",
@@ -23760,6 +23748,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1667,
+    "server_id": 25,
+    "type": "house",
+    "name": "nerealov",
+    "owner": "Mateo_Vargas",
+    "status": "Аукцион",
+    "x": 2601.05,
+    "y": -1200.18,
+    "price": 80000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1668,
     "server_id": 25,
     "type": "house",
@@ -23769,18 +23769,6 @@
     "x": 2357.05,
     "y": 1061.92,
     "price": 100000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 217,
-    "server_id": 25,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Michael_Rapaport",
-    "status": "Аукцион",
-    "x": 2537.82,
-    "y": 2137.12,
-    "price": 8500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25252,7 +25240,7 @@
     "server_id": 25,
     "type": "business",
     "name": "АЗС/Магазин механики",
-    "owner": "Yurii_Boyka",
+    "owner": "Dominic_Barrington",
     "status": "Занято",
     "x": 1381.58,
     "y": 40.6967,
@@ -25684,7 +25672,7 @@
     "server_id": 25,
     "type": "business",
     "name": "Закусочная",
-    "owner": "Yurii_Boyka",
+    "owner": "Dominic_Barrington",
     "status": "Занято",
     "x": -2062.52,
     "y": -60.6291,
@@ -26948,6 +26936,18 @@
     "status": "Занято",
     "x": 2327.86,
     "y": 2421.25,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 217,
+    "server_id": 25,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Michael_Rapaport",
+    "status": "Занято",
+    "x": 2537.82,
+    "y": 2137.12,
     "price": 0,
     "district": "Сан-Андреас"
   },

@@ -2952,18 +2952,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 246,
-    "server_id": 27,
-    "type": "house",
-    "name": "деп усл + НАБОР АРХИТЕКТОРА",
-    "owner": "Ronaldo_Prime",
-    "status": "Занято",
-    "x": 431.881,
-    "y": -1253.44,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 247,
     "server_id": 27,
     "type": "house",
@@ -3332,6 +3320,18 @@
     "status": "Занято",
     "x": 2549.37,
     "y": -1032.24,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 278,
+    "server_id": 27,
+    "type": "house",
+    "name": "Деп условия кратос инта ",
+    "owner": "Sanya_Treppa",
+    "status": "Занято",
+    "x": 2526.83,
+    "y": -1033.53,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -5044,7 +5044,7 @@
     "server_id": 27,
     "type": "house",
     "name": "Exponent house",
-    "owner": "Expo_Nent",
+    "owner": "Windendo_Kawasaki",
     "status": "Занято",
     "x": 1308.05,
     "y": 152.9629,
@@ -5192,6 +5192,18 @@
     "status": "Занято",
     "x": 2284.16,
     "y": -1046.07,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 434,
+    "server_id": 27,
+    "type": "house",
+    "name": "ferma 3",
+    "owner": "Berserk_Berserk",
+    "status": "Занято",
+    "x": 2297.67,
+    "y": -1053.05,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9216,18 +9228,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 770,
-    "server_id": 27,
-    "type": "house",
-    "name": "bop",
-    "owner": "Kapa_Bop",
-    "status": "Занято",
-    "x": -2594.19,
-    "y": 785.1649,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 771,
     "server_id": 27,
     "type": "house",
@@ -9320,18 +9320,6 @@
     "status": "Занято",
     "x": -2550.67,
     "y": 794.174,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 779,
-    "server_id": 27,
-    "type": "house",
-    "name": "bop",
-    "owner": "Kapa_Bop",
-    "status": "Занято",
-    "x": -2568.95,
-    "y": 794.1749,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -16784,6 +16772,18 @@
     "status": "Занято",
     "x": 1105.59,
     "y": -1562.68,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1402,
+    "server_id": 27,
+    "type": "house",
+    "name": "Склад Винограда",
+    "owner": "Grape_Zefirow",
+    "status": "Занято",
+    "x": 1112.2,
+    "y": -1575.21,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24408,27 +24408,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 278,
+    "id": 246,
     "server_id": 27,
     "type": "house",
-    "name": "Деп условия кратос инта ",
-    "owner": "Sanya_Treppa",
+    "name": "Халява",
+    "owner": "Ronaldo_Prime",
     "status": "Аукцион",
-    "x": 2526.83,
-    "y": -1033.53,
-    "price": 600000000,
+    "x": 431.881,
+    "y": -1253.44,
+    "price": 2000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 434,
+    "id": 770,
     "server_id": 27,
     "type": "house",
-    "name": "ferma 3",
-    "owner": "Vit_Hok",
+    "name": "bop",
+    "owner": "Kapa_Bop",
     "status": "Аукцион",
-    "x": 2297.67,
-    "y": -1053.05,
-    "price": 250000000,
+    "x": -2594.19,
+    "y": 785.1649,
+    "price": 450000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 779,
+    "server_id": 27,
+    "type": "house",
+    "name": "bop",
+    "owner": "Kapa_Bop",
+    "status": "Аукцион",
+    "x": -2568.95,
+    "y": 794.1749,
+    "price": 450000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24441,18 +24453,6 @@
     "x": -2433.71,
     "y": 1244.56,
     "price": 400000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1402,
-    "server_id": 27,
-    "type": "house",
-    "name": "Домик у цр Несоши",
-    "owner": "Sergio_Tohok",
-    "status": "Аукцион",
-    "x": 1112.2,
-    "y": -1575.21,
-    "price": 1000000,
     "district": "Сан-Андреас"
   },
   {

@@ -11187,8 +11187,8 @@
     "id": 934,
     "server_id": 15,
     "type": "house",
-    "name": "Дом лича",
-    "owner": "Reacher_Morgue",
+    "name": "ЧБ Record",
+    "owner": "Empty_Rakuzan",
     "status": "Занято",
     "x": -2112.64,
     "y": 745.564,
@@ -15240,18 +15240,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1272,
-    "server_id": 15,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Pin_Kitsune",
-    "status": "Занято",
-    "x": -2433.03,
-    "y": 1264.13,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1273,
     "server_id": 15,
     "type": "house",
@@ -15572,18 +15560,6 @@
     "status": "Занято",
     "x": -2840.23,
     "y": 884.6459,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1300,
-    "server_id": 15,
-    "type": "house",
-    "name": "SANTALEFTABODY",
-    "owner": "Pin_Kitsune",
-    "status": "Занято",
-    "x": -2904.81,
-    "y": 1111.63,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -17084,18 +17060,6 @@
     "status": "Занято",
     "x": 957.4509,
     "y": 2415.15,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1426,
-    "server_id": 15,
-    "type": "house",
-    "name": "Деп Условия",
-    "owner": "Farmer_McCloud",
-    "status": "Занято",
-    "x": 1055.0,
-    "y": 2315.2,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21324,15 +21288,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 198,
+    "id": 1272,
     "server_id": 15,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Vanechka_Implored",
+    "type": "house",
+    "name": "Дом",
+    "owner": "Pin_Kitsune",
     "status": "Аукцион",
-    "x": -1826.43,
-    "y": -566.68,
-    "price": 4000000000,
+    "x": -2433.03,
+    "y": 1264.13,
+    "price": 400000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1300,
+    "server_id": 15,
+    "type": "house",
+    "name": "SANTALEFTABODY",
+    "owner": "Pin_Kitsune",
+    "status": "Аукцион",
+    "x": -2904.81,
+    "y": 1111.63,
+    "price": 400000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1426,
+    "server_id": 15,
+    "type": "house",
+    "name": "Деп Условия",
+    "owner": "Farmer_McCloud",
+    "status": "Аукцион",
+    "x": 1055.0,
+    "y": 2315.2,
+    "price": 300000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24344,6 +24332,18 @@
     "status": "Занято",
     "x": -2400.04,
     "y": 337.43,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 198,
+    "server_id": 15,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Vanechka_Implored",
+    "status": "Занято",
+    "x": -1826.43,
+    "y": -566.68,
     "price": 0,
     "district": "Сан-Андреас"
   },

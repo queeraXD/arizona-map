@@ -1011,7 +1011,7 @@
     "id": 84,
     "server_id": 3,
     "type": "house",
-    "name": "* With love Osobovka *",
+    "name": "*Village Osobovka *",
     "owner": "Majorka_Osobov",
     "status": "Занято",
     "x": 2068.13,
@@ -4852,7 +4852,7 @@
     "server_id": 3,
     "type": "house",
     "name": "Дом",
-    "owner": "Kigo_Pes",
+    "owner": "Big_Brr",
     "status": "Занято",
     "x": 2416.56,
     "y": 17.9109,
@@ -7220,6 +7220,18 @@
     "status": "Занято",
     "x": -1512.91,
     "y": 2646.95,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 602,
+    "server_id": 3,
+    "type": "house",
+    "name": ":ls::la::lk:<3:ln::lo::le::ll:",
+    "owner": "Sak_Noel",
+    "status": "Занято",
+    "x": -1532.87,
+    "y": 2656.68,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18492,18 +18504,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1543,
-    "server_id": 3,
-    "type": "house",
-    "name": "Belov 2",
-    "owner": "Timur_Belov",
-    "status": "Занято",
-    "x": 161.4799,
-    "y": -1455.91,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1544,
     "server_id": 3,
     "type": "house",
@@ -19412,6 +19412,18 @@
     "status": "Занято",
     "x": 2526.07,
     "y": 750.096,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1620,
+    "server_id": 3,
+    "type": "house",
+    "name": "Хатка бобра!",
+    "owner": "Skylite_Ackerman",
+    "status": "Занято",
+    "x": 2073.31,
+    "y": -965.14,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23988,51 +24000,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 602,
+    "id": 1543,
     "server_id": 3,
     "type": "house",
-    "name": ":ls::la::lk:<3:ln::lo::le::ll:",
-    "owner": "Sak_Noel",
+    "name": "Belov 2",
+    "owner": "Timur_Belov",
     "status": "Аукцион",
-    "x": -1532.87,
-    "y": 2656.68,
-    "price": 777777,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1620,
-    "server_id": 3,
-    "type": "house",
-    "name": "хата бомжа",
-    "owner": "Sergio_Tohok",
-    "status": "Аукцион",
-    "x": 2073.31,
-    "y": -965.14,
-    "price": 1000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 73,
-    "server_id": 3,
-    "type": "business",
-    "name": "Магазин 24/7",
-    "owner": "Mart_Watson",
-    "status": "Аукцион",
-    "x": 1657.04,
-    "y": 1741.65,
-    "price": 500000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 94,
-    "server_id": 3,
-    "type": "business",
-    "name": "Бар",
-    "owner": "Mart_Watson",
-    "status": "Аукцион",
-    "x": 1966.2,
-    "y": 1623.14,
-    "price": 500000,
+    "x": 161.4799,
+    "y": -1455.91,
+    "price": 3500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24348,6 +24324,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 94,
+    "server_id": 3,
+    "type": "business",
+    "name": "Бар",
+    "owner": "Mart_Watson",
+    "status": "Занято",
+    "x": 1966.2,
+    "y": 1623.14,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 163,
     "server_id": 3,
     "type": "business",
@@ -24656,6 +24644,18 @@
     "status": "Занято",
     "x": 1998.29,
     "y": 2302.91,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 73,
+    "server_id": 3,
+    "type": "business",
+    "name": "Магазин 24/7",
+    "owner": "Mart_Watson",
+    "status": "Занято",
+    "x": 1657.04,
+    "y": 1741.65,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -28096,7 +28096,7 @@
     "server_id": 3,
     "type": "business",
     "name": "Нефтевышка",
-    "owner": "Riccardo_Greco",
+    "owner": "Wildfire_Dracarys",
     "status": "Занято",
     "x": 353.425,
     "y": 1314.14,
@@ -28108,7 +28108,7 @@
     "server_id": 3,
     "type": "business",
     "name": "Нефтевышка",
-    "owner": "Riccardo_Greco",
+    "owner": "Wildfire_Dracarys",
     "status": "Занято",
     "x": 353.425,
     "y": 1314.14,

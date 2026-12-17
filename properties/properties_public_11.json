@@ -7836,18 +7836,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 653,
-    "server_id": 11,
-    "type": "house",
-    "name": "Сладость",
-    "owner": "Nekit_Os",
-    "status": "Занято",
-    "x": 1977.75,
-    "y": 677.4,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 654,
     "server_id": 11,
     "type": "house",
@@ -9568,7 +9556,7 @@
     "server_id": 11,
     "type": "house",
     "name": "Просто дом ",
-    "owner": "Alina_Schwepsova",
+    "owner": "Penumbra_Aeterna",
     "status": "Занято",
     "x": -2368.82,
     "y": 740.5089,
@@ -10124,6 +10112,30 @@
     "status": "Занято",
     "x": 253.229,
     "y": -1269.99,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 844,
+    "server_id": 11,
+    "type": "house",
+    "name": "дом роверов",
+    "owner": "Aleksandr_Grozney",
+    "status": "Занято",
+    "x": -2227.81,
+    "y": 1080.63,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 845,
+    "server_id": 11,
+    "type": "house",
+    "name": "ХАТКА ЗАГАДКА",
+    "owner": "Vladislav_Znamensky",
+    "status": "Занято",
+    "x": -2209.65,
+    "y": 1079.99,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15252,18 +15264,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1286,
-    "server_id": 11,
-    "type": "house",
-    "name": "Крутi дом",
-    "owner": "Penumbra_Aeterna",
-    "status": "Занято",
-    "x": -2542.51,
-    "y": 951.1959,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1287,
     "server_id": 11,
     "type": "house",
@@ -19944,6 +19944,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1678,
+    "server_id": 11,
+    "type": "house",
+    "name": "consequence domination",
+    "owner": "[18]Bonuska_Octavia",
+    "status": "Занято",
+    "x": 1909.88,
+    "y": -1597.41,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1680,
     "server_id": 11,
     "type": "house",
@@ -20012,18 +20024,6 @@
     "status": "Занято",
     "x": 1622.73,
     "y": 2846.08,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1686,
-    "server_id": 11,
-    "type": "house",
-    "name": "Karma",
-    "owner": "Karma_Delyka",
-    "status": "Занято",
-    "x": 1632.75,
-    "y": 2843.82,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20228,6 +20228,18 @@
     "status": "Занято",
     "x": -923.671,
     "y": -496.9899,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1704,
+    "server_id": 11,
+    "type": "house",
+    "name": "Логово Бомжа",
+    "owner": "Farid_Monopoly",
+    "status": "Занято",
+    "x": 875.5859,
+    "y": -968.8339,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24540,27 +24552,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 844,
+    "id": 653,
     "server_id": 11,
     "type": "house",
-    "name": "GANKER Family",
-    "owner": "Gevorg_Gevorkyan",
+    "name": "Сладость",
+    "owner": "Nekit_Os",
     "status": "Аукцион",
-    "x": -2227.81,
-    "y": 1080.63,
-    "price": 250000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 845,
-    "server_id": 11,
-    "type": "house",
-    "name": "Ganker Family",
-    "owner": "Marlboro_Hatez",
-    "status": "Аукцион",
-    "x": -2209.65,
-    "y": 1079.99,
-    "price": 250000000,
+    "x": 1977.75,
+    "y": 677.4,
+    "price": 1123123,
     "district": "Сан-Андреас"
   },
   {
@@ -24576,6 +24576,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1286,
+    "server_id": 11,
+    "type": "house",
+    "name": "Крутi дом",
+    "owner": "Penumbra_Aeterna",
+    "status": "Аукцион",
+    "x": -2542.51,
+    "y": 951.1959,
+    "price": 350000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1554,
     "server_id": 11,
     "type": "house",
@@ -24584,19 +24596,7 @@
     "status": "Аукцион",
     "x": -2402.42,
     "y": 829.125,
-    "price": 400000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1678,
-    "server_id": 11,
-    "type": "house",
-    "name": "for sell tg @foidpunisher",
-    "owner": "Joey_Quinn",
-    "status": "Аукцион",
-    "x": 1909.88,
-    "y": -1597.41,
-    "price": 1000000000,
+    "price": 350123123,
     "district": "Сан-Андреас"
   },
   {
@@ -24612,15 +24612,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1704,
+    "id": 1686,
     "server_id": 11,
     "type": "house",
-    "name": "Логово Бомжа",
-    "owner": "Air_Markelovani",
+    "name": "Karma",
+    "owner": "Karma_Delyka",
     "status": "Аукцион",
-    "x": 875.5859,
-    "y": -968.8339,
-    "price": 20000000,
+    "x": 1632.75,
+    "y": 2843.82,
+    "price": 650000000,
     "district": "Сан-Андреас"
   },
   {
