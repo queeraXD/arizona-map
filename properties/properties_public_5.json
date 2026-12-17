@@ -2931,7 +2931,7 @@
     "id": 244,
     "server_id": 5,
     "type": "house",
-    "name": "Дом",
+    "name": ":uf259:Velual Family:uf259:",
     "owner": "Luka_Babytape",
     "status": "Занято",
     "x": 354.445,
@@ -4304,18 +4304,6 @@
     "status": "Занято",
     "x": 1059.29,
     "y": -1105.3,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 359,
-    "server_id": 5,
-    "type": "house",
-    "name": "spot",
-    "owner": "Kolba_Savchenko",
-    "status": "Занято",
-    "x": 685.5029,
-    "y": -1421.9,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -7112,18 +7100,6 @@
     "status": "Занято",
     "x": -1478.59,
     "y": 2547.3,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 593,
-    "server_id": 5,
-    "type": "house",
-    "name": "рулетки/ларцы (и все ресы с них",
-    "owner": "Sos_Krutoy",
-    "status": "Занято",
-    "x": -1449.95,
-    "y": 2562.85,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11192,18 +11168,6 @@
     "status": "Занято",
     "x": -2223.64,
     "y": 796.4459,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 933,
-    "server_id": 5,
-    "type": "house",
-    "name": "Miami",
-    "owner": "Slesh_Poel",
-    "status": "Занято",
-    "x": -2205.51,
-    "y": 796.004,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21327,7 +21291,7 @@
     "id": 1778,
     "server_id": 5,
     "type": "house",
-    "name": "Logovo GOS",
+    "name": ":az: Logovo GOS",
     "owner": "Nicolas_Reed",
     "status": "Занято",
     "x": -25.7884,
@@ -21992,18 +21956,6 @@
     "status": "Занято",
     "x": 2794.12,
     "y": 2261.01,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1834,
-    "server_id": 5,
-    "type": "house",
-    "name": "Склад льна",
-    "owner": "Boddy_Black",
-    "status": "Занято",
-    "x": 2794.2,
-    "y": 2268.35,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22976,18 +22928,6 @@
     "status": "Занято",
     "x": -768.617,
     "y": 2765.41,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1916,
-    "server_id": 5,
-    "type": "house",
-    "name": "дрочильня",
-    "owner": "Slesh_Poel",
-    "status": "Занято",
-    "x": -2126.04,
-    "y": 774.0029,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25104,6 +25044,42 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 359,
+    "server_id": 5,
+    "type": "house",
+    "name": "spot",
+    "owner": "Kolba_Savchenko",
+    "status": "Аукцион",
+    "x": 685.5029,
+    "y": -1421.9,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 593,
+    "server_id": 5,
+    "type": "house",
+    "name": "рулетки/ларцы (и все ресы с них",
+    "owner": "Sos_Krutoy",
+    "status": "Аукцион",
+    "x": -1449.95,
+    "y": 2562.85,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 933,
+    "server_id": 5,
+    "type": "house",
+    "name": "Miami",
+    "owner": "Slesh_Poel",
+    "status": "Аукцион",
+    "x": -2205.51,
+    "y": 796.004,
+    "price": 1000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1357,
     "server_id": 5,
     "type": "house",
@@ -25113,6 +25089,30 @@
     "x": -2590.53,
     "y": -158.4909,
     "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1834,
+    "server_id": 5,
+    "type": "house",
+    "name": "набор архитектора",
+    "owner": "Boddy_Black",
+    "status": "Аукцион",
+    "x": 2794.2,
+    "y": 2268.35,
+    "price": 2500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1916,
+    "server_id": 5,
+    "type": "house",
+    "name": "дрочильня",
+    "owner": "Slesh_Poel",
+    "status": "Аукцион",
+    "x": -2126.04,
+    "y": 774.0029,
+    "price": 1000000,
     "district": "Сан-Андреас"
   },
   {

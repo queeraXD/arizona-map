@@ -1071,7 +1071,7 @@
     "id": 89,
     "server_id": 20,
     "type": "house",
-    "name": "продам",
+    "name": "домик",
     "owner": "Ivan_Ostanin",
     "status": "Занято",
     "x": 2016.2,
@@ -3516,18 +3516,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 293,
-    "server_id": 20,
-    "type": "house",
-    "name": "bound smt.",
-    "owner": "Atlantic_Runner",
-    "status": "Занято",
-    "x": 2346.83,
-    "y": -1250.11,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 294,
     "server_id": 20,
     "type": "house",
@@ -5484,6 +5472,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 457,
+    "server_id": 20,
+    "type": "house",
+    "name": "тут обитает риз картель",
+    "owner": "Michael_Kitsune",
+    "status": "Занято",
+    "x": 2069.02,
+    "y": 696.2709,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 458,
     "server_id": 20,
     "type": "house",
@@ -7084,7 +7084,7 @@
     "server_id": 20,
     "type": "house",
     "name": "Третий",
-    "owner": "Banan_Knight",
+    "owner": "Zmey_Gorinich",
     "status": "Занято",
     "x": -1476.21,
     "y": 2563.06,
@@ -9672,18 +9672,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 807,
-    "server_id": 20,
-    "type": "house",
-    "name": "Cartel Empire",
-    "owner": "Autumn_Anoranza",
-    "status": "Занято",
-    "x": -2723.12,
-    "y": -112.97,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 808,
     "server_id": 20,
     "type": "house",
@@ -9776,6 +9764,18 @@
     "status": "Занято",
     "x": -2724.34,
     "y": -191.276,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 816,
+    "server_id": 20,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Michael_Kitsune",
+    "status": "Занято",
+    "x": -2688.33,
+    "y": -175.0939,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11956,7 +11956,7 @@
     "server_id": 20,
     "type": "house",
     "name": "alliance domination",
-    "owner": "Hayler_Bad",
+    "owner": "Autumn_Anoranza",
     "status": "Занято",
     "x": -2373.18,
     "y": 851.663,
@@ -19392,18 +19392,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1618,
-    "server_id": 20,
-    "type": "house",
-    "name": "кузя 1/2",
-    "owner": "Autumn_Anoranza",
-    "status": "Занято",
-    "x": 2011.0,
-    "y": 2168.81,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1619,
     "server_id": 20,
     "type": "house",
@@ -20672,6 +20660,18 @@
     "status": "Занято",
     "x": 2495.39,
     "y": -1391.7,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1725,
+    "server_id": 20,
+    "type": "house",
+    "name": "Martine",
+    "owner": "Martine_Rose",
+    "status": "Занято",
+    "x": 2476.57,
+    "y": -1383.37,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22320,39 +22320,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 457,
+    "id": 293,
     "server_id": 20,
     "type": "house",
-    "name": "тут обитает риз картель",
-    "owner": "Michael_Kitsune",
+    "name": "bound smt.",
+    "owner": "Atlantic_Runner",
     "status": "Аукцион",
-    "x": 2069.02,
-    "y": 696.2709,
-    "price": 600000000,
+    "x": 2346.83,
+    "y": -1250.11,
+    "price": 1000000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 816,
+    "id": 807,
     "server_id": 20,
     "type": "house",
-    "name": "Дом",
-    "owner": "Michael_Kitsune",
+    "name": "Cartel Empire",
+    "owner": "Autumn_Anoranza",
     "status": "Аукцион",
-    "x": -2688.33,
-    "y": -175.0939,
-    "price": 600000000,
+    "x": -2723.12,
+    "y": -112.97,
+    "price": 500000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1725,
+    "id": 1618,
     "server_id": 20,
     "type": "house",
-    "name": "Martine",
-    "owner": "Martine_Rose",
+    "name": "кузя 1/2",
+    "owner": "Autumn_Anoranza",
     "status": "Аукцион",
-    "x": 2476.57,
-    "y": -1383.37,
-    "price": 300000000,
+    "x": 2011.0,
+    "y": 2168.81,
+    "price": 250000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23512,7 +23512,7 @@
     "server_id": 20,
     "type": "business",
     "name": "АЗС/Магазин механики",
-    "owner": "Suetolog_Bekker",
+    "owner": "Troy_Floyd",
     "status": "Занято",
     "x": 1000.11,
     "y": -920.027,
