@@ -9744,18 +9744,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 812,
-    "server_id": 15,
-    "type": "house",
-    "name": "money",
-    "owner": "Igor_Kartopla",
-    "status": "Занято",
-    "x": -2723.62,
-    "y": -162.701,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 813,
     "server_id": 15,
     "type": "house",
@@ -11192,18 +11180,6 @@
     "status": "Занято",
     "x": -2094.28,
     "y": 745.752,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 934,
-    "server_id": 15,
-    "type": "house",
-    "name": "Дом лича",
-    "owner": "Reacher_Morgue",
-    "status": "Занято",
-    "x": -2112.64,
-    "y": 745.564,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15792,18 +15768,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1317,
-    "server_id": 15,
-    "type": "house",
-    "name": "Rakuzan",
-    "owner": "Cruel_Rakuzan",
-    "status": "Занято",
-    "x": 1105.59,
-    "y": -1562.68,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1318,
     "server_id": 15,
     "type": "house",
@@ -17100,18 +17064,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1426,
-    "server_id": 15,
-    "type": "house",
-    "name": "домишко",
-    "owner": "Farmer_McCloud",
-    "status": "Занято",
-    "x": 1055.0,
-    "y": 2315.2,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1427,
     "server_id": 15,
     "type": "house",
@@ -17324,6 +17276,18 @@
     "status": "Занято",
     "x": 2518.62,
     "y": 58.401,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1445,
+    "server_id": 15,
+    "type": "house",
+    "name": "Притон ёпт",
+    "owner": "Vitalya_Ilkiv",
+    "status": "Занято",
+    "x": 161.5729,
+    "y": -1455.81,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -17656,7 +17620,7 @@
     "server_id": 15,
     "type": "house",
     "name": "Santiz Empire | Mining #2",
-    "owner": "Petya_Bifer",
+    "owner": "Boba_McCloud",
     "status": "Занято",
     "x": 2398.37,
     "y": 111.763,
@@ -17848,7 +17812,7 @@
     "server_id": 15,
     "type": "house",
     "name": "Логово Никона Громова",
-    "owner": "Petya_Bifer",
+    "owner": "Farmer_McCloud",
     "status": "Занято",
     "x": 985.8049,
     "y": -1094.39,
@@ -21312,15 +21276,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1445,
+    "id": 812,
     "server_id": 15,
     "type": "house",
-    "name": "Халупа Ot Mark_Dontez",
-    "owner": "Mark_Dontez",
+    "name": "money",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -2723.62,
+    "y": -162.701,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 934,
+    "server_id": 15,
+    "type": "house",
+    "name": "Дом лича",
+    "owner": "Reacher_Morgue",
     "status": "Аукцион",
-    "x": 161.5729,
-    "y": -1455.81,
-    "price": 200000000,
+    "x": -2112.64,
+    "y": 745.564,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1317,
+    "server_id": 15,
+    "type": "house",
+    "name": "Rakuzan",
+    "owner": "Cruel_Rakuzan",
+    "status": "Аукцион",
+    "x": 1105.59,
+    "y": -1562.68,
+    "price": 120123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1426,
+    "server_id": 15,
+    "type": "house",
+    "name": "Деп Условия",
+    "owner": "Farmer_McCloud",
+    "status": "Аукцион",
+    "x": 1055.0,
+    "y": 2315.2,
+    "price": 77777777,
     "district": "Сан-Андреас"
   },
   {

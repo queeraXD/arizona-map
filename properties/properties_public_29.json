@@ -5208,6 +5208,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 434,
+    "server_id": 29,
+    "type": "house",
+    "name": "PattyHouse",
+    "owner": "Nex_Mirage",
+    "status": "Занято",
+    "x": 2297.67,
+    "y": -1053.05,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 435,
     "server_id": 29,
     "type": "house",
@@ -5919,7 +5931,7 @@
     "id": 494,
     "server_id": 29,
     "type": "house",
-    "name": "Дом Босса",
+    "name": "Yamaguchi ",
     "owner": "Ozmin_Yamaguchi",
     "status": "Занято",
     "x": 1464.71,
@@ -9108,18 +9120,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 760,
-    "server_id": 29,
-    "type": "house",
-    "name": "опаратура кириса",
-    "owner": "Metka_Doma",
-    "status": "Занято",
-    "x": -2726.67,
-    "y": 822.992,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 761,
     "server_id": 29,
     "type": "house",
@@ -9860,18 +9860,6 @@
     "status": "Занято",
     "x": -2691.24,
     "y": -134.0,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 823,
-    "server_id": 29,
-    "type": "house",
-    "name": "King Cortez",
-    "owner": "Six_Face",
-    "status": "Занято",
-    "x": -2688.28,
-    "y": -118.0049,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11024,18 +11012,6 @@
     "status": "Занято",
     "x": -2281.41,
     "y": 1046.65,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 920,
-    "server_id": 29,
-    "type": "house",
-    "name": "мяу 3",
-    "owner": "Six_Face",
-    "status": "Занято",
-    "x": -2282.39,
-    "y": 1070.59,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21252,14 +21228,38 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 434,
+    "id": 760,
     "server_id": 29,
     "type": "house",
-    "name": "PattyHouse",
-    "owner": "Nex_Mirage",
+    "name": "опаратура кириса",
+    "owner": "Metka_Doma",
     "status": "Аукцион",
-    "x": 2297.67,
-    "y": -1053.05,
+    "x": -2726.67,
+    "y": 822.992,
+    "price": 300123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 823,
+    "server_id": 29,
+    "type": "house",
+    "name": "King Cortez",
+    "owner": "Six_Face",
+    "status": "Аукцион",
+    "x": -2688.28,
+    "y": -118.0049,
+    "price": 300000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 920,
+    "server_id": 29,
+    "type": "house",
+    "name": "мяу 3",
+    "owner": "Six_Face",
+    "status": "Аукцион",
+    "x": -2282.39,
+    "y": 1070.59,
     "price": 350000000,
     "district": "Сан-Андреас"
   },
@@ -22048,7 +22048,7 @@
     "server_id": 29,
     "type": "business",
     "name": "Магазин 24/7",
-    "owner": "Night_Sosiska",
+    "owner": "Sweet_Tea",
     "status": "Занято",
     "x": 1136.02,
     "y": -897.176,
