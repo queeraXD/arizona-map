@@ -1596,18 +1596,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 133,
-    "server_id": 9,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Six_Onenine",
-    "status": "Занято",
-    "x": 1762.4,
-    "y": -2102.1,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 134,
     "server_id": 9,
     "type": "house",
@@ -5192,18 +5180,6 @@
     "status": "Занято",
     "x": 2279.2,
     "y": -1076.63,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 433,
-    "server_id": 9,
-    "type": "house",
-    "name": "Камперка",
-    "owner": "Kent_Camper",
-    "status": "Занято",
-    "x": 2284.16,
-    "y": -1046.07,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15996,18 +15972,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1334,
-    "server_id": 9,
-    "type": "house",
-    "name": "Patrick House",
-    "owner": "Six_Onenine",
-    "status": "Занято",
-    "x": -2224.92,
-    "y": 902.6619,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1335,
     "server_id": 9,
     "type": "house",
@@ -16048,7 +16012,7 @@
     "server_id": 9,
     "type": "house",
     "name": "West House 2",
-    "owner": "[10]Shadow_Dreams",
+    "owner": "Nika_Jlucova",
     "status": "Занято",
     "x": -2158.67,
     "y": 889.122,
@@ -21016,7 +20980,7 @@
     "server_id": 9,
     "type": "house",
     "name": "Майнг+Аритекроп",
-    "owner": "Artyom_Bogov",
+    "owner": "Waldemar_Morenno",
     "status": "Занято",
     "x": 471.8059,
     "y": 1414.51,
@@ -23916,6 +23880,42 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 133,
+    "server_id": 9,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Six_Onenine",
+    "status": "Аукцион",
+    "x": 1762.4,
+    "y": -2102.1,
+    "price": 2500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 433,
+    "server_id": 9,
+    "type": "house",
+    "name": "Камперка",
+    "owner": "Kent_Camper",
+    "status": "Аукцион",
+    "x": 2284.16,
+    "y": -1046.07,
+    "price": 3200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1334,
+    "server_id": 9,
+    "type": "house",
+    "name": "шкаф",
+    "owner": "Six_Onenine",
+    "status": "Аукцион",
+    "x": -2224.92,
+    "y": 902.6619,
+    "price": 1700000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1898,
     "server_id": 9,
     "type": "house",
@@ -23928,18 +23928,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 3,
-    "server_id": 9,
-    "type": "business",
-    "name": "Бар",
-    "owner": "Lizka_Vaginka",
-    "status": "Аукцион",
-    "x": 2421.52,
-    "y": -1219.25,
-    "price": 10000000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 5,
     "server_id": 9,
     "type": "business",
@@ -23948,7 +23936,7 @@
     "status": "Аукцион",
     "x": 2309.79,
     "y": -1643.68,
-    "price": 10000000000,
+    "price": 500123,
     "district": "Сан-Андреас"
   },
   {
@@ -24140,6 +24128,18 @@
     "status": "Занято",
     "x": 776.731,
     "y": 1871.36,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 3,
+    "server_id": 9,
+    "type": "business",
+    "name": "Бар",
+    "owner": "Ars_Dagestan",
+    "status": "Занято",
+    "x": 2421.52,
+    "y": -1219.25,
     "price": 0,
     "district": "Сан-Андреас"
   },
