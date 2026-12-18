@@ -3084,6 +3084,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 257,
+    "server_id": 20,
+    "type": "house",
+    "name": "Предприятие 3826",
+    "owner": "Cherniy_Savchenko",
+    "status": "Занято",
+    "x": 2122.32,
+    "y": -970.3649,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 258,
+    "server_id": 20,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Slardar_Rose",
+    "status": "Занято",
+    "x": 2131.66,
+    "y": -973.916,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 259,
     "server_id": 20,
     "type": "house",
@@ -4524,18 +4548,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 379,
-    "server_id": 20,
-    "type": "house",
-    "name": "Recorti dynasty",
-    "owner": "Aqua_Recorti",
-    "status": "Занято",
-    "x": 2269.37,
-    "y": 110.9479,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 380,
     "server_id": 20,
     "type": "house",
@@ -5816,6 +5828,18 @@
     "status": "Занято",
     "x": 2094.08,
     "y": 774.7,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 488,
+    "server_id": 20,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Roblox_Bald",
+    "status": "Занято",
+    "x": 2093.41,
+    "y": 730.4819,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15516,18 +15540,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1298,
-    "server_id": 20,
-    "type": "house",
-    "name": "точно не дом",
-    "owner": "Egi_Pet",
-    "status": "Занято",
-    "x": -2524.31,
-    "y": -145.865,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1299,
     "server_id": 20,
     "type": "house",
@@ -19356,18 +19368,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1618,
-    "server_id": 20,
-    "type": "house",
-    "name": "кузя 1/2",
-    "owner": "Michael_Kitsune",
-    "status": "Занято",
-    "x": 2011.0,
-    "y": 2168.81,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1619,
     "server_id": 20,
     "type": "house",
@@ -22296,39 +22296,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 257,
+    "id": 379,
     "server_id": 20,
     "type": "house",
-    "name": "Предприятие 3826",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 2122.32,
-    "y": -970.3649,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 258,
-    "server_id": 20,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 2131.66,
-    "y": -973.916,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 488,
-    "server_id": 20,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 2093.41,
-    "y": 730.4819,
-    "price": 0,
+    "name": "Recorti dynasty",
+    "owner": "Aqua_Recorti",
+    "status": "Аукцион",
+    "x": 2269.37,
+    "y": 110.9479,
+    "price": 3000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22353,6 +22329,42 @@
     "x": -2688.33,
     "y": -175.0939,
     "price": 600000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1298,
+    "server_id": 20,
+    "type": "house",
+    "name": "точно не дом",
+    "owner": "Egi_Pet",
+    "status": "Аукцион",
+    "x": -2524.31,
+    "y": -145.865,
+    "price": 450123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1618,
+    "server_id": 20,
+    "type": "house",
+    "name": "кузя 1/2",
+    "owner": "Michael_Kitsune",
+    "status": "Аукцион",
+    "x": 2011.0,
+    "y": 2168.81,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 193,
+    "server_id": 20,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Just_Nasvai",
+    "status": "Аукцион",
+    "x": 2405.02,
+    "y": -1933.97,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25304,18 +25316,6 @@
     "status": "Занято",
     "x": 1136.97,
     "y": -1456.62,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 193,
-    "server_id": 20,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Just_Nasvai",
-    "status": "Занято",
-    "x": 2405.02,
-    "y": -1933.97,
     "price": 0,
     "district": "Сан-Андреас"
   },
