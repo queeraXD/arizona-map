@@ -4563,7 +4563,7 @@
     "id": 380,
     "server_id": 13,
     "type": "house",
-    "name": "V_H",
+    "name": "мне Бог судья ",
     "owner": "Ferdinand_Nilson",
     "status": "Занято",
     "x": 2249.24,
@@ -7372,7 +7372,7 @@
     "server_id": 13,
     "type": "house",
     "name": "Caramelion Empire",
-    "owner": "Mika_Torson",
+    "owner": "Lovec_Dakses",
     "status": "Занято",
     "x": -884.163,
     "y": 1553.25,
@@ -11040,6 +11040,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 920,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Corrupt_King",
+    "status": "Занято",
+    "x": -2282.39,
+    "y": 1070.59,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 921,
     "server_id": 13,
     "type": "house",
@@ -11151,7 +11163,7 @@
     "id": 930,
     "server_id": 13,
     "type": "house",
-    "name": "Дом",
+    "name": "Дача Титана",
     "owner": "Ghost_Himuro",
     "status": "Занято",
     "x": -2017.23,
@@ -11504,18 +11516,6 @@
     "status": "Занято",
     "x": -2158.75,
     "y": 786.197,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 960,
-    "server_id": 13,
-    "type": "house",
-    "name": "майнинг",
-    "owner": "Guppy_Puzirik",
-    "status": "Занято",
-    "x": -2158.94,
-    "y": 769.9379,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -17112,18 +17112,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1427,
-    "server_id": 13,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Denis_Frolov",
-    "status": "Занято",
-    "x": 928.6149,
-    "y": 2319.31,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1428,
     "server_id": 13,
     "type": "house",
@@ -21864,18 +21852,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1826,
-    "server_id": 13,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Denis_Mir",
-    "status": "Занято",
-    "x": 1789.78,
-    "y": 2778.62,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1827,
     "server_id": 13,
     "type": "house",
@@ -23244,15 +23220,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 920,
+    "id": 960,
+    "server_id": 13,
+    "type": "house",
+    "name": "майнинг",
+    "owner": "Guppy_Puzirik",
+    "status": "Аукцион",
+    "x": -2158.94,
+    "y": 769.9379,
+    "price": 150123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1427,
     "server_id": 13,
     "type": "house",
     "name": "Дом",
-    "owner": "Raf_Cry",
+    "owner": "Denis_Frolov",
     "status": "Аукцион",
-    "x": -2282.39,
-    "y": 1070.59,
-    "price": 50123123,
+    "x": 928.6149,
+    "y": 2319.31,
+    "price": 450123123,
     "district": "Сан-Андреас"
   },
   {
@@ -23280,6 +23268,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1826,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Denis_Mir",
+    "status": "Аукцион",
+    "x": 1789.78,
+    "y": 2778.62,
+    "price": 200000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1885,
     "server_id": 13,
     "type": "house",
@@ -23289,6 +23289,18 @@
     "x": -284.8619,
     "y": 867.7139,
     "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 201,
+    "server_id": 13,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Young_Scam",
+    "status": "Аукцион",
+    "x": -104.79,
+    "y": -309.98,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -26336,18 +26348,6 @@
     "status": "Занято",
     "x": -1983.44,
     "y": 127.66,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 201,
-    "server_id": 13,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Young_Scam",
-    "status": "Занято",
-    "x": -104.79,
-    "y": -309.98,
     "price": 0,
     "district": "Сан-Андреас"
   },
