@@ -4992,6 +4992,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 416,
+    "server_id": 21,
+    "type": "house",
+    "name": "*opium",
+    "owner": "Kacura_Daiki",
+    "status": "Занято",
+    "x": 1303.1,
+    "y": 186.9129,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 417,
     "server_id": 21,
     "type": "house",
@@ -5048,18 +5060,6 @@
     "status": "Занято",
     "x": 1308.05,
     "y": 152.9629,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 422,
-    "server_id": 21,
-    "type": "house",
-    "name": "*opium",
-    "owner": "Highschool_Dropout",
-    "status": "Занято",
-    "x": 1312.43,
-    "y": 170.811,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6104,6 +6104,18 @@
     "status": "Занято",
     "x": -2219.84,
     "y": -2400.34,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 510,
+    "server_id": 21,
+    "type": "house",
+    "name": "farm triad",
+    "owner": "Enzo_Amashi",
+    "status": "Занято",
+    "x": 1320.17,
+    "y": 1976.19,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -7272,18 +7284,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 608,
-    "server_id": 21,
-    "type": "house",
-    "name": "Temshik ",
-    "owner": "Den_Temshik",
-    "status": "Занято",
-    "x": -766.3779,
-    "y": 1614.21,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 609,
     "server_id": 21,
     "type": "house",
@@ -7359,8 +7359,8 @@
     "id": 615,
     "server_id": 21,
     "type": "house",
-    "name": "<3 KuvaldaVillage <3",
-    "owner": "Andrey_Volshebnik",
+    "name": "битки 2",
+    "owner": "Timofey_Fenibroodov",
     "status": "Занято",
     "x": -905.638,
     "y": 1543.5,
@@ -11236,7 +11236,7 @@
     "server_id": 21,
     "type": "house",
     "name": "ofisnik family 5",
-    "owner": "Kirill_Mefedronov",
+    "owner": "Vova_Taliban",
     "status": "Занято",
     "x": -2048.26,
     "y": 796.4689,
@@ -11880,6 +11880,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 994,
+    "server_id": 21,
+    "type": "house",
+    "name": "gg love",
+    "owner": "Korol_Kazanov",
+    "status": "Занято",
+    "x": -2321.64,
+    "y": 797.465,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 995,
     "server_id": 21,
     "type": "house",
@@ -12452,18 +12464,6 @@
     "status": "Занято",
     "x": -1742.51,
     "y": 1174.37,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1043,
-    "server_id": 21,
-    "type": "house",
-    "name": "Empire",
-    "owner": "Deff_Morgan",
-    "status": "Занято",
-    "x": -1761.0,
-    "y": 1174.23,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21876,27 +21876,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 416,
+    "id": 422,
     "server_id": 21,
     "type": "house",
     "name": "*opium",
-    "owner": "Государство",
+    "owner": "Highschool_Dropout",
     "status": "Аукцион",
-    "x": 1303.1,
-    "y": 186.9129,
-    "price": 10000000,
+    "x": 1312.43,
+    "y": 170.811,
+    "price": 150123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 510,
+    "id": 608,
     "server_id": 21,
     "type": "house",
-    "name": "farm triad",
-    "owner": "Государство",
+    "name": "Temshik ",
+    "owner": "Den_Temshik",
     "status": "Аукцион",
-    "x": 1320.17,
-    "y": 1976.19,
-    "price": 10000000,
+    "x": -766.3779,
+    "y": 1614.21,
+    "price": 300000000,
     "district": "Сан-Андреас"
   },
   {
@@ -21912,15 +21912,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 994,
+    "id": 1043,
     "server_id": 21,
     "type": "house",
-    "name": "gg love",
-    "owner": "Svyatoi_Istochnik",
+    "name": "Empire",
+    "owner": "Deff_Morgan",
     "status": "Аукцион",
-    "x": -2321.64,
-    "y": 797.465,
-    "price": 150123123,
+    "x": -1761.0,
+    "y": 1174.23,
+    "price": 300123123,
     "district": "Сан-Андреас"
   },
   {

@@ -1152,18 +1152,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 96,
-    "server_id": 1,
-    "type": "house",
-    "name": "Домик мистера Фримэна",
-    "owner": "Dead_Freeman",
-    "status": "Занято",
-    "x": 2673.33,
-    "y": -2020.14,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 97,
     "server_id": 1,
     "type": "house",
@@ -7356,18 +7344,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 613,
-    "server_id": 1,
-    "type": "house",
-    "name": "pes family",
-    "owner": "Inj_Ury",
-    "status": "Занято",
-    "x": -881.6329,
-    "y": 1562.08,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 614,
     "server_id": 1,
     "type": "house",
@@ -9336,6 +9312,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 779,
+    "server_id": 1,
+    "type": "house",
+    "name": "pes family",
+    "owner": "LordOf_TheMysteries",
+    "status": "Занято",
+    "x": -2568.95,
+    "y": 794.1749,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 780,
     "server_id": 1,
     "type": "house",
@@ -11292,18 +11280,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 944,
-    "server_id": 1,
-    "type": "house",
-    "name": "Дача Геральда",
-    "owner": "Despair_Empressions",
-    "status": "Занято",
-    "x": 2440.7,
-    "y": 1233.05,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 945,
     "server_id": 1,
     "type": "house",
@@ -12812,6 +12788,18 @@
     "status": "Занято",
     "x": -2882.68,
     "y": 736.822,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1071,
+    "server_id": 1,
+    "type": "house",
+    "name": "Night Castle",
+    "owner": "King_Getty",
+    "status": "Занято",
+    "x": -2881.11,
+    "y": 790.275,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14508,18 +14496,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1214,
-    "server_id": 1,
-    "type": "house",
-    "name": "деп условия",
-    "owner": "Cedy_Morris",
-    "status": "Занято",
-    "x": -2621.02,
-    "y": -134.7359,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1215,
     "server_id": 1,
     "type": "house",
@@ -15883,18 +15859,6 @@
     "owner": "Donnie_Gallagher",
     "status": "Занято",
     "x": -2223.93,
-    "y": 744.0079,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1329,
-    "server_id": 1,
-    "type": "house",
-    "name": "Querti Empire",
-    "owner": "Alexander_Timberland",
-    "status": "Занято",
-    "x": -2205.32,
     "y": 744.0079,
     "price": 0,
     "district": "Сан-Андреас"
@@ -22668,18 +22632,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1897,
-    "server_id": 1,
-    "type": "house",
-    "name": "Ферма 1",
-    "owner": "Despair_Empressions",
-    "status": "Занято",
-    "x": 1751.46,
-    "y": 2868.7,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1898,
     "server_id": 1,
     "type": "house",
@@ -23007,7 +22959,7 @@
     "id": 1925,
     "server_id": 1,
     "type": "house",
-    "name": "bomj house",
+    "name": "Хата Гонни",
     "owner": "Gonny_Montana",
     "status": "Занято",
     "x": 1739.45,
@@ -23168,6 +23120,18 @@
     "status": "Занято",
     "x": 2639.12,
     "y": 2185.54,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1939,
+    "server_id": 1,
+    "type": "house",
+    "name": "Хата Гонни",
+    "owner": "Gonny_Montana",
+    "status": "Занято",
+    "x": 2643.7,
+    "y": 2195.56,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24096,6 +24060,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 96,
+    "server_id": 1,
+    "type": "house",
+    "name": "Домик мистера Фримэна",
+    "owner": "Dead_Freeman",
+    "status": "Аукцион",
+    "x": 2673.33,
+    "y": -2020.14,
+    "price": 6000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 613,
+    "server_id": 1,
+    "type": "house",
+    "name": "pes family",
+    "owner": "Inj_Ury",
+    "status": "Аукцион",
+    "x": -881.6329,
+    "y": 1562.08,
+    "price": 1500000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 689,
     "server_id": 1,
     "type": "house",
@@ -24104,31 +24092,19 @@
     "status": "Аукцион",
     "x": 1313.78,
     "y": 2610.19,
-    "price": 2000000000,
+    "price": 1000000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 779,
+    "id": 944,
     "server_id": 1,
     "type": "house",
-    "name": "pes family",
-    "owner": "LordOf_TheMysteries",
+    "name": "Дача Геральда",
+    "owner": "Despair_Empressions",
     "status": "Аукцион",
-    "x": -2568.95,
-    "y": 794.1749,
-    "price": 1999000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1071,
-    "server_id": 1,
-    "type": "house",
-    "name": "Night Castle",
-    "owner": "King_Getty",
-    "status": "Аукцион",
-    "x": -2881.11,
-    "y": 790.275,
-    "price": 3000000000,
+    "x": 2440.7,
+    "y": 1233.05,
+    "price": 1500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24144,6 +24120,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1214,
+    "server_id": 1,
+    "type": "house",
+    "name": "деп условия",
+    "owner": "Cedy_Morris",
+    "status": "Аукцион",
+    "x": -2621.02,
+    "y": -134.7359,
+    "price": 2400000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1329,
+    "server_id": 1,
+    "type": "house",
+    "name": "Querti Empire",
+    "owner": "Alexander_Timberland",
+    "status": "Аукцион",
+    "x": -2205.32,
+    "y": 744.0079,
+    "price": 2500000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1345,
     "server_id": 1,
     "type": "house",
@@ -24156,14 +24156,14 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1939,
+    "id": 1897,
     "server_id": 1,
     "type": "house",
-    "name": "Майнинг ферма №13 (20/20)",
-    "owner": "Kevin_Obama",
+    "name": "Ферма 1",
+    "owner": "Despair_Empressions",
     "status": "Аукцион",
-    "x": 2643.7,
-    "y": 2195.56,
+    "x": 1751.46,
+    "y": 2868.7,
     "price": 1500000000,
     "district": "Сан-Андреас"
   },

@@ -3168,18 +3168,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 264,
-    "server_id": 7,
-    "type": "house",
-    "name": "Huggy",
-    "owner": "Lueur_Ephemere",
-    "status": "Занято",
-    "x": 2334.74,
-    "y": -1203.82,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 265,
     "server_id": 7,
     "type": "house",
@@ -6200,6 +6188,18 @@
     "status": "Занято",
     "x": 1595.71,
     "y": 2038.28,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 517,
+    "server_id": 7,
+    "type": "house",
+    "name": "С набором архитектора",
+    "owner": "Henry_Automate",
+    "status": "Занято",
+    "x": 1641.34,
+    "y": 2044.78,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11100,18 +11100,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 926,
-    "server_id": 7,
-    "type": "house",
-    "name": "Дом",
-    "owner": "LosHuesos_Savchenko",
-    "status": "Занято",
-    "x": -2228.04,
-    "y": 1079.82,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 927,
     "server_id": 7,
     "type": "house",
@@ -15608,18 +15596,6 @@
     "status": "Занято",
     "x": -2593.41,
     "y": 874.859,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1302,
-    "server_id": 7,
-    "type": "house",
-    "name": "Фулл улучшенный шкаф +деп",
-    "owner": "Sergey_Stotsky",
-    "status": "Занято",
-    "x": -2593.7,
-    "y": 845.341,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23136,6 +23112,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1930,
+    "server_id": 7,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Alex_Drive",
+    "status": "Занято",
+    "x": 2541.53,
+    "y": 1213.48,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1931,
     "server_id": 7,
     "type": "house",
@@ -23468,6 +23456,18 @@
     "status": "Занято",
     "x": 2492.19,
     "y": -1398.81,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1959,
+    "server_id": 7,
+    "type": "house",
+    "name": "ТЮЗ ",
+    "owner": "Ivan_Boston",
+    "status": "Занято",
+    "x": 2476.45,
+    "y": -1391.66,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24020,18 +24020,6 @@
     "status": "Занято",
     "x": 2487.27,
     "y": -1410.34,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 2006,
-    "server_id": 7,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Despair_Empressions",
-    "status": "Занято",
-    "x": 2492.17,
-    "y": -1417.44,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25488,15 +25476,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 517,
+    "id": 264,
     "server_id": 7,
     "type": "house",
-    "name": "С набором архитектора",
-    "owner": "Henry_Automate",
+    "name": "Huggy",
+    "owner": "Lueur_Ephemere",
     "status": "Аукцион",
-    "x": 1641.34,
-    "y": 2044.78,
-    "price": 10000000000,
+    "x": 2334.74,
+    "y": -1203.82,
+    "price": 3000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 926,
+    "server_id": 7,
+    "type": "house",
+    "name": "Дом",
+    "owner": "LosHuesos_Savchenko",
+    "status": "Аукцион",
+    "x": -2228.04,
+    "y": 1079.82,
+    "price": 3000123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1302,
+    "server_id": 7,
+    "type": "house",
+    "name": "Фулл улучшенный шкаф +деп",
+    "owner": "Sergey_Stotsky",
+    "status": "Аукцион",
+    "x": -2593.7,
+    "y": 845.341,
+    "price": 3000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25512,27 +25524,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1930,
+    "id": 2006,
     "server_id": 7,
     "type": "house",
     "name": "Дом",
-    "owner": "Alexandr_Doroga",
+    "owner": "Despair_Empressions",
     "status": "Аукцион",
-    "x": 2541.53,
-    "y": 1213.48,
-    "price": 2500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1959,
-    "server_id": 7,
-    "type": "house",
-    "name": "ТЮЗ ",
-    "owner": "Ivan_Boston",
-    "status": "Аукцион",
-    "x": 2476.45,
-    "y": -1391.66,
-    "price": 2300000000,
+    "x": 2492.17,
+    "y": -1417.44,
+    "price": 3000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25576,7 +25576,7 @@
     "server_id": 7,
     "type": "business",
     "name": "Амуниция/Тир",
-    "owner": "Aida_Pacani",
+    "owner": "Igoryauskes_Nishi",
     "status": "Занято",
     "x": 242.897,
     "y": -178.385,

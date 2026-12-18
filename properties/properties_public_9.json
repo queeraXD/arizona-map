@@ -1596,6 +1596,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 133,
+    "server_id": 9,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Ice_Lo",
+    "status": "Занято",
+    "x": 1762.4,
+    "y": -2102.1,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 134,
     "server_id": 9,
     "type": "house",
@@ -5180,6 +5192,18 @@
     "status": "Занято",
     "x": 2279.2,
     "y": -1076.63,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 433,
+    "server_id": 9,
+    "type": "house",
+    "name": "Камперка",
+    "owner": "Waldemor_Mason",
+    "status": "Занято",
+    "x": 2284.16,
+    "y": -1046.07,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -13200,18 +13224,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1103,
-    "server_id": 9,
-    "type": "house",
-    "name": "Julian Empire",
-    "owner": "OGospodi_Savchenko",
-    "status": "Занято",
-    "x": 1746.19,
-    "y": 2767.45,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1104,
     "server_id": 9,
     "type": "house",
@@ -15968,6 +15980,18 @@
     "status": "Занято",
     "x": -2233.26,
     "y": 830.6589,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1334,
+    "server_id": 9,
+    "type": "house",
+    "name": "шкаф",
+    "owner": "Billie_EiIish",
+    "status": "Занято",
+    "x": -2224.92,
+    "y": 902.6619,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20964,18 +20988,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1752,
-    "server_id": 9,
-    "type": "house",
-    "name": "Майнг+Аритекроп",
-    "owner": "Night_Sosiska",
-    "status": "Занято",
-    "x": 475.7369,
-    "y": 1394.56,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1753,
     "server_id": 9,
     "type": "house",
@@ -23880,39 +23892,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 133,
+    "id": 1103,
     "server_id": 9,
     "type": "house",
-    "name": "Дом",
-    "owner": "Six_Onenine",
+    "name": "Julian Empire",
+    "owner": "OGospodi_Savchenko",
     "status": "Аукцион",
-    "x": 1762.4,
-    "y": -2102.1,
-    "price": 2500000000,
+    "x": 1746.19,
+    "y": 2767.45,
+    "price": 1000123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 433,
+    "id": 1752,
     "server_id": 9,
     "type": "house",
-    "name": "Камперка",
-    "owner": "Kent_Camper",
+    "name": "Майнг+Аритекроп",
+    "owner": "Night_Sosiska",
     "status": "Аукцион",
-    "x": 2284.16,
-    "y": -1046.07,
-    "price": 3200000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1334,
-    "server_id": 9,
-    "type": "house",
-    "name": "шкаф",
-    "owner": "Six_Onenine",
-    "status": "Аукцион",
-    "x": -2224.92,
-    "y": 902.6619,
-    "price": 1700000000,
+    "x": 475.7369,
+    "y": 1394.56,
+    "price": 2000123123,
     "district": "Сан-Андреас"
   },
   {
@@ -23925,18 +23925,6 @@
     "x": 2492.14,
     "y": -1410.34,
     "price": 10000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 5,
-    "server_id": 9,
-    "type": "business",
-    "name": "Бар",
-    "owner": "Rk_Pd",
-    "status": "Аукцион",
-    "x": 2309.79,
-    "y": -1643.68,
-    "price": 500123,
     "district": "Сан-Андреас"
   },
   {
@@ -24152,6 +24140,18 @@
     "status": "Занято",
     "x": 1836.41,
     "y": -1682.44,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 5,
+    "server_id": 9,
+    "type": "business",
+    "name": "Бар",
+    "owner": "Ars_Dagestan",
+    "status": "Занято",
+    "x": 2309.79,
+    "y": -1643.68,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -26704,7 +26704,7 @@
     "server_id": 9,
     "type": "business",
     "name": "Отель",
-    "owner": "Fly_Ing",
+    "owner": "Ransome_Ware",
     "status": "Занято",
     "x": -172.597,
     "y": 1106.0,
@@ -27160,7 +27160,7 @@
     "server_id": 9,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Candy_Flip",
+    "owner": "Waldemor_Mason",
     "status": "Занято",
     "x": -243.623,
     "y": -1364.43,
