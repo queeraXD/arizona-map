@@ -3408,18 +3408,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 284,
-    "server_id": 27,
-    "type": "house",
-    "name": "[4] DEMORGAN [4]",
-    "owner": "Archangel_Demorgan",
-    "status": "Занято",
-    "x": 2462.37,
-    "y": -1011.12,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 285,
     "server_id": 27,
     "type": "house",
@@ -9240,6 +9228,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 770,
+    "server_id": 27,
+    "type": "house",
+    "name": "Босячая хаза",
+    "owner": "Ega_Anapskiy",
+    "status": "Занято",
+    "x": -2594.19,
+    "y": 785.1649,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 771,
     "server_id": 27,
     "type": "house",
@@ -9332,6 +9332,18 @@
     "status": "Занято",
     "x": -2550.67,
     "y": 794.174,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 779,
+    "server_id": 27,
+    "type": "house",
+    "name": "Босячая хаза",
+    "owner": "Ega_Anapskiy",
+    "status": "Занято",
+    "x": -2568.95,
+    "y": 794.1749,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11408,18 +11420,6 @@
     "status": "Занято",
     "x": -2159.84,
     "y": 1001.99,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 953,
-    "server_id": 27,
-    "type": "house",
-    "name": "деп условия, подвал для майнинг",
-    "owner": "Kayla_Sexwinx",
-    "status": "Занято",
-    "x": -2160.15,
-    "y": 983.676,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19704,6 +19704,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1644,
+    "server_id": 27,
+    "type": "house",
+    "name": "держите все мои волосы",
+    "owner": "Trevis_Dodger",
+    "status": "Занято",
+    "x": 2440.7,
+    "y": 1220.78,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1645,
     "server_id": 27,
     "type": "house",
@@ -20107,18 +20119,6 @@
     "owner": "Abdumahmudjon_Lee",
     "status": "Занято",
     "x": 1414.48,
-    "y": 2003.91,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1679,
-    "server_id": 27,
-    "type": "house",
-    "name": "Аппартаменты Беты №8",
-    "owner": "Vit_Hok",
-    "status": "Занято",
-    "x": 1408.37,
     "y": 2003.91,
     "price": 0,
     "district": "Сан-Андреас"
@@ -23520,18 +23520,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1963,
-    "server_id": 27,
-    "type": "house",
-    "name": "деп условия подвал для майнинга",
-    "owner": "Kayla_Sexwinx",
-    "status": "Занято",
-    "x": 2591.62,
-    "y": 2180.55,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1964,
     "server_id": 27,
     "type": "house",
@@ -24432,39 +24420,63 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 770,
+    "id": 284,
     "server_id": 27,
     "type": "house",
-    "name": "bop",
-    "owner": "Kapa_Bop",
+    "name": "[4] DEMORGAN [4]",
+    "owner": "Archangel_Demorgan",
     "status": "Аукцион",
-    "x": -2594.19,
-    "y": 785.1649,
-    "price": 450000000,
+    "x": 2462.37,
+    "y": -1011.12,
+    "price": 700000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 779,
+    "id": 953,
     "server_id": 27,
     "type": "house",
-    "name": "bop",
-    "owner": "Kapa_Bop",
+    "name": "деп условия, подвал для майнинг",
+    "owner": "Kayla_Sexwinx",
     "status": "Аукцион",
-    "x": -2568.95,
-    "y": 794.1749,
-    "price": 450000000,
+    "x": -2160.15,
+    "y": 983.676,
+    "price": 350000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1644,
+    "id": 1679,
     "server_id": 27,
     "type": "house",
-    "name": "держите все мои волосы",
-    "owner": "Государство",
+    "name": "Аппартаменты Беты №8",
+    "owner": "Vit_Hok",
     "status": "Аукцион",
-    "x": 2440.7,
-    "y": 1220.78,
-    "price": 10000000,
+    "x": 1408.37,
+    "y": 2003.91,
+    "price": 250000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1963,
+    "server_id": 27,
+    "type": "house",
+    "name": "деп условия подвал для майнинга",
+    "owner": "Kayla_Sexwinx",
+    "status": "Аукцион",
+    "x": 2591.62,
+    "y": 2180.55,
+    "price": 350000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 299,
+    "server_id": 27,
+    "type": "business",
+    "name": "Бар",
+    "owner": "Arthur_Hard",
+    "status": "Аукцион",
+    "x": 1876.07,
+    "y": 2234.15,
+    "price": 270000,
     "district": "Сан-Андреас"
   },
   {
@@ -24840,18 +24852,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 299,
-    "server_id": 27,
-    "type": "business",
-    "name": "Бар",
-    "owner": "Dimin_Kozak",
-    "status": "Занято",
-    "x": 1876.07,
-    "y": 2234.15,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 351,
     "server_id": 27,
     "type": "business",
@@ -25036,7 +25036,7 @@
     "server_id": 27,
     "type": "business",
     "name": "Магазин 24/7",
-    "owner": "Yuri_Boyka",
+    "owner": "Ronaldo_Prime",
     "status": "Занято",
     "x": 822.506,
     "y": -1757.31,
@@ -26368,7 +26368,7 @@
     "server_id": 27,
     "type": "business",
     "name": "Закусочная",
-    "owner": "Yuri_Boyka",
+    "owner": "Sage_Company",
     "status": "Занято",
     "x": -2062.52,
     "y": -60.6291,
@@ -27244,7 +27244,7 @@
     "server_id": 27,
     "type": "business",
     "name": "Отель",
-    "owner": "Yuri_Boyka",
+    "owner": "Andrey_Hill",
     "status": "Занято",
     "x": -172.597,
     "y": 1106.0,
@@ -27340,7 +27340,7 @@
     "server_id": 27,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Ronaldo_Prime",
+    "owner": "Archangel_Demorgan",
     "status": "Занято",
     "x": 2268.78,
     "y": 624.86,
@@ -27568,7 +27568,7 @@
     "server_id": 27,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Tonny_Rock",
+    "owner": "Artur_Tarakan",
     "status": "Занято",
     "x": 1136.92,
     "y": -1750.19,

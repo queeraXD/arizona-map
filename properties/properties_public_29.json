@@ -3552,18 +3552,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 296,
-    "server_id": 29,
-    "type": "house",
-    "name": "Thugger -1",
-    "owner": "Shadow_Dark",
-    "status": "Занято",
-    "x": 2082.69,
-    "y": -1040.57,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 297,
     "server_id": 29,
     "type": "house",
@@ -5568,18 +5556,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 464,
-    "server_id": 29,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Tvoy_Kuper",
-    "status": "Занято",
-    "x": 2228.91,
-    "y": 654.7739,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 465,
     "server_id": 29,
     "type": "house",
@@ -6008,18 +5984,6 @@
     "status": "Занято",
     "x": 1408.14,
     "y": 1897.03,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 501,
-    "server_id": 29,
-    "type": "house",
-    "name": "Дом",
-    "owner": "[24]Jensen_Huang",
-    "status": "Занято",
-    "x": 1364.67,
-    "y": 1896.72,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -8868,6 +8832,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 740,
+    "server_id": 29,
+    "type": "house",
+    "name": "ферма",
+    "owner": "Tuke_Inside",
+    "status": "Занято",
+    "x": -2840.23,
+    "y": 877.4359,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 741,
     "server_id": 29,
     "type": "house",
@@ -10532,18 +10508,6 @@
     "status": "Занято",
     "x": -186.8869,
     "y": 2539.08,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 880,
-    "server_id": 29,
-    "type": "house",
-    "name": "<Близняшки S1mple>",
-    "owner": "Tvoy_Kuper",
-    "status": "Занято",
-    "x": 2807.98,
-    "y": -1176.4,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18444,18 +18408,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1540,
-    "server_id": 29,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Tvoy_Kuper",
-    "status": "Занято",
-    "x": -12.2384,
-    "y": 2346.33,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1541,
     "server_id": 29,
     "type": "house",
@@ -21240,6 +21192,42 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 296,
+    "server_id": 29,
+    "type": "house",
+    "name": "Thugger -1",
+    "owner": "Shadow_Dark",
+    "status": "Аукцион",
+    "x": 2082.69,
+    "y": -1040.57,
+    "price": 1000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 464,
+    "server_id": 29,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Tvoy_Kuper",
+    "status": "Аукцион",
+    "x": 2228.91,
+    "y": 654.7739,
+    "price": 300123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 501,
+    "server_id": 29,
+    "type": "house",
+    "name": "Дом",
+    "owner": "[24]Jensen_Huang",
+    "status": "Аукцион",
+    "x": 1364.67,
+    "y": 1896.72,
+    "price": 100123123,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 513,
     "server_id": 29,
     "type": "house",
@@ -21252,15 +21240,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 740,
+    "id": 880,
     "server_id": 29,
     "type": "house",
-    "name": "ферма",
-    "owner": "Tuke_Inside",
+    "name": "<Близняшки S1mple>",
+    "owner": "Tvoy_Kuper",
     "status": "Аукцион",
-    "x": -2840.23,
-    "y": 877.4359,
-    "price": 275000000,
+    "x": 2807.98,
+    "y": -1176.4,
+    "price": 2000123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1540,
+    "server_id": 29,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Tvoy_Kuper",
+    "status": "Аукцион",
+    "x": -12.2384,
+    "y": 2346.33,
+    "price": 3000123123,
     "district": "Сан-Андреас"
   },
   {
@@ -22288,7 +22288,7 @@
     "server_id": 29,
     "type": "business",
     "name": "Магазин одежды",
-    "owner": "Romchik_NewLight",
+    "owner": "Roma_May",
     "status": "Занято",
     "x": -2373.8,
     "y": 910.117,

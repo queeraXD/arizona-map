@@ -7836,18 +7836,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 653,
-    "server_id": 11,
-    "type": "house",
-    "name": "Сладость",
-    "owner": "Joey_Quinn",
-    "status": "Занято",
-    "x": 1977.75,
-    "y": 677.4,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 654,
     "server_id": 11,
     "type": "house",
@@ -7868,18 +7856,6 @@
     "status": "Занято",
     "x": 2013.32,
     "y": 730.669,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 656,
-    "server_id": 11,
-    "type": "house",
-    "name": "SberBank",
-    "owner": "Bloody_Excellence",
-    "status": "Занято",
-    "x": 1978.35,
-    "y": 665.8079,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10976,18 +10952,6 @@
     "status": "Занято",
     "x": -2159.89,
     "y": 1048.63,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 916,
-    "server_id": 11,
-    "type": "house",
-    "name": "consequence domination",
-    "owner": "Liverpul_Consequence",
-    "status": "Занято",
-    "x": -2159.79,
-    "y": 1030.66,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19980,6 +19944,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1679,
+    "server_id": 11,
+    "type": "house",
+    "name": "ферма 6",
+    "owner": "Pharaoh_Markelovani",
+    "status": "Занято",
+    "x": 1863.8,
+    "y": -1597.28,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1680,
     "server_id": 11,
     "type": "house",
@@ -24588,6 +24564,42 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 653,
+    "server_id": 11,
+    "type": "house",
+    "name": "Сладость",
+    "owner": "Joey_Quinn",
+    "status": "Аукцион",
+    "x": 1977.75,
+    "y": 677.4,
+    "price": 250123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 656,
+    "server_id": 11,
+    "type": "house",
+    "name": "SberBank",
+    "owner": "Bloody_Excellence",
+    "status": "Аукцион",
+    "x": 1978.35,
+    "y": 665.8079,
+    "price": 1000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 916,
+    "server_id": 11,
+    "type": "house",
+    "name": "consequence domination",
+    "owner": "Liverpul_Consequence",
+    "status": "Аукцион",
+    "x": -2159.79,
+    "y": 1030.66,
+    "price": 300000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 966,
     "server_id": 11,
     "type": "house",
@@ -24612,18 +24624,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1679,
-    "server_id": 11,
-    "type": "house",
-    "name": "for sell tg @foidpunisher",
-    "owner": "Joey_Quinn",
-    "status": "Аукцион",
-    "x": 1863.8,
-    "y": -1597.28,
-    "price": 1000000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1827,
     "server_id": 11,
     "type": "house",
@@ -24644,7 +24644,7 @@
     "status": "Аукцион",
     "x": 857.442,
     "y": -978.8179,
-    "price": 2500000000,
+    "price": 2000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -27652,7 +27652,7 @@
     "server_id": 11,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Yukiway_Darkness",
+    "owner": "Kyky_Bobo",
     "status": "Занято",
     "x": -2400.04,
     "y": 337.43,

@@ -3660,18 +3660,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 305,
-    "server_id": 12,
-    "type": "house",
-    "name": "Nas_Vai Domination",
-    "owner": "Sergio_Tohok",
-    "status": "Занято",
-    "x": 2060.47,
-    "y": -1076.7,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 306,
     "server_id": 12,
     "type": "house",
@@ -7428,18 +7416,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 619,
-    "server_id": 12,
-    "type": "house",
-    "name": " RossHouse",
-    "owner": "Klitor_Sestri",
-    "status": "Занято",
-    "x": -906.119,
-    "y": 1514.71,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 620,
     "server_id": 12,
     "type": "house",
@@ -9744,18 +9720,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 812,
-    "server_id": 12,
-    "type": "house",
-    "name": "Thugginn333",
-    "owner": "Slantik_Vendetta",
-    "status": "Занято",
-    "x": -2723.62,
-    "y": -162.701,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 813,
     "server_id": 12,
     "type": "house",
@@ -10776,18 +10740,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 898,
-    "server_id": 12,
-    "type": "house",
-    "name": "Nas_Vai Domination",
-    "owner": "Waldemar_Hearts",
-    "status": "Занято",
-    "x": -2043.12,
-    "y": -2559.13,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 899,
     "server_id": 12,
     "type": "house",
@@ -11115,7 +11067,7 @@
     "id": 926,
     "server_id": 12,
     "type": "house",
-    "name": "E.May",
+    "name": "sagrados",
     "owner": "SagradoS_Lacoste",
     "status": "Занято",
     "x": -2307.24,
@@ -14331,7 +14283,7 @@
     "id": 1194,
     "server_id": 12,
     "type": "house",
-    "name": "Дом",
+    "name": "Владения Голубчика",
     "owner": "Miyato_Ikonzz",
     "status": "Занято",
     "x": -2791.58,
@@ -22476,18 +22428,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1873,
-    "server_id": 12,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Klitor_Sestri",
-    "status": "Занято",
-    "x": 1801.93,
-    "y": 2823.48,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1874,
     "server_id": 12,
     "type": "house",
@@ -23096,18 +23036,6 @@
     "status": "Занято",
     "x": 2601.64,
     "y": 2185.31,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1925,
-    "server_id": 12,
-    "type": "house",
-    "name": "комната silence",
-    "owner": "Klitor_Sestri",
-    "status": "Занято",
-    "x": 2601.64,
-    "y": 2192.71,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23817,6 +23745,78 @@
     "x": 7.3323,
     "y": 1012.12,
     "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 305,
+    "server_id": 12,
+    "type": "house",
+    "name": "Nas_Vai Domination",
+    "owner": "Sergio_Tohok",
+    "status": "Аукцион",
+    "x": 2060.47,
+    "y": -1076.7,
+    "price": 1000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 619,
+    "server_id": 12,
+    "type": "house",
+    "name": " RossHouse",
+    "owner": "Klitor_Sestri",
+    "status": "Аукцион",
+    "x": -906.119,
+    "y": 1514.71,
+    "price": 100123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 812,
+    "server_id": 12,
+    "type": "house",
+    "name": "Thugginn333",
+    "owner": "Slantik_Vendetta",
+    "status": "Аукцион",
+    "x": -2723.62,
+    "y": -162.701,
+    "price": 123123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 898,
+    "server_id": 12,
+    "type": "house",
+    "name": "Nas_Vai Domination",
+    "owner": "Waldemar_Hearts",
+    "status": "Аукцион",
+    "x": -2043.12,
+    "y": -2559.13,
+    "price": 150123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1873,
+    "server_id": 12,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Klitor_Sestri",
+    "status": "Аукцион",
+    "x": 1801.93,
+    "y": 2823.48,
+    "price": 100123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1925,
+    "server_id": 12,
+    "type": "house",
+    "name": "комната silence",
+    "owner": "Klitor_Sestri",
+    "status": "Аукцион",
+    "x": 2601.64,
+    "y": 2192.71,
+    "price": 100123123,
     "district": "Сан-Андреас"
   },
   {
@@ -25120,7 +25120,7 @@
     "server_id": 12,
     "type": "business",
     "name": "АЗС/Магазин механики",
-    "owner": "Teddy_Macknife",
+    "owner": "Lucius_Infernales",
     "status": "Занято",
     "x": 604.441,
     "y": -1513.29,

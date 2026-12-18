@@ -7368,18 +7368,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 614,
-    "server_id": 13,
-    "type": "house",
-    "name": "Caramelion Empire",
-    "owner": "Lovec_Dakses",
-    "status": "Занято",
-    "x": -884.163,
-    "y": 1553.25,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 615,
     "server_id": 13,
     "type": "house",
@@ -11520,18 +11508,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 960,
-    "server_id": 13,
-    "type": "house",
-    "name": "майнинг",
-    "owner": "Guppy_Puzirik",
-    "status": "Занято",
-    "x": -2158.94,
-    "y": 769.9379,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 961,
     "server_id": 13,
     "type": "house",
@@ -12212,6 +12188,18 @@
     "status": "Занято",
     "x": -2563.4,
     "y": 1148.33,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1018,
+    "server_id": 13,
+    "type": "house",
+    "name": "берлога",
+    "owner": "Corvette_Underwood",
+    "status": "Занято",
+    "x": -2541.3,
+    "y": 987.9089,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14736,6 +14724,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1229,
+    "server_id": 13,
+    "type": "house",
+    "name": " <3 Ananas <3",
+    "owner": "Nikolas_Raan",
+    "status": "Занято",
+    "x": -2477.93,
+    "y": 1264.15,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1230,
     "server_id": 13,
     "type": "house",
@@ -15560,6 +15560,18 @@
     "status": "Занято",
     "x": -2590.53,
     "y": -106.0289,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1299,
+    "server_id": 13,
+    "type": "house",
+    "name": "Everyday",
+    "owner": "Vadim_Nokano",
+    "status": "Занято",
+    "x": -2576.43,
+    "y": -118.7259,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22216,7 +22228,7 @@
     "server_id": 13,
     "type": "house",
     "name": "K-13",
-    "owner": "Black_DeviI",
+    "owner": "Pendejo_Savchenko",
     "status": "Занято",
     "x": 2620.35,
     "y": 2165.71,
@@ -22268,18 +22280,6 @@
     "status": "Занято",
     "x": 2639.13,
     "y": 2185.54,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1860,
-    "server_id": 13,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Vladimir_Gubdenskiy",
-    "status": "Занято",
-    "x": 2647.11,
-    "y": 2233.06,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22568,6 +22568,18 @@
     "status": "Занято",
     "x": -250.6089,
     "y": 860.9699,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1885,
+    "server_id": 13,
+    "type": "house",
+    "name": "пу пу пу",
+    "owner": "Dmitriy_Silvio",
+    "status": "Занято",
+    "x": -284.8619,
+    "y": 867.7139,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23244,51 +23256,63 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1018,
+    "id": 614,
     "server_id": 13,
     "type": "house",
-    "name": "берлога",
-    "owner": "Corvette_Underwood",
+    "name": "Caramelion Empire",
+    "owner": "Lovec_Dakses",
     "status": "Аукцион",
-    "x": -2541.3,
-    "y": 987.9089,
-    "price": 300000000,
+    "x": -884.163,
+    "y": 1553.25,
+    "price": 100000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1229,
+    "id": 960,
     "server_id": 13,
     "type": "house",
-    "name": " <3 Ananas <3",
-    "owner": "Nikolas_Raan",
+    "name": "майнинг",
+    "owner": "Guppy_Puzirik",
     "status": "Аукцион",
-    "x": -2477.93,
-    "y": 1264.15,
-    "price": 400000000,
+    "x": -2158.94,
+    "y": 769.9379,
+    "price": 130123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1299,
+    "id": 1860,
     "server_id": 13,
     "type": "house",
-    "name": "Everyday",
-    "owner": "Burkina_Faso",
+    "name": "Дом",
+    "owner": "Vladimir_Gubdenskiy",
     "status": "Аукцион",
-    "x": -2576.43,
-    "y": -118.7259,
-    "price": 10000000,
+    "x": 2647.11,
+    "y": 2233.06,
+    "price": 299999999,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1885,
+    "id": 201,
     "server_id": 13,
-    "type": "house",
-    "name": "пу пу пу",
-    "owner": "Государство",
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Young_Scam",
     "status": "Аукцион",
-    "x": -284.8619,
-    "y": 867.7139,
-    "price": 10000000,
+    "x": -104.79,
+    "y": -309.98,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 314,
+    "server_id": 13,
+    "type": "business",
+    "name": "Body Shop",
+    "owner": "InMy_Mind",
+    "status": "Аукцион",
+    "x": 1004.554,
+    "y": -1356.182,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -26340,18 +26364,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 201,
-    "server_id": 13,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Young_Scam",
-    "status": "Занято",
-    "x": -104.79,
-    "y": -309.98,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 202,
     "server_id": 13,
     "type": "business",
@@ -27104,18 +27116,6 @@
     "status": "Занято",
     "x": 1332.48,
     "y": -1120.468,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 314,
-    "server_id": 13,
-    "type": "business",
-    "name": "Body Shop",
-    "owner": "InMy_Mind",
-    "status": "Занято",
-    "x": 1004.554,
-    "y": -1356.182,
     "price": 0,
     "district": "Сан-Андреас"
   },

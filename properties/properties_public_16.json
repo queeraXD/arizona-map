@@ -2448,18 +2448,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 204,
-    "server_id": 16,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Only_House",
-    "status": "Занято",
-    "x": 1527.47,
-    "y": -772.895,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 205,
     "server_id": 16,
     "type": "house",
@@ -10344,18 +10332,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 863,
-    "server_id": 16,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Glebaryshnya",
-    "status": "Занято",
-    "x": -236.8439,
-    "y": 2491.76,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 864,
     "server_id": 16,
     "type": "house",
@@ -13020,18 +12996,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1086,
-    "server_id": 16,
-    "type": "house",
-    "name": "Sheldon2",
-    "owner": "Witch_Blvde",
-    "status": "Занято",
-    "x": 1781.15,
-    "y": 2747.27,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1087,
     "server_id": 16,
     "type": "house",
@@ -14312,18 +14276,6 @@
     "status": "Занято",
     "x": -2790.25,
     "y": -111.2529,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1194,
-    "server_id": 16,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Kishlak",
-    "status": "Занято",
-    "x": -2791.58,
-    "y": -107.471,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -16732,7 +16684,7 @@
     "server_id": 16,
     "type": "house",
     "name": "Дом",
-    "owner": "Munuctp_Armageddon",
+    "owner": "Tolya_Thieves",
     "status": "Занято",
     "x": 1105.59,
     "y": -1562.68,
@@ -17612,18 +17564,6 @@
     "status": "Занято",
     "x": 985.7239,
     "y": -1094.39,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1469,
-    "server_id": 16,
-    "type": "house",
-    "name": "Артемко",
-    "owner": "Black_Street",
-    "status": "Занято",
-    "x": 976.6069,
-    "y": -1070.69,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19168,7 +19108,7 @@
     "server_id": 16,
     "type": "house",
     "name": "Дом",
-    "owner": "Munuctp_Armageddon",
+    "owner": "Tolya_Thieves",
     "status": "Занято",
     "x": -2358.48,
     "y": 244.4989,
@@ -20324,18 +20264,6 @@
     "status": "Занято",
     "x": 2818.53,
     "y": 2141.08,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1695,
-    "server_id": 16,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Neymar_Benzo",
-    "status": "Занято",
-    "x": 2825.83,
-    "y": 2140.85,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21552,18 +21480,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1797,
-    "server_id": 16,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Neymar_Benzo",
-    "status": "Занято",
-    "x": -759.0759,
-    "y": 2765.4,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1798,
     "server_id": 16,
     "type": "house",
@@ -22464,15 +22380,87 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 306,
+    "id": 204,
     "server_id": 16,
-    "type": "business",
-    "name": "Body Shop",
-    "owner": "Lemi_Covalli",
+    "type": "house",
+    "name": "Дом",
+    "owner": "Only_House",
     "status": "Аукцион",
-    "x": 2042.819,
-    "y": 2633.449,
-    "price": 95000,
+    "x": 1527.47,
+    "y": -772.895,
+    "price": 3500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 863,
+    "server_id": 16,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Glebaryshnya",
+    "status": "Аукцион",
+    "x": -236.8439,
+    "y": 2491.76,
+    "price": 150000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1086,
+    "server_id": 16,
+    "type": "house",
+    "name": "Sheldon2",
+    "owner": "Witch_Blvde",
+    "status": "Аукцион",
+    "x": 1781.15,
+    "y": 2747.27,
+    "price": 50000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1194,
+    "server_id": 16,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Kishlak",
+    "status": "Аукцион",
+    "x": -2791.58,
+    "y": -107.471,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1469,
+    "server_id": 16,
+    "type": "house",
+    "name": "Артемко",
+    "owner": "Black_Street",
+    "status": "Аукцион",
+    "x": 976.6069,
+    "y": -1070.69,
+    "price": 777123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1695,
+    "server_id": 16,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Neymar_Benzo",
+    "status": "Аукцион",
+    "x": 2825.83,
+    "y": 2140.85,
+    "price": 80123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1797,
+    "server_id": 16,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Neymar_Benzo",
+    "status": "Аукцион",
+    "x": -759.0759,
+    "y": 2765.4,
+    "price": 80123123,
     "district": "Сан-Андреас"
   },
   {
@@ -26192,6 +26180,18 @@
     "status": "Занято",
     "x": 2837.842,
     "y": 1392.9,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 306,
+    "server_id": 16,
+    "type": "business",
+    "name": "Body Shop",
+    "owner": "Ryoko_Kagune",
+    "status": "Занято",
+    "x": 2042.819,
+    "y": 2633.449,
     "price": 0,
     "district": "Сан-Андреас"
   },
