@@ -6924,18 +6924,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 577,
-    "server_id": 11,
-    "type": "house",
-    "name": "revo",
-    "owner": "Zamok_XeoNe",
-    "status": "Занято",
-    "x": -201.6629,
-    "y": 2772.17,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 578,
     "server_id": 11,
     "type": "house",
@@ -9224,18 +9212,6 @@
     "status": "Занято",
     "x": -2594.19,
     "y": 733.1779,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 769,
-    "server_id": 11,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Zamok_XeoNe",
-    "status": "Занято",
-    "x": -2594.19,
-    "y": 768.164,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14764,7 +14740,7 @@
     "server_id": 11,
     "type": "house",
     "name": "Братское логово",
-    "owner": "Imbirius_Vasabius",
+    "owner": "Penumbra_Aeterna",
     "status": "Занято",
     "x": -2511.76,
     "y": 1021.03,
@@ -18492,6 +18468,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1554,
+    "server_id": 11,
+    "type": "house",
+    "name": "x5 гараж топ подвал топ инта",
+    "owner": "Joey_Quinn",
+    "status": "Занято",
+    "x": -2402.42,
+    "y": 829.125,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1555,
     "server_id": 11,
     "type": "house",
@@ -19707,7 +19695,7 @@
     "id": 1656,
     "server_id": 11,
     "type": "house",
-    "name": "ASH ASH",
+    "name": "Ataki_Monopoly",
     "owner": "Ataki_Gubka",
     "status": "Занято",
     "x": 2787.07,
@@ -24612,6 +24600,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 577,
+    "server_id": 11,
+    "type": "house",
+    "name": "revo",
+    "owner": "Zamok_XeoNe",
+    "status": "Аукцион",
+    "x": -201.6629,
+    "y": 2772.17,
+    "price": 200000123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 769,
+    "server_id": 11,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Zamok_XeoNe",
+    "status": "Аукцион",
+    "x": -2594.19,
+    "y": 768.164,
+    "price": 200000123,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 966,
     "server_id": 11,
     "type": "house",
@@ -24624,18 +24636,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1554,
-    "server_id": 11,
-    "type": "house",
-    "name": "x5 гараж топ подвал топ инта",
-    "owner": "Joey_Quinn",
-    "status": "Аукцион",
-    "x": -2402.42,
-    "y": 829.125,
-    "price": 350123123,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1996,
     "server_id": 11,
     "type": "house",
@@ -24645,6 +24645,18 @@
     "x": 857.442,
     "y": -978.8179,
     "price": 2500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 58,
+    "server_id": 11,
+    "type": "business",
+    "name": "Аренда транспорта",
+    "owner": "Edem_Marasit",
+    "status": "Аукцион",
+    "x": -19.209,
+    "y": 1175.23,
+    "price": 845000,
     "district": "Сан-Андреас"
   },
   {
@@ -25408,7 +25420,7 @@
     "server_id": 11,
     "type": "business",
     "name": "Магазин 24/7",
-    "owner": "Mauricio_Monopoly",
+    "owner": "Evgeniy_Bazarskiy",
     "status": "Занято",
     "x": 1112.05,
     "y": -1370.03,
@@ -25828,7 +25840,7 @@
     "server_id": 11,
     "type": "business",
     "name": "АЗС/Магазин механики",
-    "owner": "Mauricio_Monopoly",
+    "owner": "Evgeniy_Bazarskiy",
     "status": "Занято",
     "x": -78.68,
     "y": -1169.82,
@@ -26876,18 +26888,6 @@
     "status": "Занято",
     "x": 2085.84,
     "y": 2486.25,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 58,
-    "server_id": 11,
-    "type": "business",
-    "name": "Аренда транспорта",
-    "owner": "Edem_Marasit",
-    "status": "Занято",
-    "x": -19.209,
-    "y": 1175.23,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -28216,7 +28216,7 @@
     "server_id": 11,
     "type": "business",
     "name": "Магазин видеокарт",
-    "owner": "Mauricio_Monopoly",
+    "owner": "Evgeniy_Bazarskiy",
     "status": "Занято",
     "x": 2546.51,
     "y": 1972.67,

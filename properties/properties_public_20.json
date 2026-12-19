@@ -3096,18 +3096,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 258,
-    "server_id": 20,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Slardar_Rose",
-    "status": "Занято",
-    "x": 2131.66,
-    "y": -973.916,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 259,
     "server_id": 20,
     "type": "house",
@@ -10335,7 +10323,7 @@
     "id": 861,
     "server_id": 20,
     "type": "house",
-    "name": "Mr wya budka",
+    "name": "Особняк шьюшек",
     "owner": "Angel_Horny",
     "status": "Занято",
     "x": -218.123,
@@ -10371,7 +10359,7 @@
     "id": 864,
     "server_id": 20,
     "type": "house",
-    "name": "mr wya budka",
+    "name": "Особняк шьюшек",
     "owner": "Angel_Horny",
     "status": "Занято",
     "x": -245.722,
@@ -10976,18 +10964,6 @@
     "status": "Занято",
     "x": -2159.76,
     "y": 1066.95,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 915,
-    "server_id": 20,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Despair_Empressions",
-    "status": "Занято",
-    "x": -2159.89,
-    "y": 1048.63,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15572,18 +15548,6 @@
     "status": "Занято",
     "x": -2510.87,
     "y": -109.3759,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1298,
-    "server_id": 20,
-    "type": "house",
-    "name": "точно не дом",
-    "owner": "Egi_Pet",
-    "status": "Занято",
-    "x": -2524.31,
-    "y": -145.865,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20700,18 +20664,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1725,
-    "server_id": 20,
-    "type": "house",
-    "name": "Martine",
-    "owner": "Martine_Rose",
-    "status": "Занято",
-    "x": 2476.57,
-    "y": -1383.37,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1726,
     "server_id": 20,
     "type": "house",
@@ -20744,18 +20696,6 @@
     "status": "Занято",
     "x": 2495.41,
     "y": -1398.81,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1729,
-    "server_id": 20,
-    "type": "house",
-    "name": "Recorti",
-    "owner": "Mazik_Pishchalev",
-    "status": "Занято",
-    "x": 2468.24,
-    "y": -1417.44,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22353,6 +22293,66 @@
     "x": 7.3323,
     "y": 1012.12,
     "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 258,
+    "server_id": 20,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Государство",
+    "status": "Аукцион",
+    "x": 2131.66,
+    "y": -973.916,
+    "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 915,
+    "server_id": 20,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Despair_Empressions",
+    "status": "Аукцион",
+    "x": -2159.89,
+    "y": 1048.63,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1298,
+    "server_id": 20,
+    "type": "house",
+    "name": "точно не дом",
+    "owner": "Egi_Pet",
+    "status": "Аукцион",
+    "x": -2524.31,
+    "y": -145.865,
+    "price": 500123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1725,
+    "server_id": 20,
+    "type": "house",
+    "name": "Martine",
+    "owner": "Martine_Rose",
+    "status": "Аукцион",
+    "x": 2476.57,
+    "y": -1383.37,
+    "price": 300123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1729,
+    "server_id": 20,
+    "type": "house",
+    "name": "Recorti",
+    "owner": "Mazik_Pishchalev",
+    "status": "Аукцион",
+    "x": 2468.24,
+    "y": -1417.44,
+    "price": 400000000,
     "district": "Сан-Андреас"
   },
   {

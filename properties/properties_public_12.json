@@ -7432,7 +7432,7 @@
     "server_id": 12,
     "type": "house",
     "name": " RossHouse",
-    "owner": "Emo_Sacramental",
+    "owner": "Hendzo_Hashiro",
     "status": "Занято",
     "x": -906.119,
     "y": 1514.71,
@@ -9084,18 +9084,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 757,
-    "server_id": 12,
-    "type": "house",
-    "name": "ВнутриМогилаПРАДЕДА",
-    "owner": "Waldemar_Hearts",
-    "status": "Занято",
-    "x": -2738.32,
-    "y": 746.648,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 758,
     "server_id": 12,
     "type": "house",
@@ -10184,18 +10172,6 @@
     "status": "Занято",
     "x": -2157.62,
     "y": 1117.52,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 849,
-    "server_id": 12,
-    "type": "house",
-    "name": "SF house",
-    "owner": "Kino_Miracle",
-    "status": "Занято",
-    "x": -2158.05,
-    "y": 1148.62,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22356,6 +22332,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1863,
+    "server_id": 12,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Valera_Balenciaga",
+    "status": "Занято",
+    "x": 1731.83,
+    "y": 2855.47,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1864,
     "server_id": 12,
     "type": "house",
@@ -22376,6 +22364,18 @@
     "status": "Занято",
     "x": 1731.06,
     "y": 2823.48,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1866,
+    "server_id": 12,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Valera_Balenciaga",
+    "status": "Занято",
+    "x": 1733.37,
+    "y": 2814.94,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22448,6 +22448,18 @@
     "status": "Занято",
     "x": 1805.02,
     "y": 2834.81,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1873,
+    "server_id": 12,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Yamborghini_High",
+    "status": "Занято",
+    "x": 1801.93,
+    "y": 2823.48,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22848,6 +22860,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1907,
+    "server_id": 12,
+    "type": "house",
+    "name": "E.May",
+    "owner": "Valera_Balenciaga",
+    "status": "Занято",
+    "x": 2608.36,
+    "y": 2195.56,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1908,
     "server_id": 12,
     "type": "house",
@@ -23052,6 +23076,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1925,
+    "server_id": 12,
+    "type": "house",
+    "name": "Anderson",
+    "owner": "Louis_Bonaparte",
+    "status": "Занято",
+    "x": 2601.64,
+    "y": 2192.71,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1926,
+    "server_id": 12,
+    "type": "house",
+    "name": "Логово Крипто #6",
+    "owner": "Emperor_Anderson",
+    "status": "Занято",
+    "x": 2601.64,
+    "y": 2204.01,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1927,
     "server_id": 12,
     "type": "house",
@@ -23072,18 +23120,6 @@
     "status": "Занято",
     "x": 2591.62,
     "y": 2208.64,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1929,
-    "server_id": 12,
-    "type": "house",
-    "name": "Nightmare Diphouse",
-    "owner": "Levardo_Leiba",
-    "status": "Занято",
-    "x": 2591.62,
-    "y": 2199.25,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23748,75 +23784,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1863,
+    "id": 757,
     "server_id": 12,
     "type": "house",
-    "name": "Дом",
-    "owner": "Valera_Balenciaga",
+    "name": "ВнутриМогилаПРАДЕДА",
+    "owner": "Waldemar_Hearts",
     "status": "Аукцион",
-    "x": 1731.83,
-    "y": 2855.47,
-    "price": 100000000,
+    "x": -2738.32,
+    "y": 746.648,
+    "price": 150123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1866,
+    "id": 849,
     "server_id": 12,
     "type": "house",
-    "name": "Дом",
-    "owner": "Valera_Balenciaga",
+    "name": "SF house",
+    "owner": "Kino_Miracle",
     "status": "Аукцион",
-    "x": 1733.37,
-    "y": 2814.94,
-    "price": 100000000,
+    "x": -2158.05,
+    "y": 1148.62,
+    "price": 300000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1873,
+    "id": 1929,
     "server_id": 12,
     "type": "house",
-    "name": "Дом",
-    "owner": "Klitor_Sestri",
+    "name": "Nightmare Diphouse",
+    "owner": "Levardo_Leiba",
     "status": "Аукцион",
-    "x": 1801.93,
-    "y": 2823.48,
-    "price": 40000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1907,
-    "server_id": 12,
-    "type": "house",
-    "name": "E.May",
-    "owner": "Valera_Balenciaga",
-    "status": "Аукцион",
-    "x": 2608.36,
-    "y": 2195.56,
-    "price": 100000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1925,
-    "server_id": 12,
-    "type": "house",
-    "name": "комната silence",
-    "owner": "Klitor_Sestri",
-    "status": "Аукцион",
-    "x": 2601.64,
-    "y": 2192.71,
-    "price": 40000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1926,
-    "server_id": 12,
-    "type": "house",
-    "name": "Логово Крипто #6",
-    "owner": "Klitor_Sestri",
-    "status": "Аукцион",
-    "x": 2601.64,
-    "y": 2204.01,
-    "price": 40000000,
+    "x": 2591.62,
+    "y": 2199.25,
+    "price": 150000000,
     "district": "Сан-Андреас"
   },
   {

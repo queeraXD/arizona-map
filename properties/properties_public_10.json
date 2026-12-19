@@ -5568,6 +5568,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 464,
+    "server_id": 10,
+    "type": "house",
+    "name": "Dropwayz",
+    "owner": "Nash_Kingston",
+    "status": "Занято",
+    "x": 2228.91,
+    "y": 654.7739,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 465,
     "server_id": 10,
     "type": "house",
@@ -6596,18 +6608,6 @@
     "status": "Занято",
     "x": 618.3629,
     "y": 1168.83,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 551,
-    "server_id": 10,
-    "type": "house",
-    "name": "Monopoly Mining House",
-    "owner": "[05]Declan_Davis",
-    "status": "Занято",
-    "x": 536.656,
-    "y": 1138.79,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -8816,18 +8816,6 @@
     "status": "Занято",
     "x": -2900.72,
     "y": 1067.02,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 736,
-    "server_id": 10,
-    "type": "house",
-    "name": ":) Baltassare Squad :)",
-    "owner": "Maloy_Borzyy",
-    "status": "Занято",
-    "x": -2899.14,
-    "y": 1026.71,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12108,18 +12096,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1011,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Maloy_Borzyy",
-    "status": "Занято",
-    "x": -2523.81,
-    "y": 1141.92,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1012,
     "server_id": 10,
     "type": "house",
@@ -12812,18 +12788,6 @@
     "status": "Занято",
     "x": -2904.45,
     "y": 1171.7,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1070,
-    "server_id": 10,
-    "type": "house",
-    "name": "DESTRY",
-    "owner": "Metka_Doma",
-    "status": "Занято",
-    "x": -2905.16,
-    "y": 1165.02,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15120,18 +15084,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1262,
-    "server_id": 10,
-    "type": "house",
-    "name": "DESTRY",
-    "owner": "Metka_Doma",
-    "status": "Занято",
-    "x": -2621.98,
-    "y": 168.6239,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1263,
     "server_id": 10,
     "type": "house",
@@ -16820,6 +16772,18 @@
     "status": "Занято",
     "x": 558.734,
     "y": -1161.1,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1404,
+    "server_id": 10,
+    "type": "house",
+    "name": "babaya",
+    "owner": "Akaza_Lazzarelli",
+    "status": "Занято",
+    "x": -2205.38,
+    "y": 744.0059,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23328,27 +23292,75 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 464,
+    "id": 551,
     "server_id": 10,
     "type": "house",
-    "name": "Dropwayz",
-    "owner": "Podpal_Dryn",
+    "name": "Monopoly Mining House",
+    "owner": "[05]Declan_Davis",
     "status": "Аукцион",
-    "x": 2228.91,
-    "y": 654.7739,
-    "price": 60123123,
+    "x": 536.656,
+    "y": 1138.79,
+    "price": 70123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1404,
+    "id": 736,
     "server_id": 10,
     "type": "house",
-    "name": "babaya",
-    "owner": "Podpal_Dryn",
+    "name": ":) Baltassare Squad :)",
+    "owner": "Maloy_Borzyy",
     "status": "Аукцион",
-    "x": -2205.38,
-    "y": 744.0059,
-    "price": 40123123,
+    "x": -2899.14,
+    "y": 1026.71,
+    "price": 80000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1011,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Maloy_Borzyy",
+    "status": "Аукцион",
+    "x": -2523.81,
+    "y": 1141.92,
+    "price": 80000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1070,
+    "server_id": 10,
+    "type": "house",
+    "name": "DESTRY",
+    "owner": "Metka_Doma",
+    "status": "Аукцион",
+    "x": -2905.16,
+    "y": 1165.02,
+    "price": 100123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1262,
+    "server_id": 10,
+    "type": "house",
+    "name": "DESTRY",
+    "owner": "Metka_Doma",
+    "status": "Аукцион",
+    "x": -2621.98,
+    "y": 168.6239,
+    "price": 100123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 99,
+    "server_id": 10,
+    "type": "business",
+    "name": "Магазин аксессуаров",
+    "owner": "Vulfi_Karleone",
+    "status": "Аукцион",
+    "x": -2089.11,
+    "y": 84.268,
+    "price": 320123,
     "district": "Сан-Андреас"
   },
   {
@@ -25712,18 +25724,6 @@
     "status": "Занято",
     "x": 2016.15,
     "y": 1149.97,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 99,
-    "server_id": 10,
-    "type": "business",
-    "name": "Магазин аксессуаров",
-    "owner": "Vulfi_Karleone",
-    "status": "Занято",
-    "x": -2089.11,
-    "y": 84.268,
     "price": 0,
     "district": "Сан-Андреас"
   },

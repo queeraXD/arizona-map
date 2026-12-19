@@ -6388,7 +6388,7 @@
     "server_id": 15,
     "type": "house",
     "name": "Дом Кавасика И катсуки",
-    "owner": "Kawasik_Oversize",
+    "owner": "Wiski_Morozov",
     "status": "Занято",
     "x": 1931.33,
     "y": 2721.72,
@@ -6412,7 +6412,7 @@
     "server_id": 15,
     "type": "house",
     "name": "Дом Кавасика и Катсуки ",
-    "owner": "Kawasik_Oversize",
+    "owner": "Wiski_Morozov",
     "status": "Занято",
     "x": 1969.86,
     "y": 2723.26,
@@ -8144,18 +8144,6 @@
     "status": "Занято",
     "x": 956.921,
     "y": 2270.92,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 679,
-    "server_id": 15,
-    "type": "house",
-    "name": "деп условия",
-    "owner": "Vova_Kilimandjaro",
-    "status": "Занято",
-    "x": 986.426,
-    "y": 2271.81,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11175,7 +11163,7 @@
     "id": 932,
     "server_id": 15,
     "type": "house",
-    "name": "София Андреевна",
+    "name": "Haruki Home",
     "owner": "Haruki_Flinger",
     "status": "Занято",
     "x": -2017.94,
@@ -16948,7 +16936,7 @@
     "server_id": 15,
     "type": "house",
     "name": "1413",
-    "owner": "Emperor_Beyfong",
+    "owner": "Laurence_Rousset",
     "status": "Занято",
     "x": 928.6149,
     "y": 2319.31,
@@ -18776,6 +18764,18 @@
     "status": "Занято",
     "x": -2282.53,
     "y": 916.408,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1566,
+    "server_id": 15,
+    "type": "house",
+    "name": "Имение Куантума<3",
+    "owner": "Aoi_Saito",
+    "status": "Занято",
+    "x": -2223.82,
+    "y": 795.7009,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21312,15 +21312,75 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1566,
+    "id": 679,
     "server_id": 15,
     "type": "house",
-    "name": "Имение Куантума<3",
-    "owner": "Romanhik_Krotov",
+    "name": "Дом",
+    "owner": "Vova_Kilimandjaro",
     "status": "Аукцион",
-    "x": -2223.82,
-    "y": 795.7009,
-    "price": 1000,
+    "x": 986.426,
+    "y": 2271.81,
+    "price": 499999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 74,
+    "server_id": 15,
+    "type": "business",
+    "name": "Магазин 24/7",
+    "owner": "Queen_McCloud",
+    "status": "Аукцион",
+    "x": 2104.24,
+    "y": 2678.92,
+    "price": 6000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 89,
+    "server_id": 15,
+    "type": "business",
+    "name": "Магазин одежды",
+    "owner": "Queen_McCloud",
+    "status": "Аукцион",
+    "x": 2102.49,
+    "y": 2257.4,
+    "price": 9000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 204,
+    "server_id": 15,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Государство",
+    "status": "Аукцион",
+    "x": 1502.14,
+    "y": -1278.58,
+    "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 296,
+    "server_id": 15,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Queen_McCloud",
+    "status": "Аукцион",
+    "x": 2366.7,
+    "y": 2071.11,
+    "price": 9000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 299,
+    "server_id": 15,
+    "type": "business",
+    "name": "Бар",
+    "owner": "Queen_McCloud",
+    "status": "Аукцион",
+    "x": 1876.07,
+    "y": 2234.15,
+    "price": 9000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -21696,18 +21756,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 299,
-    "server_id": 15,
-    "type": "business",
-    "name": "Бар",
-    "owner": "Queen_McCloud",
-    "status": "Занято",
-    "x": 1876.07,
-    "y": 2234.15,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 351,
     "server_id": 15,
     "type": "business",
@@ -21972,18 +22020,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 74,
-    "server_id": 15,
-    "type": "business",
-    "name": "Магазин 24/7",
-    "owner": "Queen_McCloud",
-    "status": "Занято",
-    "x": 2104.24,
-    "y": 2678.92,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 75,
     "server_id": 15,
     "type": "business",
@@ -22244,18 +22280,6 @@
     "status": "Занято",
     "x": 461.259,
     "y": -1500.96,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 89,
-    "server_id": 15,
-    "type": "business",
-    "name": "Магазин одежды",
-    "owner": "Queen_McCloud",
-    "status": "Занято",
-    "x": 2102.49,
-    "y": 2257.4,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23400,18 +23424,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 296,
-    "server_id": 15,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Queen_McCloud",
-    "status": "Занято",
-    "x": 2366.7,
-    "y": 2071.11,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 357,
     "server_id": 15,
     "type": "business",
@@ -24404,18 +24416,6 @@
     "status": "Занято",
     "x": 1433.75,
     "y": -1739.79,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 204,
-    "server_id": 15,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Peter_Bilt",
-    "status": "Занято",
-    "x": 1502.14,
-    "y": -1278.58,
     "price": 0,
     "district": "Сан-Андреас"
   },

@@ -4980,18 +4980,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 415,
-    "server_id": 23,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Kingdom_Drill",
-    "status": "Занято",
-    "x": 1296.8,
-    "y": 190.1719,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 416,
     "server_id": 23,
     "type": "house",
@@ -5540,18 +5528,6 @@
     "status": "Занято",
     "x": 2123.33,
     "y": 651.627,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 462,
-    "server_id": 23,
-    "type": "house",
-    "name": "Hall FAMILIES",
-    "owner": "Tony_Hall",
-    "status": "Занято",
-    "x": 2178.13,
-    "y": 655.619,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6540,6 +6516,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 545,
+    "server_id": 23,
+    "type": "house",
+    "name": "Lonely",
+    "owner": "Leha_Paws",
+    "status": "Занято",
+    "x": -36.0457,
+    "y": 1115.65,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 546,
     "server_id": 23,
     "type": "house",
@@ -7155,8 +7143,8 @@
     "id": 597,
     "server_id": 23,
     "type": "house",
-    "name": "tempest wone",
-    "owner": "Larren_Tempest",
+    "name": "деп",
+    "owner": "Majorka_Infinity",
     "status": "Занято",
     "x": -1450.71,
     "y": 2691.05,
@@ -9480,18 +9468,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 791,
-    "server_id": 23,
-    "type": "house",
-    "name": "дарю",
-    "owner": "Laptopik_Dragonborn",
-    "status": "Занято",
-    "x": -2566.54,
-    "y": 896.6409,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 792,
     "server_id": 23,
     "type": "house",
@@ -11504,18 +11480,6 @@
     "status": "Занято",
     "x": -2158.94,
     "y": 769.9379,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 961,
-    "server_id": 23,
-    "type": "house",
-    "name": "Heronwater Lover",
-    "owner": "Despair_Empressions",
-    "status": "Занято",
-    "x": -2158.17,
-    "y": 753.703,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -16272,18 +16236,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1358,
-    "server_id": 23,
-    "type": "house",
-    "name": "MCD FOREVER",
-    "owner": "Laptopik_Dragonborn",
-    "status": "Занято",
-    "x": 2043.3,
-    "y": 776.101,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1359,
     "server_id": 23,
     "type": "house",
@@ -17960,18 +17912,6 @@
     "status": "Занято",
     "x": 929.5219,
     "y": 2343.43,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1499,
-    "server_id": 23,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Vladimir_Guba",
-    "status": "Занято",
-    "x": 957.4509,
-    "y": 2415.15,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21156,15 +21096,87 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 545,
+    "id": 415,
     "server_id": 23,
     "type": "house",
-    "name": "Lonely",
-    "owner": "Leha_Paws",
+    "name": "Дом",
+    "owner": "Kingdom_Drill",
     "status": "Аукцион",
-    "x": -36.0457,
-    "y": 1115.65,
-    "price": 850000000,
+    "x": 1296.8,
+    "y": 190.1719,
+    "price": 200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 462,
+    "server_id": 23,
+    "type": "house",
+    "name": "Hall FAMILIES",
+    "owner": "Tony_Hall",
+    "status": "Аукцион",
+    "x": 2178.13,
+    "y": 655.619,
+    "price": 450000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 791,
+    "server_id": 23,
+    "type": "house",
+    "name": "дарю",
+    "owner": "Laptopik_Dragonborn",
+    "status": "Аукцион",
+    "x": -2566.54,
+    "y": 896.6409,
+    "price": 270000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 961,
+    "server_id": 23,
+    "type": "house",
+    "name": "Heronwater Lover",
+    "owner": "Despair_Empressions",
+    "status": "Аукцион",
+    "x": -2158.17,
+    "y": 753.703,
+    "price": 150000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1358,
+    "server_id": 23,
+    "type": "house",
+    "name": "MCD FOREVER",
+    "owner": "Laptopik_Dragonborn",
+    "status": "Аукцион",
+    "x": 2043.3,
+    "y": 776.101,
+    "price": 270000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1499,
+    "server_id": 23,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Vladimir_Guba",
+    "status": "Аукцион",
+    "x": 957.4509,
+    "y": 2415.15,
+    "price": 499999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 115,
+    "server_id": 23,
+    "type": "business",
+    "name": "Амуниция/Тир",
+    "owner": "Okasion_WhiteRex",
+    "status": "Аукцион",
+    "x": -2625.72,
+    "y": 209.242,
+    "price": 750000,
     "district": "Сан-Андреас"
   },
   {
@@ -21248,18 +21260,6 @@
     "status": "Занято",
     "x": -1508.91,
     "y": 2610.7,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 115,
-    "server_id": 23,
-    "type": "business",
-    "name": "Амуниция/Тир",
-    "owner": "Okasion_WhiteRex",
-    "status": "Занято",
-    "x": -2625.72,
-    "y": 209.242,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25288,8 +25288,8 @@
     "server_id": 23,
     "type": "business",
     "name": "Нефтевышка",
-    "owner": "Aleksey_Osobov",
-    "status": "Занято",
+    "owner": "Государство",
+    "status": "Свободно",
     "x": 353.425,
     "y": 1314.14,
     "price": 0,
