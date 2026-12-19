@@ -372,18 +372,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 31,
-    "server_id": 7,
-    "type": "house",
-    "name": "Студентка? Молоденькая?",
-    "owner": "Surio_Kettori",
-    "status": "Занято",
-    "x": 2110.99,
-    "y": -1244.14,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 32,
     "server_id": 7,
     "type": "house",
@@ -5264,6 +5252,18 @@
     "status": "Занято",
     "x": 1107.73,
     "y": -314.445,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 439,
+    "server_id": 7,
+    "type": "house",
+    "name": "pes family",
+    "owner": "Vladik_Jey",
+    "status": "Занято",
+    "x": 2484.52,
+    "y": -28.4036,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11100,18 +11100,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 926,
-    "server_id": 7,
-    "type": "house",
-    "name": "Дом",
-    "owner": "LosHuesos_Savchenko",
-    "status": "Занято",
-    "x": -2228.04,
-    "y": 1079.82,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 927,
     "server_id": 7,
     "type": "house",
@@ -13676,18 +13664,6 @@
     "status": "Занято",
     "x": -2634.62,
     "y": 261.1159,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1141,
-    "server_id": 7,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Kur_Lyk",
-    "status": "Занято",
-    "x": -2632.0,
-    "y": 274.5559,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25524,15 +25500,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 439,
+    "id": 31,
     "server_id": 7,
     "type": "house",
-    "name": "pes family",
-    "owner": "Vladik_Jey",
+    "name": "Студентка? Молоденькая?",
+    "owner": "Surio_Kettori",
     "status": "Аукцион",
-    "x": 2484.52,
-    "y": -28.4036,
-    "price": 10000000000,
+    "x": 2110.99,
+    "y": -1244.14,
+    "price": 1500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 926,
+    "server_id": 7,
+    "type": "house",
+    "name": "Дом",
+    "owner": "LosHuesos_Savchenko",
+    "status": "Аукцион",
+    "x": -2228.04,
+    "y": 1079.82,
+    "price": 3500123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1141,
+    "server_id": 7,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Kur_Lyk",
+    "status": "Аукцион",
+    "x": -2632.0,
+    "y": 274.5559,
+    "price": 3000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25544,7 +25544,7 @@
     "status": "Аукцион",
     "x": -2593.7,
     "y": 845.341,
-    "price": 3000000000,
+    "price": 55000,
     "district": "Сан-Андреас"
   },
   {

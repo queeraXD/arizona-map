@@ -3444,18 +3444,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 287,
-    "server_id": 25,
-    "type": "house",
-    "name": "MAGRINO LS",
-    "owner": "aleksandr_volk",
-    "status": "Занято",
-    "x": 2491.35,
-    "y": -1012.34,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 288,
     "server_id": 25,
     "type": "house",
@@ -10440,6 +10428,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 871,
+    "server_id": 25,
+    "type": "house",
+    "name": "farma",
+    "owner": "Vova_Cer",
+    "status": "Занято",
+    "x": -302.976,
+    "y": 2552.28,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 872,
     "server_id": 25,
     "type": "house",
@@ -12864,18 +12864,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1074,
-    "server_id": 25,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Michail_Shtyh",
-    "status": "Занято",
-    "x": -2900.33,
-    "y": 1073.81,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1075,
     "server_id": 25,
     "type": "house",
@@ -14480,18 +14468,6 @@
     "status": "Занято",
     "x": -2882.35,
     "y": 726.682,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1209,
-    "server_id": 25,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Michail_Shtyh",
-    "status": "Занято",
-    "x": -2883.57,
-    "y": 736.702,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19648,7 +19624,7 @@
     "server_id": 25,
     "type": "house",
     "name": "vpiska 1",
-    "owner": "Melly_Ynw",
+    "owner": "Endless_Summer",
     "status": "Занято",
     "x": 99.2851,
     "y": 1163.59,
@@ -20656,7 +20632,7 @@
     "server_id": 25,
     "type": "house",
     "name": "sinicropi",
-    "owner": "Capitan_Sinicropi",
+    "owner": "Endless_Summer",
     "status": "Занято",
     "x": -759.138,
     "y": 2765.4,
@@ -22368,18 +22344,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1868,
-    "server_id": 25,
-    "type": "house",
-    "name": "tik tok spuxx samp",
-    "owner": "Bloody_Sinicropi",
-    "status": "Занято",
-    "x": 2473.12,
-    "y": -1383.12,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1869,
     "server_id": 25,
     "type": "house",
@@ -23760,15 +23724,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 871,
+    "id": 287,
     "server_id": 25,
     "type": "house",
-    "name": "farma",
-    "owner": "Hyper_Jump",
+    "name": "MAGRINO LS",
+    "owner": "aleksandr_volk",
     "status": "Аукцион",
-    "x": -302.976,
-    "y": 2552.28,
-    "price": 1999999,
+    "x": 2491.35,
+    "y": -1012.34,
+    "price": 400000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1074,
+    "server_id": 25,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Michail_Shtyh",
+    "status": "Аукцион",
+    "x": -2900.33,
+    "y": 1073.81,
+    "price": 20123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1209,
+    "server_id": 25,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Michail_Shtyh",
+    "status": "Аукцион",
+    "x": -2883.57,
+    "y": 736.702,
+    "price": 20123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1868,
+    "server_id": 25,
+    "type": "house",
+    "name": "tik tok spuxx samp",
+    "owner": "Bloody_Sinicropi",
+    "status": "Аукцион",
+    "x": 2473.12,
+    "y": -1383.12,
+    "price": 150000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25552,7 +25552,7 @@
     "server_id": 25,
     "type": "business",
     "name": "Закусочная",
-    "owner": "Snegovik_Pricolist",
+    "owner": "[32]Aleksander_Monopoly",
     "status": "Занято",
     "x": -1213.8,
     "y": 1830.33,

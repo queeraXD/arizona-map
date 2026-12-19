@@ -7692,18 +7692,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 643,
-    "server_id": 32,
-    "type": "house",
-    "name": "Tonni Impria 2",
-    "owner": "Implored_Space",
-    "status": "Занято",
-    "x": 1897.15,
-    "y": 736.687,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 644,
     "server_id": 32,
     "type": "house",
@@ -9840,6 +9828,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 823,
+    "server_id": 32,
+    "type": "house",
+    "name": "аук",
+    "owner": "Minato_Ogawa",
+    "status": "Занято",
+    "x": -2688.28,
+    "y": -118.0049,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 824,
     "server_id": 32,
     "type": "house",
@@ -9956,18 +9956,6 @@
     "status": "Занято",
     "x": -2234.63,
     "y": 870.7579,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 834,
-    "server_id": 32,
-    "type": "house",
-    "name": "Набор Архитектора",
-    "owner": "Implored_Space",
-    "status": "Занято",
-    "x": -2233.89,
-    "y": 849.1599,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10552,7 +10540,7 @@
     "server_id": 32,
     "type": "house",
     "name": "Дом",
-    "owner": "Bomjarick_BIch",
+    "owner": "Earthly_Delights",
     "status": "Занято",
     "x": -2076.27,
     "y": -2312.41,
@@ -13752,18 +13740,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1151,
-    "server_id": 32,
-    "type": "house",
-    "name": "domik",
-    "owner": "Timetime_Jbnaforum",
-    "status": "Занято",
-    "x": 282.868,
-    "y": -1618.47,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1152,
     "server_id": 32,
     "type": "house",
@@ -15843,7 +15819,7 @@
     "id": 1325,
     "server_id": 32,
     "type": "house",
-    "name": "набор архитектора",
+    "name": "без набора",
     "owner": "Wade_Grey",
     "status": "Занято",
     "x": 1461.16,
@@ -16016,30 +15992,6 @@
     "status": "Занято",
     "x": 645.921,
     "y": -1117.49,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1340,
-    "server_id": 32,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Implored_Space",
-    "status": "Занято",
-    "x": 2469.18,
-    "y": -1278.3,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1341,
-    "server_id": 32,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Implored_Space",
-    "status": "Занято",
-    "x": 2470.37,
-    "y": -1295.48,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19912,7 +19864,7 @@
     "server_id": 32,
     "type": "house",
     "name": "Дом",
-    "owner": "Soul_Danger",
+    "owner": "EbaChotkuy_Pacan",
     "status": "Занято",
     "x": 2495.1,
     "y": -1383.38,
@@ -21372,18 +21324,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1815,
-    "server_id": 32,
-    "type": "house",
-    "name": "майнинг ферма 1",
-    "owner": "Implored_Space",
-    "status": "Занято",
-    "x": 2659.17,
-    "y": 1978.84,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1816,
     "server_id": 32,
     "type": "house",
@@ -21411,8 +21351,8 @@
     "id": 1818,
     "server_id": 32,
     "type": "house",
-    "name": "есть все улучшения",
-    "owner": "Luna_Simpson",
+    "name": "Simpson Empire",
+    "owner": "Minato_Ogawa",
     "status": "Занято",
     "x": 2625.14,
     "y": 2019.21,
@@ -22512,15 +22452,75 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 823,
+    "id": 643,
     "server_id": 32,
     "type": "house",
-    "name": "аук",
-    "owner": "Neo_Loore",
+    "name": "Tonni Impria 2",
+    "owner": "Implored_Space",
     "status": "Аукцион",
-    "x": -2688.28,
-    "y": -118.0049,
-    "price": 900123123,
+    "x": 1897.15,
+    "y": 736.687,
+    "price": 1100123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 834,
+    "server_id": 32,
+    "type": "house",
+    "name": "Набор Архитектора",
+    "owner": "Implored_Space",
+    "status": "Аукцион",
+    "x": -2233.89,
+    "y": 849.1599,
+    "price": 1100123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1151,
+    "server_id": 32,
+    "type": "house",
+    "name": "domik",
+    "owner": "Timetime_Jbnaforum",
+    "status": "Аукцион",
+    "x": 282.868,
+    "y": -1618.47,
+    "price": 3000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1340,
+    "server_id": 32,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Implored_Space",
+    "status": "Аукцион",
+    "x": 2469.18,
+    "y": -1278.3,
+    "price": 1700123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1341,
+    "server_id": 32,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Implored_Space",
+    "status": "Аукцион",
+    "x": 2470.37,
+    "y": -1295.48,
+    "price": 1700123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1815,
+    "server_id": 32,
+    "type": "house",
+    "name": "майнинг ферма 1",
+    "owner": "Implored_Space",
+    "status": "Аукцион",
+    "x": 2659.17,
+    "y": 1978.84,
+    "price": 1100123123,
     "district": "Сан-Андреас"
   },
   {
@@ -22536,18 +22536,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 85,
-    "server_id": 32,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Soichiro_Nakamura",
-    "status": "Аукцион",
-    "x": -1213.8,
-    "y": 1830.33,
-    "price": 9999900000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 156,
     "server_id": 32,
     "type": "business",
@@ -22557,18 +22545,6 @@
     "x": -2493.9,
     "y": 2270.31,
     "price": 10000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 207,
-    "server_id": 32,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Soichiro_Nakamura",
-    "status": "Аукцион",
-    "x": 196.119,
-    "y": -116.76,
-    "price": 9999900000,
     "district": "Сан-Андреас"
   },
   {
@@ -24348,6 +24324,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 85,
+    "server_id": 32,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Soichiro_Nakamura",
+    "status": "Занято",
+    "x": -1213.8,
+    "y": 1830.33,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 106,
     "server_id": 32,
     "type": "business",
@@ -25652,6 +25640,18 @@
     "status": "Занято",
     "x": 1381.1,
     "y": -1805.03,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 207,
+    "server_id": 32,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Soichiro_Nakamura",
+    "status": "Занято",
+    "x": 196.119,
+    "y": -116.76,
     "price": 0,
     "district": "Сан-Андреас"
   },
