@@ -11016,23 +11016,11 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 918,
-    "server_id": 13,
-    "type": "house",
-    "name": "ОМАГАД",
-    "owner": "Denis_Frolov",
-    "status": "Занято",
-    "x": -2282.05,
-    "y": 1023.01,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 919,
     "server_id": 13,
     "type": "house",
     "name": "Дом",
-    "owner": "Patrick_Normant",
+    "owner": "Vladimir_Gubdenskiy",
     "status": "Занято",
     "x": -2281.41,
     "y": 1046.65,
@@ -17124,18 +17112,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1427,
-    "server_id": 13,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Denis_Frolov",
-    "status": "Занято",
-    "x": 928.6149,
-    "y": 2319.31,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1428,
     "server_id": 13,
     "type": "house",
@@ -22152,18 +22128,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1847,
-    "server_id": 13,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Matvey_Manhattan",
-    "status": "Занято",
-    "x": 2617.69,
-    "y": 2195.56,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1848,
     "server_id": 13,
     "type": "house",
@@ -22304,6 +22268,18 @@
     "status": "Занято",
     "x": 2639.13,
     "y": 2185.54,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1860,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Danila_Gubchatiy",
+    "status": "Занято",
+    "x": 2647.11,
+    "y": 2233.06,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23280,15 +23256,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1860,
+    "id": 918,
+    "server_id": 13,
+    "type": "house",
+    "name": "ОМАГАД",
+    "owner": "Denis_Frolov",
+    "status": "Аукцион",
+    "x": -2282.05,
+    "y": 1023.01,
+    "price": 400123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1427,
     "server_id": 13,
     "type": "house",
     "name": "Дом",
-    "owner": "Vladimir_Gubdenskiy",
+    "owner": "Denis_Frolov",
     "status": "Аукцион",
-    "x": 2647.11,
-    "y": 2233.06,
-    "price": 299999999,
+    "x": 928.6149,
+    "y": 2319.31,
+    "price": 400123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1847,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Matvey_Manhattan",
+    "status": "Аукцион",
+    "x": 2617.69,
+    "y": 2195.56,
+    "price": 300000000,
     "district": "Сан-Андреас"
   },
   {
