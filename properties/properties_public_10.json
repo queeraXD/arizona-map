@@ -3144,18 +3144,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 262,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "antioxidantes",
-    "status": "Занято",
-    "x": 2373.85,
-    "y": -8.6736,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 263,
     "server_id": 10,
     "type": "house",
@@ -6624,18 +6612,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 552,
-    "server_id": 10,
-    "type": "house",
-    "name": "Monopoly Mining House",
-    "owner": "Explosive_Box",
-    "status": "Занято",
-    "x": 465.75,
-    "y": 1147.6,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 553,
     "server_id": 10,
     "type": "house",
@@ -7712,6 +7688,18 @@
     "status": "Занято",
     "x": 1897.15,
     "y": 736.687,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 644,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Dean_Hills",
+    "status": "Занято",
+    "x": 1956.63,
+    "y": 714.864,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12096,6 +12084,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1011,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Jett_Max",
+    "status": "Занято",
+    "x": -2523.81,
+    "y": 1141.92,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1012,
     "server_id": 10,
     "type": "house",
@@ -15048,6 +15048,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1258,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Hans_Krupp",
+    "status": "Занято",
+    "x": -2356.88,
+    "y": 580.0349,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1259,
     "server_id": 10,
     "type": "house",
@@ -15428,6 +15440,18 @@
     "status": "Занято",
     "x": -2524.34,
     "y": -118.7259,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1291,
+    "server_id": 10,
+    "type": "house",
+    "name": "waldemarfam",
+    "owner": "Shera_Richman",
+    "status": "Занято",
+    "x": -2510.87,
+    "y": -109.415,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23292,15 +23316,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1291,
+    "id": 262,
     "server_id": 10,
     "type": "house",
-    "name": "waldemarfam",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": -2510.87,
-    "y": -109.415,
-    "price": 0,
+    "name": "pes family",
+    "owner": "antioxidantes",
+    "status": "Аукцион",
+    "x": 2373.85,
+    "y": -8.6736,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 552,
+    "server_id": 10,
+    "type": "house",
+    "name": "Monopoly Mining House",
+    "owner": "Explosive_Box",
+    "status": "Аукцион",
+    "x": 465.75,
+    "y": 1147.6,
+    "price": 10000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23316,42 +23352,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 644,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Grafi_Kus",
-    "status": "Аукцион",
-    "x": 1956.63,
-    "y": 714.864,
-    "price": 20123231,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1011,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Maloy_Borzyy",
-    "status": "Аукцион",
-    "x": -2523.81,
-    "y": 1141.92,
-    "price": 80000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1258,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Roblox_Bald",
-    "status": "Аукцион",
-    "x": -2356.88,
-    "y": 580.0349,
-    "price": 100000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 99,
     "server_id": 10,
     "type": "business",
@@ -23361,18 +23361,6 @@
     "x": -2089.11,
     "y": 84.268,
     "price": 320123,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 301,
-    "server_id": 10,
-    "type": "business",
-    "name": "Лотерейная",
-    "owner": "Young_Way",
-    "status": "Аукцион",
-    "x": 1288.7,
-    "y": 271.232,
-    "price": 1480000,
     "district": "Сан-Андреас"
   },
   {
@@ -27020,6 +27008,18 @@
     "status": "Занято",
     "x": -2591.49,
     "y": 170.493,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 301,
+    "server_id": 10,
+    "type": "business",
+    "name": "Лотерейная",
+    "owner": "Young_Way",
+    "status": "Занято",
+    "x": 1288.7,
+    "y": 271.232,
     "price": 0,
     "district": "Сан-Андреас"
   },
