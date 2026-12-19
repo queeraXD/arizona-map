@@ -1152,6 +1152,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 96,
+    "server_id": 1,
+    "type": "house",
+    "name": "крепость кантрол",
+    "owner": "Sputnik_ControI",
+    "status": "Занято",
+    "x": 2673.33,
+    "y": -2020.14,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 97,
     "server_id": 1,
     "type": "house",
@@ -10120,7 +10132,7 @@
     "server_id": 1,
     "type": "house",
     "name": "топовый шкаф",
-    "owner": "Oleg_Korvet",
+    "owner": "Hanter_Peak",
     "status": "Занято",
     "x": -2159.53,
     "y": 983.763,
@@ -11288,6 +11300,18 @@
     "status": "Занято",
     "x": 2437.04,
     "y": 1209.99,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 944,
+    "server_id": 1,
+    "type": "house",
+    "name": "Дача Геральда",
+    "owner": "Despair_Empressions",
+    "status": "Занято",
+    "x": 2440.7,
+    "y": 1233.05,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15876,18 +15900,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1329,
-    "server_id": 1,
-    "type": "house",
-    "name": "Querti Empire",
-    "owner": "Alexander_Timberland",
-    "status": "Занято",
-    "x": -2205.32,
-    "y": 744.0079,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1330,
     "server_id": 1,
     "type": "house",
@@ -16068,14 +16080,14 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1346,
+    "id": 1345,
     "server_id": 1,
     "type": "house",
     "name": "Дом",
-    "owner": "Arhangel_Gavriil",
+    "owner": "Vladimir_Hmxd",
     "status": "Занято",
     "x": -2233.82,
-    "y": 888.715,
+    "y": 870.525,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22656,6 +22668,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1897,
+    "server_id": 1,
+    "type": "house",
+    "name": "Ферма 1",
+    "owner": "Despair_Empressions",
+    "status": "Занято",
+    "x": 1751.46,
+    "y": 2868.7,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1898,
     "server_id": 1,
     "type": "house",
@@ -23276,6 +23300,18 @@
     "status": "Занято",
     "x": 2620.35,
     "y": 2156.35,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1950,
+    "server_id": 1,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Her_Pymep",
+    "status": "Занято",
+    "x": 2620.35,
+    "y": 2148.92,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24072,18 +24108,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 96,
-    "server_id": 1,
-    "type": "house",
-    "name": "Домик мистера Фримэна",
-    "owner": "Dead_Freeman",
-    "status": "Аукцион",
-    "x": 2673.33,
-    "y": -2020.14,
-    "price": 6000000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 689,
     "server_id": 1,
     "type": "house",
@@ -24093,18 +24117,6 @@
     "x": 1313.78,
     "y": 2610.19,
     "price": 3500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 944,
-    "server_id": 1,
-    "type": "house",
-    "name": "Дача Геральда",
-    "owner": "Despair_Empressions",
-    "status": "Аукцион",
-    "x": 2440.7,
-    "y": 1233.05,
-    "price": 1500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24128,43 +24140,31 @@
     "status": "Аукцион",
     "x": -2621.02,
     "y": -134.7359,
-    "price": 2499000000,
+    "price": 2411111111,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1345,
+    "id": 1329,
+    "server_id": 1,
+    "type": "house",
+    "name": "Querti Empire",
+    "owner": "Alexander_Timberland",
+    "status": "Аукцион",
+    "x": -2205.32,
+    "y": 744.0079,
+    "price": 3000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1346,
     "server_id": 1,
     "type": "house",
     "name": "Дом",
-    "owner": "Vladimir_Hmxd",
+    "owner": "Arhangel_Gavriil",
     "status": "Аукцион",
     "x": -2233.82,
-    "y": 870.525,
-    "price": 1999999999,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1897,
-    "server_id": 1,
-    "type": "house",
-    "name": "Ферма 1",
-    "owner": "Despair_Empressions",
-    "status": "Аукцион",
-    "x": 1751.46,
-    "y": 2868.7,
-    "price": 1500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1950,
-    "server_id": 1,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Her_Pymep",
-    "status": "Аукцион",
-    "x": 2620.35,
-    "y": 2148.92,
-    "price": 1500000000,
+    "y": 888.715,
+    "price": 3000000000,
     "district": "Сан-Андреас"
   },
   {

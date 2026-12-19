@@ -12504,6 +12504,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1043,
+    "server_id": 3,
+    "type": "house",
+    "name": "Death",
+    "owner": "Hot_Death",
+    "status": "Занято",
+    "x": -2168.85,
+    "y": 743.288,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1044,
     "server_id": 3,
     "type": "house",
@@ -13844,18 +13856,6 @@
     "status": "Занято",
     "x": -2791.92,
     "y": -160.4669,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1156,
-    "server_id": 3,
-    "type": "house",
-    "name": "955 звони продам",
-    "owner": "Axel_Blade",
-    "status": "Занято",
-    "x": -2793.43,
-    "y": -153.1119,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15432,18 +15432,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1288,
-    "server_id": 3,
-    "type": "house",
-    "name": "..:LEGENDARY:..",
-    "owner": "Zdarowa_Vsem",
-    "status": "Занято",
-    "x": -2358.54,
-    "y": 656.7349,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1289,
     "server_id": 3,
     "type": "house",
@@ -15524,18 +15512,6 @@
     "status": "Занято",
     "x": -2590.53,
     "y": -158.578,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1296,
-    "server_id": 3,
-    "type": "house",
-    "name": "Домик в СФ 2",
-    "owner": "Bop_Margiela",
-    "status": "Занято",
-    "x": -2590.53,
-    "y": -186.2299,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20224,7 +20200,7 @@
     "server_id": 3,
     "type": "house",
     "name": "Домик в гетто",
-    "owner": "Egor_Nollan",
+    "owner": "Vladik_Osobov",
     "status": "Занято",
     "x": 1970.01,
     "y": -1671.19,
@@ -20552,6 +20528,18 @@
     "status": "Занято",
     "x": 1110.55,
     "y": -1554.05,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1719,
+    "server_id": 3,
+    "type": "house",
+    "name": "Palma Apartamens",
+    "owner": "Boba_Palma",
+    "status": "Занято",
+    "x": 1109.03,
+    "y": -1557.39,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23940,15 +23928,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1043,
+    "id": 1156,
     "server_id": 3,
     "type": "house",
-    "name": "Takahiro2",
-    "owner": "[10]Shadow_Dreams",
+    "name": "955 звони продам",
+    "owner": "Axel_Blade",
     "status": "Аукцион",
-    "x": -2168.85,
-    "y": 743.288,
-    "price": 450000000,
+    "x": -2793.43,
+    "y": -153.1119,
+    "price": 1200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1288,
+    "server_id": 3,
+    "type": "house",
+    "name": "..:LEGENDARY:..",
+    "owner": "Zdarowa_Vsem",
+    "status": "Аукцион",
+    "x": -2358.54,
+    "y": 656.7349,
+    "price": 700000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1296,
+    "server_id": 3,
+    "type": "house",
+    "name": "Домик в СФ 2",
+    "owner": "Bop_Margiela",
+    "status": "Аукцион",
+    "x": -2590.53,
+    "y": -186.2299,
+    "price": 1000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23960,7 +23972,7 @@
     "status": "Аукцион",
     "x": 161.4799,
     "y": -1455.91,
-    "price": 5000000000,
+    "price": 4600000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24000,15 +24012,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1719,
+    "id": 73,
     "server_id": 3,
-    "type": "house",
-    "name": "Palma Apartamens",
-    "owner": "Boba_Palma",
+    "type": "business",
+    "name": "Магазин 24/7",
+    "owner": "Mart_Watson",
     "status": "Аукцион",
-    "x": 1109.03,
-    "y": -1557.39,
-    "price": 10000000000,
+    "x": 1657.04,
+    "y": 1741.65,
+    "price": 320000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 94,
+    "server_id": 3,
+    "type": "business",
+    "name": "Бар",
+    "owner": "Mart_Watson",
+    "status": "Аукцион",
+    "x": 1966.2,
+    "y": 1623.14,
+    "price": 320000,
     "district": "Сан-Андреас"
   },
   {
@@ -24324,18 +24348,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 94,
-    "server_id": 3,
-    "type": "business",
-    "name": "Бар",
-    "owner": "Mart_Watson",
-    "status": "Занято",
-    "x": 1966.2,
-    "y": 1623.14,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 163,
     "server_id": 3,
     "type": "business",
@@ -24644,18 +24656,6 @@
     "status": "Занято",
     "x": 1998.29,
     "y": 2302.91,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 73,
-    "server_id": 3,
-    "type": "business",
-    "name": "Магазин 24/7",
-    "owner": "Mart_Watson",
-    "status": "Занято",
-    "x": 1657.04,
-    "y": 1741.65,
     "price": 0,
     "district": "Сан-Андреас"
   },

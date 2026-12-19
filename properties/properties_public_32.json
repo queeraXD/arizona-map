@@ -1503,8 +1503,8 @@
     "id": 125,
     "server_id": 32,
     "type": "house",
-    "name": "Special Forces BlackWood",
-    "owner": "Kenneth_BlackWood",
+    "name": "Clemente Mafia",
+    "owner": "Alberto_Clemente",
     "status": "Занято",
     "x": 1851.87,
     "y": -2135.13,
@@ -2684,6 +2684,18 @@
     "status": "Занято",
     "x": 867.6599,
     "y": -717.242,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 224,
+    "server_id": 32,
+    "type": "house",
+    "name": "набор архитектора",
+    "owner": "Bear_Brick",
+    "status": "Занято",
+    "x": 898.2739,
+    "y": -677.5339,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6712,7 +6724,7 @@
     "server_id": 32,
     "type": "house",
     "name": "Поместье Стасянчика",
-    "owner": "Harrison_Henessy",
+    "owner": "Harrison_Hennessy",
     "status": "Занято",
     "x": 222.9839,
     "y": 1109.19,
@@ -6956,6 +6968,18 @@
     "status": "Занято",
     "x": -287.4519,
     "y": 2758.14,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 583,
+    "server_id": 32,
+    "type": "house",
+    "name": "mur",
+    "owner": "[29]Logan_Carter",
+    "status": "Занято",
+    "x": -279.3829,
+    "y": 2722.05,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9828,18 +9852,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 828,
-    "server_id": 32,
-    "type": "house",
-    "name": "Crips Gang / 2pac",
-    "owner": "Neo_Loore",
-    "status": "Занято",
-    "x": -2721.08,
-    "y": -44.7512,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 829,
     "server_id": 32,
     "type": "house",
@@ -10496,18 +10508,6 @@
     "status": "Занято",
     "x": -2076.27,
     "y": -2312.41,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 885,
-    "server_id": 32,
-    "type": "house",
-    "name": "Домик Сани",
-    "owner": "Aleksander_Monopoly",
-    "status": "Занято",
-    "x": -2238.8,
-    "y": -2424.21,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11343,7 +11343,7 @@
     "id": 956,
     "server_id": 32,
     "type": "house",
-    "name": "Дом",
+    "name": "Falcons Empire",
     "owner": "Roy_Falcons",
     "status": "Занято",
     "x": -2192.67,
@@ -15224,18 +15224,6 @@
     "status": "Занято",
     "x": -2722.11,
     "y": 14.5172,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1280,
-    "server_id": 32,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Waldemar_Geek",
-    "status": "Занято",
-    "x": -2725.79,
-    "y": -36.4976,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19936,7 +19924,7 @@
     "server_id": 32,
     "type": "house",
     "name": "Домик от Санты",
-    "owner": "Lubov_Crips",
+    "owner": "Dimka_Wizzard",
     "status": "Занято",
     "x": 2468.34,
     "y": -1376.27,
@@ -21604,7 +21592,7 @@
     "server_id": 32,
     "type": "house",
     "name": "Black & Green <3",
-    "owner": "Rintaro_Ogawa",
+    "owner": "Minato_Ogawa",
     "status": "Занято",
     "x": 2623.65,
     "y": 2074.91,
@@ -22416,18 +22404,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 224,
-    "server_id": 32,
-    "type": "house",
-    "name": "набор архитектора",
-    "owner": "Bear_Brick",
-    "status": "Аукцион",
-    "x": 898.2739,
-    "y": -677.5339,
-    "price": 9000000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 540,
     "server_id": 32,
     "type": "house",
@@ -22449,18 +22425,6 @@
     "x": -275.376,
     "y": 2736.23,
     "price": 1999999999,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 583,
-    "server_id": 32,
-    "type": "house",
-    "name": "mur",
-    "owner": "Maksimka_Kiskader",
-    "status": "Аукцион",
-    "x": -279.3829,
-    "y": 2722.05,
-    "price": 1100000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22488,6 +22452,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 828,
+    "server_id": 32,
+    "type": "house",
+    "name": "продам без аука 1.6",
+    "owner": "Neo_Loore",
+    "status": "Аукцион",
+    "x": -2721.08,
+    "y": -44.7512,
+    "price": 1400000123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 885,
+    "server_id": 32,
+    "type": "house",
+    "name": "Домик Сани",
+    "owner": "Aleksander_Monopoly",
+    "status": "Аукцион",
+    "x": -2238.8,
+    "y": -2424.21,
+    "price": 8000000123,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 907,
     "server_id": 32,
     "type": "house",
@@ -22496,6 +22484,18 @@
     "status": "Аукцион",
     "x": -2126.89,
     "y": 996.109,
+    "price": 1999999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1280,
+    "server_id": 32,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Waldemar_Geek",
+    "status": "Аукцион",
+    "x": -2725.79,
+    "y": -36.4976,
     "price": 1999999999,
     "district": "Сан-Андреас"
   },
@@ -22533,30 +22533,6 @@
     "x": 2150.73,
     "y": 2733.87,
     "price": 10000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 106,
-    "server_id": 32,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Sixthh_Arrancar",
-    "status": "Аукцион",
-    "x": -2335.81,
-    "y": -166.667,
-    "price": 9499123123,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 109,
-    "server_id": 32,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Faustino_Rainbaw",
-    "status": "Аукцион",
-    "x": -2356.45,
-    "y": 1008.19,
-    "price": 6000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24360,6 +24336,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 106,
+    "server_id": 32,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Yuriko_Shihua",
+    "status": "Занято",
+    "x": -2335.81,
+    "y": -166.667,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 107,
     "server_id": 32,
     "type": "business",
@@ -24380,6 +24368,18 @@
     "status": "Занято",
     "x": -1721.53,
     "y": 1359.81,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 109,
+    "server_id": 32,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Yurii_Sakata",
+    "status": "Занято",
+    "x": -2356.45,
+    "y": 1008.19,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24916,7 +24916,7 @@
     "server_id": 32,
     "type": "business",
     "name": "Магазин аксессуаров",
-    "owner": "War_Bandits",
+    "owner": "Geforce_Nakatani",
     "status": "Занято",
     "x": -2089.11,
     "y": 84.268,
