@@ -5176,7 +5176,7 @@
     "server_id": 11,
     "type": "house",
     "name": "Спавн РК / склад",
-    "owner": "Specialized_Monopoly",
+    "owner": "Yan_Sky",
     "status": "Занято",
     "x": 253.3269,
     "y": -22.4484,
@@ -8964,18 +8964,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 747,
-    "server_id": 11,
-    "type": "house",
-    "name": "котяра",
-    "owner": "Penumbra_Aeterna",
-    "status": "Занято",
-    "x": -2709.04,
-    "y": 853.1939,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 748,
     "server_id": 11,
     "type": "house",
@@ -9560,18 +9548,6 @@
     "status": "Занято",
     "x": -2368.82,
     "y": 711.7169,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 797,
-    "server_id": 11,
-    "type": "house",
-    "name": "Просто дом ",
-    "owner": "Penumbra_Aeterna",
-    "status": "Занято",
-    "x": -2368.82,
-    "y": 740.5089,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11576,6 +11552,18 @@
     "status": "Занято",
     "x": -2634.79,
     "y": 2402.31,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 966,
+    "server_id": 11,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Andry_Caballero",
+    "status": "Занято",
+    "x": -2632.31,
+    "y": 2375.56,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14760,18 +14748,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1243,
-    "server_id": 11,
-    "type": "house",
-    "name": "Братское логово",
-    "owner": "Penumbra_Aeterna",
-    "status": "Занято",
-    "x": -2511.76,
-    "y": 1021.03,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1244,
     "server_id": 11,
     "type": "house",
@@ -15235,18 +15211,6 @@
     "owner": "Vlados_Markelovani",
     "status": "Занято",
     "x": -2573.63,
-    "y": 992.2529,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1283,
-    "server_id": 11,
-    "type": "house",
-    "name": "SF [1283]",
-    "owner": "Penumbra_Aeterna",
-    "status": "Занято",
-    "x": -2564.26,
     "y": 992.2529,
     "price": 0,
     "district": "Сан-Андреас"
@@ -17280,18 +17244,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1453,
-    "server_id": 11,
-    "type": "house",
-    "name": "rezetsu",
-    "owner": "Dominic_KingShelby",
-    "status": "Занято",
-    "x": 2781.94,
-    "y": -1333.46,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1454,
     "server_id": 11,
     "type": "house",
@@ -17308,7 +17260,7 @@
     "server_id": 11,
     "type": "house",
     "name": "Домик",
-    "owner": "Specialized_Monopoly",
+    "owner": "Yan_Sky",
     "status": "Занято",
     "x": 2781.94,
     "y": -1358.43,
@@ -21600,18 +21552,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1813,
-    "server_id": 11,
-    "type": "house",
-    "name": "Zambidis The Best",
-    "owner": "Hot_Roadz",
-    "status": "Занято",
-    "x": 2491.26,
-    "y": 1682.87,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1814,
     "server_id": 11,
     "type": "house",
@@ -24624,15 +24564,75 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 966,
+    "id": 747,
     "server_id": 11,
     "type": "house",
-    "name": "Дом",
-    "owner": "Radik_Lonely",
+    "name": "котяра",
+    "owner": "Penumbra_Aeterna",
     "status": "Аукцион",
-    "x": -2632.31,
-    "y": 2375.56,
-    "price": 1000000000,
+    "x": -2709.04,
+    "y": 853.1939,
+    "price": 3000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 797,
+    "server_id": 11,
+    "type": "house",
+    "name": "Просто дом ",
+    "owner": "Penumbra_Aeterna",
+    "status": "Аукцион",
+    "x": -2368.82,
+    "y": 740.5089,
+    "price": 300000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1243,
+    "server_id": 11,
+    "type": "house",
+    "name": "Братское логово",
+    "owner": "Penumbra_Aeterna",
+    "status": "Аукцион",
+    "x": -2511.76,
+    "y": 1021.03,
+    "price": 300000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1283,
+    "server_id": 11,
+    "type": "house",
+    "name": "SF [1283]",
+    "owner": "Penumbra_Aeterna",
+    "status": "Аукцион",
+    "x": -2564.26,
+    "y": 992.2529,
+    "price": 300123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1453,
+    "server_id": 11,
+    "type": "house",
+    "name": "rezetsu",
+    "owner": "Sergio_Tohok",
+    "status": "Аукцион",
+    "x": 2781.94,
+    "y": -1333.46,
+    "price": 1000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1813,
+    "server_id": 11,
+    "type": "house",
+    "name": "Zambidis The Best",
+    "owner": "Hot_Roadz",
+    "status": "Аукцион",
+    "x": 2491.26,
+    "y": 1682.87,
+    "price": 100000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25288,7 +25288,7 @@
     "server_id": 11,
     "type": "business",
     "name": "Магазин 24/7",
-    "owner": "Coby_Brain",
+    "owner": "Oscar_Morgan",
     "status": "Занято",
     "x": 1657.04,
     "y": 1741.65,

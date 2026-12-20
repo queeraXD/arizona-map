@@ -5268,18 +5268,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 439,
-    "server_id": 7,
-    "type": "house",
-    "name": "pes family",
-    "owner": "Vladik_Jey",
-    "status": "Занято",
-    "x": 2484.52,
-    "y": -28.4036,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 440,
     "server_id": 7,
     "type": "house",
@@ -6204,18 +6192,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 517,
-    "server_id": 7,
-    "type": "house",
-    "name": "С набором архитектора",
-    "owner": "Henry_Automate",
-    "status": "Занято",
-    "x": 1641.34,
-    "y": 2044.78,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 518,
     "server_id": 7,
     "type": "house",
@@ -6524,18 +6500,6 @@
     "status": "Занято",
     "x": 1950.41,
     "y": 2663.21,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 544,
-    "server_id": 7,
-    "type": "house",
-    "name": "Бандерштат",
-    "owner": "Tom_Clansys",
-    "status": "Занято",
-    "x": 1921.69,
-    "y": 2664.64,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -8648,18 +8612,6 @@
     "status": "Занято",
     "x": 1626.67,
     "y": 2753.24,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 721,
-    "server_id": 7,
-    "type": "house",
-    "name": ":uf224: DREDD COMPANY.",
-    "owner": "Shadow_Dredd",
-    "status": "Занято",
-    "x": 2196.97,
-    "y": 1667.79,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15292,7 +15244,7 @@
     "server_id": 7,
     "type": "house",
     "name": "House",
-    "owner": "Jay_Parker",
+    "owner": "LaloSalamanca",
     "status": "Занято",
     "x": -2840.23,
     "y": 884.57,
@@ -16748,18 +16700,6 @@
     "status": "Занято",
     "x": 566.3729,
     "y": -1112.95,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1396,
-    "server_id": 7,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Alexsandro_Kulin",
-    "status": "Занято",
-    "x": 558.58,
-    "y": -1161.16,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24075,7 +24015,7 @@
     "id": 2006,
     "server_id": 7,
     "type": "house",
-    "name": "Дом",
+    "name": "Love_Money",
     "owner": "Igor_Samogon",
     "status": "Занято",
     "x": 2492.17,
@@ -24800,6 +24740,18 @@
     "status": "Занято",
     "x": -789.7039,
     "y": 2765.26,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 2068,
+    "server_id": 7,
+    "type": "house",
+    "name": "SELL",
+    "owner": "Alexey_Pugachev",
+    "status": "Занято",
+    "x": -789.7039,
+    "y": 2763.77,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25536,15 +25488,63 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 2068,
+    "id": 439,
     "server_id": 7,
     "type": "house",
-    "name": "SELL",
-    "owner": "Slivki_Lenivki",
+    "name": "pes family",
+    "owner": "Vladik_Jey",
     "status": "Аукцион",
-    "x": -789.7039,
-    "y": 2763.77,
-    "price": 43000,
+    "x": 2484.52,
+    "y": -28.4036,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 517,
+    "server_id": 7,
+    "type": "house",
+    "name": "С набором архитектора",
+    "owner": "Henry_Automate",
+    "status": "Аукцион",
+    "x": 1641.34,
+    "y": 2044.78,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 544,
+    "server_id": 7,
+    "type": "house",
+    "name": "Бандерштат",
+    "owner": "Tom_Clansys",
+    "status": "Аукцион",
+    "x": 1921.69,
+    "y": 2664.64,
+    "price": 8000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 721,
+    "server_id": 7,
+    "type": "house",
+    "name": ":uf224: DREDD COMPANY.",
+    "owner": "Shadow_Dredd",
+    "status": "Аукцион",
+    "x": 2196.97,
+    "y": 1667.79,
+    "price": 2000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1396,
+    "server_id": 7,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Alexsandro_Kulin",
+    "status": "Аукцион",
+    "x": 558.58,
+    "y": -1161.16,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {

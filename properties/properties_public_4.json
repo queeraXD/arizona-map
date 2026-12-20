@@ -1180,7 +1180,7 @@
     "server_id": 4,
     "type": "house",
     "name": "домик монахині ",
-    "owner": "Pablo_Immortals",
+    "owner": "Dima_Marlow",
     "status": "Занято",
     "x": 2652.88,
     "y": -1989.43,
@@ -2088,6 +2088,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 174,
+    "server_id": 4,
+    "type": "house",
+    "name": "Pride Empire ",
+    "owner": "Dima_Marlow",
+    "status": "Занято",
+    "x": 794.9689,
+    "y": -1691.33,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 175,
     "server_id": 4,
     "type": "house",
@@ -2240,18 +2252,6 @@
     "status": "Занято",
     "x": 768.0759,
     "y": -1655.69,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 188,
-    "server_id": 4,
-    "type": "house",
-    "name": "Demo House",
-    "owner": "Farrukhshoh_Rahmon",
-    "status": "Занято",
-    "x": 769.1149,
-    "y": -1696.62,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -3104,18 +3104,6 @@
     "status": "Занято",
     "x": 2089.57,
     "y": -995.971,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 260,
-    "server_id": 4,
-    "type": "house",
-    "name": "Cutler",
-    "owner": "Farrukhshoh_Rahmon",
-    "status": "Занято",
-    "x": 2374.05,
-    "y": 42.1341,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9972,18 +9960,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 832,
-    "server_id": 4,
-    "type": "house",
-    "name": "FreakSquad",
-    "owner": "Mounteen_Dew",
-    "status": "Занято",
-    "x": -2192.73,
-    "y": 933.5399,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 833,
     "server_id": 4,
     "type": "house",
@@ -12456,18 +12432,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1040,
-    "server_id": 4,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Farrukhshoh_Rahmon",
-    "status": "Занято",
-    "x": 1793.11,
-    "y": 2792.19,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1041,
     "server_id": 4,
     "type": "house",
@@ -14144,18 +14108,6 @@
     "status": "Занято",
     "x": -2882.35,
     "y": 726.7349,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1181,
-    "server_id": 4,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Farrukhshoh_Rahmon",
-    "status": "Занято",
-    "x": -2883.58,
-    "y": 736.767,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20520,18 +20472,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1712,
-    "server_id": 4,
-    "type": "house",
-    "name": "Ферма №7",
-    "owner": "Lorenzo_Vialpando",
-    "status": "Занято",
-    "x": -2409.0,
-    "y": 819.973,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1713,
     "server_id": 4,
     "type": "house",
@@ -23604,18 +23544,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1969,
-    "server_id": 4,
-    "type": "house",
-    "name": "брбр патапым",
-    "owner": "Farrukhshoh_Rahmon",
-    "status": "Занято",
-    "x": 2487.42,
-    "y": -1417.44,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1970,
     "server_id": 4,
     "type": "house",
@@ -25248,27 +25176,87 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 174,
+    "id": 188,
     "server_id": 4,
     "type": "house",
-    "name": "Pride Empire ",
-    "owner": "Vadim_DaVkusno",
+    "name": "Demo House",
+    "owner": "Farrukhshoh_Rahmon",
     "status": "Аукцион",
-    "x": 794.9689,
-    "y": -1691.33,
+    "x": 769.1149,
+    "y": -1696.62,
+    "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 260,
+    "server_id": 4,
+    "type": "house",
+    "name": "Cutler",
+    "owner": "Farrukhshoh_Rahmon",
+    "status": "Аукцион",
+    "x": 2374.05,
+    "y": 42.1341,
+    "price": 2500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 832,
+    "server_id": 4,
+    "type": "house",
+    "name": "FreakSquad",
+    "owner": "Mounteen_Dew",
+    "status": "Аукцион",
+    "x": -2192.73,
+    "y": 933.5399,
+    "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1040,
+    "server_id": 4,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Farrukhshoh_Rahmon",
+    "status": "Аукцион",
+    "x": 1793.11,
+    "y": 2792.19,
     "price": 500000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 285,
+    "id": 1181,
     "server_id": 4,
-    "type": "business",
-    "name": "АЗС/Магазин механики",
-    "owner": "Nikolay_Pride",
+    "type": "house",
+    "name": "Дом",
+    "owner": "Farrukhshoh_Rahmon",
     "status": "Аукцион",
-    "x": 1031.61,
-    "y": 1354.3,
-    "price": 500000,
+    "x": -2883.58,
+    "y": 736.767,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1712,
+    "server_id": 4,
+    "type": "house",
+    "name": "Ферма №7",
+    "owner": "Lorenzo_Vialpando",
+    "status": "Аукцион",
+    "x": -2409.0,
+    "y": 819.973,
+    "price": 10000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1969,
+    "server_id": 4,
+    "type": "house",
+    "name": "брбр патапым",
+    "owner": "Farrukhshoh_Rahmon",
+    "status": "Аукцион",
+    "x": 2487.42,
+    "y": -1417.44,
+    "price": 500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -26792,6 +26780,18 @@
     "status": "Занято",
     "x": 1019.18,
     "y": -1871.74,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 285,
+    "server_id": 4,
+    "type": "business",
+    "name": "АЗС/Магазин механики",
+    "owner": "Nikolay_Pride",
+    "status": "Занято",
+    "x": 1031.61,
+    "y": 1354.3,
     "price": 0,
     "district": "Сан-Андреас"
   },

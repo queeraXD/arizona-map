@@ -2028,18 +2028,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 169,
-    "server_id": 16,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Lacosta_Mensory",
-    "status": "Занято",
-    "x": 883.2899,
-    "y": -1800.01,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 170,
     "server_id": 16,
     "type": "house",
@@ -7116,18 +7104,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 593,
-    "server_id": 16,
-    "type": "house",
-    "name": "OXFORD",
-    "owner": "Vadim_Lamborghini",
-    "status": "Занято",
-    "x": -1449.95,
-    "y": 2562.85,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 594,
     "server_id": 16,
     "type": "house",
@@ -9808,7 +9784,7 @@
     "server_id": 16,
     "type": "house",
     "name": "Дом",
-    "owner": "Ivan_Vendor",
+    "owner": "Glebaryshnya",
     "status": "Занято",
     "x": -2621.01,
     "y": -173.2859,
@@ -10340,6 +10316,18 @@
     "status": "Занято",
     "x": -222.6519,
     "y": 2496.1,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 863,
+    "server_id": 16,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Monkey_Hearts",
+    "status": "Занято",
+    "x": -236.8439,
+    "y": 2491.76,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15063,7 +15051,7 @@
     "id": 1257,
     "server_id": 16,
     "type": "house",
-    "name": "Дом",
+    "name": "Ферма Валерки",
     "owner": "Valera_Semenov",
     "status": "Занято",
     "x": -2433.99,
@@ -20400,6 +20388,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1702,
+    "server_id": 16,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Codeine_Crazy",
+    "status": "Занято",
+    "x": 2794.36,
+    "y": 2229.48,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1703,
     "server_id": 16,
     "type": "house",
@@ -21268,7 +21268,7 @@
     "server_id": 16,
     "type": "house",
     "name": "ward1k",
-    "owner": "Karl_Ward",
+    "owner": "Artem_Kuketa",
     "status": "Занято",
     "x": 2610.33,
     "y": 2144.2,
@@ -21524,18 +21524,6 @@
     "status": "Занято",
     "x": -760.7319,
     "y": 2765.33,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1797,
-    "server_id": 16,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Neymar_Benzo",
-    "status": "Занято",
-    "x": -759.0759,
-    "y": 2765.4,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22440,27 +22428,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 863,
+    "id": 169,
     "server_id": 16,
     "type": "house",
     "name": "Дом",
-    "owner": "Glebaryshnya",
+    "owner": "Lacosta_Mensory",
     "status": "Аукцион",
-    "x": -236.8439,
-    "y": 2491.76,
-    "price": 130000000,
+    "x": 883.2899,
+    "y": -1800.01,
+    "price": 800000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1702,
+    "id": 593,
+    "server_id": 16,
+    "type": "house",
+    "name": "OXFORD",
+    "owner": "Vadim_Lamborghini",
+    "status": "Аукцион",
+    "x": -1449.95,
+    "y": 2562.85,
+    "price": 50000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1797,
     "server_id": 16,
     "type": "house",
     "name": "Дом",
-    "owner": "Glebaryshnya",
+    "owner": "Neymar_Benzo",
     "status": "Аукцион",
-    "x": 2794.36,
-    "y": 2229.48,
-    "price": 130000000,
+    "x": -759.0759,
+    "y": 2765.4,
+    "price": 50000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22476,15 +22476,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 216,
+    "id": 198,
     "server_id": 16,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Glebaryshnya",
+    "owner": "Arshi_Weeknd",
     "status": "Аукцион",
-    "x": 2327.86,
-    "y": 2421.25,
-    "price": 5500000000,
+    "x": -1826.43,
+    "y": -566.68,
+    "price": 6500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25488,18 +25488,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 198,
-    "server_id": 16,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Arshi_Weeknd",
-    "status": "Занято",
-    "x": -1826.43,
-    "y": -566.68,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 199,
     "server_id": 16,
     "type": "business",
@@ -25628,6 +25616,18 @@
     "status": "Занято",
     "x": 1976.18,
     "y": -1980.19,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 216,
+    "server_id": 16,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Glebaryshnya",
+    "status": "Занято",
+    "x": 2327.86,
+    "y": 2421.25,
     "price": 0,
     "district": "Сан-Андреас"
   },

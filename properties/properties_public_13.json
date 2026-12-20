@@ -6612,18 +6612,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 551,
-    "server_id": 13,
-    "type": "house",
-    "name": "Майнинг ферма 3",
-    "owner": "Alexandr_Pepsi",
-    "status": "Занято",
-    "x": 536.656,
-    "y": 1138.79,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 552,
     "server_id": 13,
     "type": "house",
@@ -11016,18 +11004,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 918,
-    "server_id": 13,
-    "type": "house",
-    "name": "ОМАГАД",
-    "owner": "Denis_Frolov",
-    "status": "Занято",
-    "x": -2282.05,
-    "y": 1023.01,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 919,
     "server_id": 13,
     "type": "house",
@@ -14688,6 +14664,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1224,
+    "server_id": 13,
+    "type": "house",
+    "name": "буль буль",
+    "owner": "Adele_Dobryak",
+    "status": "Занято",
+    "x": -2843.22,
+    "y": 904.512,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1225,
     "server_id": 13,
     "type": "house",
@@ -17500,7 +17488,7 @@
     "server_id": 13,
     "type": "house",
     "name": "Kenzo Murakami",
-    "owner": "Krista_Findlow",
+    "owner": "Vladimir_Gubdenskiy",
     "status": "Занято",
     "x": -2622.36,
     "y": -112.318,
@@ -18284,30 +18272,6 @@
     "status": "Занято",
     "x": 1565.47,
     "y": 2793.51,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1525,
-    "server_id": 13,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Antonio_Bonta",
-    "status": "Занято",
-    "x": 1564.72,
-    "y": 2776.55,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1526,
-    "server_id": 13,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Antonio_Bonta",
-    "status": "Занято",
-    "x": 1565.46,
-    "y": 2757.07,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21936,18 +21900,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1830,
-    "server_id": 13,
-    "type": "house",
-    "name": "ДОМИК ПЕКИ",
-    "owner": "Peka_Hokage",
-    "status": "Занято",
-    "x": 1802.66,
-    "y": 2826.28,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1831,
     "server_id": 13,
     "type": "house",
@@ -22108,7 +22060,7 @@
     "server_id": 13,
     "type": "house",
     "name": "продам",
-    "owner": "Andrei_Nestero",
+    "owner": "InMy_Mind",
     "status": "Занято",
     "x": 2636.35,
     "y": 2195.56,
@@ -23280,15 +23232,63 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1224,
+    "id": 551,
     "server_id": 13,
     "type": "house",
-    "name": "буль буль",
-    "owner": "Государство",
+    "name": "Майнинг ферма 3",
+    "owner": "Alexandr_Pepsi",
     "status": "Аукцион",
-    "x": -2843.22,
-    "y": 904.512,
-    "price": 10000000,
+    "x": 536.656,
+    "y": 1138.79,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 918,
+    "server_id": 13,
+    "type": "house",
+    "name": "ОМАГАД",
+    "owner": "Denis_Frolov",
+    "status": "Аукцион",
+    "x": -2282.05,
+    "y": 1023.01,
+    "price": 500123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1525,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Antonio_Bonta",
+    "status": "Аукцион",
+    "x": 1564.72,
+    "y": 2776.55,
+    "price": 1123123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1526,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Antonio_Bonta",
+    "status": "Аукцион",
+    "x": 1565.46,
+    "y": 2757.07,
+    "price": 1123123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1830,
+    "server_id": 13,
+    "type": "house",
+    "name": "ДОМИК ПЕКИ",
+    "owner": "Peka_Hokage",
+    "status": "Аукцион",
+    "x": 1802.66,
+    "y": 2826.28,
+    "price": 100123123,
     "district": "Сан-Андреас"
   },
   {

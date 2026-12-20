@@ -6348,18 +6348,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 529,
-    "server_id": 10,
-    "type": "house",
-    "name": "Лас Ночес",
-    "owner": "LilDrey_Savchenko",
-    "status": "Занято",
-    "x": 1992.58,
-    "y": 2764.63,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 530,
     "server_id": 10,
     "type": "house",
@@ -10812,18 +10800,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 902,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "LilDrey_Savchenko",
-    "status": "Занято",
-    "x": -2065.95,
-    "y": 1160.62,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 903,
     "server_id": 10,
     "type": "house",
@@ -11308,7 +11284,7 @@
     "server_id": 10,
     "type": "house",
     "name": "Аппартаменты имени Белой шляпы",
-    "owner": "Manuk_Parliament",
+    "owner": "Meme_Coin",
     "status": "Занято",
     "x": -2018.3,
     "y": 766.4459,
@@ -15012,18 +14988,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1252,
-    "server_id": 10,
-    "type": "house",
-    "name": "Домик тишки",
-    "owner": "LilDrey_Savchenko",
-    "status": "Занято",
-    "x": -2340.02,
-    "y": 656.7349,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1253,
     "server_id": 10,
     "type": "house",
@@ -15080,18 +15044,6 @@
     "status": "Занято",
     "x": -2372.53,
     "y": 595.8339,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1258,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Hans_Krupp",
-    "status": "Занято",
-    "x": -2356.88,
-    "y": 580.0349,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21708,18 +21660,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1810,
-    "server_id": 10,
-    "type": "house",
-    "name": "Tides Squad",
-    "owner": "Kise_Tide",
-    "status": "Занято",
-    "x": 2492.24,
-    "y": -1398.81,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1811,
     "server_id": 10,
     "type": "house",
@@ -22220,18 +22160,6 @@
     "status": "Занято",
     "x": 1803.37,
     "y": 2855.47,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1853,
-    "server_id": 10,
-    "type": "house",
-    "name": "Listopad Empire",
-    "owner": "Ivan_Korobok",
-    "status": "Занято",
-    "x": 1794.42,
-    "y": 2863.38,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23349,6 +23277,90 @@
     "x": 7.3323,
     "y": 1012.12,
     "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1810,
+    "server_id": 10,
+    "type": "house",
+    "name": "Tides Squad",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 2492.24,
+    "y": -1398.81,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1853,
+    "server_id": 10,
+    "type": "house",
+    "name": "Listopad Empire",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 1794.42,
+    "y": 2863.38,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 529,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "LilDrey_Savchenko",
+    "status": "Аукцион",
+    "x": 1992.58,
+    "y": 2764.63,
+    "price": 249999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 902,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "LilDrey_Savchenko",
+    "status": "Аукцион",
+    "x": -2065.95,
+    "y": 1160.62,
+    "price": 149999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1252,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "LilDrey_Savchenko",
+    "status": "Аукцион",
+    "x": -2340.02,
+    "y": 656.7349,
+    "price": 149999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1258,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Hans_Krupp",
+    "status": "Аукцион",
+    "x": -2356.88,
+    "y": 580.0349,
+    "price": 125000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 99,
+    "server_id": 10,
+    "type": "business",
+    "name": "Магазин аксессуаров",
+    "owner": "Vulfi_Karleone",
+    "status": "Аукцион",
+    "x": -2089.11,
+    "y": 84.268,
+    "price": 315123,
     "district": "Сан-Андреас"
   },
   {
@@ -25712,18 +25724,6 @@
     "status": "Занято",
     "x": 2016.15,
     "y": 1149.97,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 99,
-    "server_id": 10,
-    "type": "business",
-    "name": "Магазин аксессуаров",
-    "owner": "Vulfi_Karleone",
-    "status": "Занято",
-    "x": -2089.11,
-    "y": 84.268,
     "price": 0,
     "district": "Сан-Андреас"
   },
