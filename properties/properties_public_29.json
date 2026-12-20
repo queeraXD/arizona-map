@@ -5568,18 +5568,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 464,
-    "server_id": 29,
-    "type": "house",
-    "name": "10 lvla",
-    "owner": "Egor_Weser",
-    "status": "Занято",
-    "x": 2228.91,
-    "y": 654.7739,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 465,
     "server_id": 29,
     "type": "house",
@@ -6100,7 +6088,7 @@
     "server_id": 29,
     "type": "house",
     "name": "Бичка Ешки",
-    "owner": "Hell_Light",
+    "owner": "Arbuzik_Mirniyy",
     "status": "Занято",
     "x": 1320.53,
     "y": 2028.12,
@@ -6520,7 +6508,7 @@
     "server_id": 29,
     "type": "house",
     "name": "Blackass house 7",
-    "owner": "Hell_Light",
+    "owner": "Arbuzik_Mirniyy",
     "status": "Занято",
     "x": 1950.41,
     "y": 2663.21,
@@ -8888,6 +8876,18 @@
     "status": "Занято",
     "x": -2840.23,
     "y": 877.4359,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 741,
+    "server_id": 29,
+    "type": "house",
+    "name": "логан картэ",
+    "owner": "Samuel_Cazares",
+    "status": "Занято",
+    "x": -2860.27,
+    "y": 835.6959,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11888,18 +11888,6 @@
     "status": "Занято",
     "x": 977.3939,
     "y": -771.3049,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 992,
-    "server_id": 29,
-    "type": "house",
-    "name": "деп условия",
-    "owner": "Sergio_Tohok",
-    "status": "Занято",
-    "x": -2048.11,
-    "y": 745.749,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15900,18 +15888,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1327,
-    "server_id": 29,
-    "type": "house",
-    "name": "ds plsstoptripping",
-    "owner": "Vitalya_Bob",
-    "status": "Занято",
-    "x": 1618.71,
-    "y": 2610.03,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1328,
     "server_id": 29,
     "type": "house",
@@ -17348,18 +17324,6 @@
     "status": "Занято",
     "x": 885.4229,
     "y": 1922.62,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1448,
-    "server_id": 29,
-    "type": "house",
-    "name": "Geforce Corp.",
-    "owner": "Sergio_Tohok",
-    "status": "Занято",
-    "x": 929.39,
-    "y": 1981.4,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21252,14 +21216,50 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 741,
+    "id": 464,
     "server_id": 29,
     "type": "house",
-    "name": "логан картэ",
+    "name": "Подвал + деп условия",
+    "owner": "Egor_Weser",
+    "status": "Аукцион",
+    "x": 2228.91,
+    "y": 654.7739,
+    "price": 300000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 992,
+    "server_id": 29,
+    "type": "house",
+    "name": "деп условия",
     "owner": "Sergio_Tohok",
     "status": "Аукцион",
-    "x": -2860.27,
-    "y": 835.6959,
+    "x": -2048.11,
+    "y": 745.749,
+    "price": 1000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1327,
+    "server_id": 29,
+    "type": "house",
+    "name": "ds plsstoptripping",
+    "owner": "Vitalya_Bob",
+    "status": "Аукцион",
+    "x": 1618.71,
+    "y": 2610.03,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1448,
+    "server_id": 29,
+    "type": "house",
+    "name": "Geforce Corp.",
+    "owner": "Sergio_Tohok",
+    "status": "Аукцион",
+    "x": 929.39,
+    "y": 1981.4,
     "price": 1000000,
     "district": "Сан-Андреас"
   },

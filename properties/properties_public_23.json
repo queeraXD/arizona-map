@@ -388,7 +388,7 @@
     "server_id": 23,
     "type": "house",
     "name": "**32**",
-    "owner": "Grave_Novachrono",
+    "owner": "Niko_Novachrono",
     "status": "Занято",
     "x": 2433.6,
     "y": -1275.03,
@@ -2907,8 +2907,8 @@
     "id": 242,
     "server_id": 23,
     "type": "house",
-    "name": "Niko **242**",
-    "owner": "Niko_Novachrono",
+    "name": "треп хата",
+    "owner": "Blazzer_Gerrera",
     "status": "Занято",
     "x": 255.1679,
     "y": -1366.77,
@@ -6540,6 +6540,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 545,
+    "server_id": 23,
+    "type": "house",
+    "name": "Lonely",
+    "owner": "Leha_Paws",
+    "status": "Занято",
+    "x": -36.0457,
+    "y": 1115.65,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 546,
     "server_id": 23,
     "type": "house",
@@ -8080,7 +8092,7 @@
     "server_id": 23,
     "type": "house",
     "name": "Xerox *674*",
-    "owner": "Grave_Novachrono",
+    "owner": "Niko_Novachrono",
     "status": "Занято",
     "x": 928.6199,
     "y": 2006.45,
@@ -8588,18 +8600,6 @@
     "status": "Занято",
     "x": 1601.14,
     "y": 2709.39,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 717,
-    "server_id": 23,
-    "type": "house",
-    "name": "SLY^_^",
-    "owner": "Chris_Doberman",
-    "status": "Занято",
-    "x": 1627.09,
-    "y": 2711.79,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9480,18 +9480,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 791,
-    "server_id": 23,
-    "type": "house",
-    "name": "дарю",
-    "owner": "Laptopik_Dragonborn",
-    "status": "Занято",
-    "x": -2566.54,
-    "y": 896.6409,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 792,
     "server_id": 23,
     "type": "house",
@@ -10156,7 +10144,7 @@
     "server_id": 23,
     "type": "house",
     "name": "facil owning",
-    "owner": "Stalker_Biznes",
+    "owner": "Jack_Dooe",
     "status": "Занято",
     "x": -2172.91,
     "y": 1080.4,
@@ -19896,6 +19884,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1663,
+    "server_id": 23,
+    "type": "house",
+    "name": "Moldovan",
+    "owner": "Makson_Kapterz",
+    "status": "Занято",
+    "x": 2473.12,
+    "y": -1391.71,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1664,
     "server_id": 23,
     "type": "house",
@@ -21132,15 +21132,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 545,
+    "id": 717,
     "server_id": 23,
     "type": "house",
-    "name": "Lonely",
-    "owner": "Leha_Paws",
+    "name": "SLY^_^",
+    "owner": "Chris_Doberman",
     "status": "Аукцион",
-    "x": -36.0457,
-    "y": 1115.65,
-    "price": 740000000,
+    "x": 1627.09,
+    "y": 2711.79,
+    "price": 300000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 791,
+    "server_id": 23,
+    "type": "house",
+    "name": "дарю",
+    "owner": "Laptopik_Dragonborn",
+    "status": "Аукцион",
+    "x": -2566.54,
+    "y": 896.6409,
+    "price": 260000000,
     "district": "Сан-Андреас"
   },
   {
@@ -21153,30 +21165,6 @@
     "x": 957.4509,
     "y": 2415.15,
     "price": 499999999,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1663,
-    "server_id": 23,
-    "type": "house",
-    "name": "Moldovan",
-    "owner": "Государство",
-    "status": "Аукцион",
-    "x": 2473.12,
-    "y": -1391.71,
-    "price": 10000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 88,
-    "server_id": 23,
-    "type": "business",
-    "name": "Бар",
-    "owner": "Государство",
-    "status": "Аукцион",
-    "x": -36.098,
-    "y": 2349.65,
-    "price": 10000000,
     "district": "Сан-Андреас"
   },
   {
@@ -21440,6 +21428,18 @@
     "status": "Занято",
     "x": -91.2371,
     "y": 1188.43,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 88,
+    "server_id": 23,
+    "type": "business",
+    "name": "Бар",
+    "owner": "Desp_Palladin",
+    "status": "Занято",
+    "x": -36.098,
+    "y": 2349.65,
     "price": 0,
     "district": "Сан-Андреас"
   },

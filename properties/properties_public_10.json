@@ -1911,7 +1911,7 @@
     "id": 159,
     "server_id": 10,
     "type": "house",
-    "name": "Benson sqad",
+    "name": "трэп хата Бенсона",
     "owner": "Chukwudubem_Okonkwo",
     "status": "Занято",
     "x": 1196.02,
@@ -7864,7 +7864,7 @@
     "server_id": 10,
     "type": "house",
     "name": "Деп условия",
-    "owner": "Wednesday",
+    "owner": "Jack_Chaltsev",
     "status": "Занято",
     "x": 1978.35,
     "y": 665.8079,
@@ -11316,18 +11316,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 946,
-    "server_id": 10,
-    "type": "house",
-    "name": "8 лвл сф",
-    "owner": "Navally_Mestnyx",
-    "status": "Занято",
-    "x": -2282.42,
-    "y": 999.619,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 947,
     "server_id": 10,
     "type": "house",
@@ -13188,18 +13176,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1102,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Blackout_Stockbullet",
-    "status": "Занято",
-    "x": 1817.63,
-    "y": -1276.39,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1103,
     "server_id": 10,
     "type": "house",
@@ -13576,7 +13552,7 @@
     "server_id": 10,
     "type": "house",
     "name": "Дом",
-    "owner": "Blackout_Stockbullet",
+    "owner": "Lankara_Nolia",
     "status": "Занято",
     "x": 276.2319,
     "y": -1620.42,
@@ -15044,6 +15020,18 @@
     "status": "Занято",
     "x": -2372.53,
     "y": 595.8339,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1258,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Kupolla_Agressor",
+    "status": "Занято",
+    "x": -2356.88,
+    "y": 580.0349,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -16900,7 +16888,7 @@
     "server_id": 10,
     "type": "house",
     "name": "Coca_Boy_House",
-    "owner": "Coca_Boy",
+    "owner": "Maga_Dan",
     "status": "Занято",
     "x": 1564.65,
     "y": 2565.44,
@@ -22164,6 +22152,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1853,
+    "server_id": 10,
+    "type": "house",
+    "name": "Listopad Empire",
+    "owner": "Explosive_Box",
+    "status": "Занято",
+    "x": 1794.42,
+    "y": 2863.38,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1854,
     "server_id": 10,
     "type": "house",
@@ -23280,30 +23280,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1810,
-    "server_id": 10,
-    "type": "house",
-    "name": "Tides Squad",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 2492.24,
-    "y": -1398.81,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1853,
-    "server_id": 10,
-    "type": "house",
-    "name": "Listopad Empire",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 1794.42,
-    "y": 2863.38,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 529,
     "server_id": 10,
     "type": "house",
@@ -23328,6 +23304,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 946,
+    "server_id": 10,
+    "type": "house",
+    "name": "8 лвл сф",
+    "owner": "Navally_Mestnyx",
+    "status": "Аукцион",
+    "x": -2282.42,
+    "y": 999.619,
+    "price": 20000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1102,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Blackout_Stockbullet",
+    "status": "Аукцион",
+    "x": 1817.63,
+    "y": -1276.39,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1252,
     "server_id": 10,
     "type": "house",
@@ -23340,27 +23340,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1258,
+    "id": 1810,
     "server_id": 10,
     "type": "house",
-    "name": "Дом",
-    "owner": "Hans_Krupp",
+    "name": "Tides Squad",
+    "owner": "Should_Mazzer",
     "status": "Аукцион",
-    "x": -2356.88,
-    "y": 580.0349,
-    "price": 125000000,
+    "x": 2492.24,
+    "y": -1398.81,
+    "price": 500123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 99,
+    "id": 301,
     "server_id": 10,
     "type": "business",
-    "name": "Магазин аксессуаров",
-    "owner": "Vulfi_Karleone",
+    "name": "Лотерейная",
+    "owner": "Young_Way",
     "status": "Аукцион",
-    "x": -2089.11,
-    "y": 84.268,
-    "price": 315123,
+    "x": 1288.7,
+    "y": 271.232,
+    "price": 1290000,
     "district": "Сан-Андреас"
   },
   {
@@ -25728,6 +25728,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 99,
+    "server_id": 10,
+    "type": "business",
+    "name": "Магазин аксессуаров",
+    "owner": "Vulfi_Karleone",
+    "status": "Занято",
+    "x": -2089.11,
+    "y": 84.268,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 100,
     "server_id": 10,
     "type": "business",
@@ -27008,18 +27020,6 @@
     "status": "Занято",
     "x": -2591.49,
     "y": 170.493,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 301,
-    "server_id": 10,
-    "type": "business",
-    "name": "Лотерейная",
-    "owner": "Young_Way",
-    "status": "Занято",
-    "x": 1288.7,
-    "y": 271.232,
     "price": 0,
     "district": "Сан-Андреас"
   },

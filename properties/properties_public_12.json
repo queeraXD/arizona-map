@@ -5784,18 +5784,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 482,
-    "server_id": 12,
-    "type": "house",
-    "name": "RossHouse",
-    "owner": "[17]Jackson_Sparks",
-    "status": "Занято",
-    "x": 2206.36,
-    "y": 691.505,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 483,
     "server_id": 12,
     "type": "house",
@@ -8835,7 +8823,7 @@
     "id": 737,
     "server_id": 12,
     "type": "house",
-    "name": "Дом",
+    "name": "ферма  3",
     "owner": "Angel_Mateo",
     "status": "Занято",
     "x": -2881.09,
@@ -9068,6 +9056,18 @@
     "status": "Занято",
     "x": -2731.47,
     "y": 723.703,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 757,
+    "server_id": 12,
+    "type": "house",
+    "name": "ВнутриМогилаПРАДЕДА",
+    "owner": "Angel_Mateo",
+    "status": "Занято",
+    "x": -2738.32,
+    "y": 746.648,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10344,6 +10344,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 864,
+    "server_id": 12,
+    "type": "house",
+    "name": "Cortezzz",
+    "owner": "Maga_Fearsome",
+    "status": "Занято",
+    "x": -245.722,
+    "y": 2501.72,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 865,
     "server_id": 12,
     "type": "house",
@@ -10960,7 +10972,7 @@
     "server_id": 12,
     "type": "house",
     "name": "Dodger House",
-    "owner": "[27]Lunacom_Dodger",
+    "owner": "Artemy_Young",
     "status": "Занято",
     "x": -2159.79,
     "y": 1030.66,
@@ -11391,8 +11403,8 @@
     "id": 952,
     "server_id": 12,
     "type": "house",
-    "name": "spec",
-    "owner": "Rostik_Morozow",
+    "name": "quant1x house",
+    "owner": "Dude_Inside",
     "status": "Занято",
     "x": -2159.84,
     "y": 1001.99,
@@ -17436,18 +17448,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1456,
-    "server_id": 12,
-    "type": "house",
-    "name": "SWAGSTEPA",
-    "owner": "Sela_Vstan",
-    "status": "Занято",
-    "x": 2362.59,
-    "y": -1046.46,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1457,
     "server_id": 12,
     "type": "house",
@@ -17612,18 +17612,6 @@
     "status": "Занято",
     "x": 608.013,
     "y": -1186.94,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1471,
-    "server_id": 12,
-    "type": "house",
-    "name": "Stormyrite house ;D",
-    "owner": "Hannah_Dark",
-    "status": "Занято",
-    "x": 2456.99,
-    "y": -1102.5,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23172,18 +23160,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1934,
-    "server_id": 12,
-    "type": "house",
-    "name": "деп условия",
-    "owner": "Vadim_Lambo",
-    "status": "Занято",
-    "x": 2591.62,
-    "y": 2197.28,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1935,
     "server_id": 12,
     "type": "house",
@@ -23784,6 +23760,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 482,
+    "server_id": 12,
+    "type": "house",
+    "name": "Автогонки",
+    "owner": "[17]Jackson_Sparks",
+    "status": "Аукцион",
+    "x": 2206.36,
+    "y": 691.505,
+    "price": 444444444,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 608,
     "server_id": 12,
     "type": "house",
@@ -23796,27 +23784,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 757,
+    "id": 1456,
     "server_id": 12,
     "type": "house",
-    "name": "ВнутриМогилаПРАДЕДА",
-    "owner": "Waldemar_Hearts",
+    "name": "SWAGSTEPA",
+    "owner": "Sela_Vstan",
     "status": "Аукцион",
-    "x": -2738.32,
-    "y": 746.648,
-    "price": 100000000,
+    "x": 2362.59,
+    "y": -1046.46,
+    "price": 300000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 864,
+    "id": 1471,
     "server_id": 12,
     "type": "house",
-    "name": "Cortezzz",
-    "owner": "Maga_Fearsome",
+    "name": "Stormyrite house ;D",
+    "owner": "Hannah_Dark",
     "status": "Аукцион",
-    "x": -245.722,
-    "y": 2501.72,
-    "price": 201000123,
+    "x": 2456.99,
+    "y": -1102.5,
+    "price": 500123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1934,
+    "server_id": 12,
+    "type": "house",
+    "name": "деп условия",
+    "owner": "Vadim_Lambo",
+    "status": "Аукцион",
+    "x": 2591.62,
+    "y": 2197.28,
+    "price": 50123123,
     "district": "Сан-Андреас"
   },
   {
