@@ -2556,6 +2556,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 213,
+    "server_id": 17,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Frank_Stevenson",
+    "status": "Занято",
+    "x": 989.614,
+    "y": -828.484,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 214,
     "server_id": 17,
     "type": "house",
@@ -8940,18 +8952,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 746,
-    "server_id": 17,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Yurchik_Wizrate",
-    "status": "Занято",
-    "x": -2721.31,
-    "y": 921.3709,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 747,
     "server_id": 17,
     "type": "house",
@@ -8972,18 +8972,6 @@
     "status": "Занято",
     "x": -2659.96,
     "y": 876.3309,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 749,
-    "server_id": 17,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Yurchik_Wizrate",
-    "status": "Занято",
-    "x": -2671.31,
-    "y": 927.4249,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22464,15 +22452,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 213,
+    "id": 746,
     "server_id": 17,
     "type": "house",
     "name": "Дом",
-    "owner": "Frank_Stevenson",
+    "owner": "Yurchik_Wizrate",
     "status": "Аукцион",
-    "x": 989.614,
-    "y": -828.484,
-    "price": 3500000000,
+    "x": -2721.31,
+    "y": 921.3709,
+    "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 749,
+    "server_id": 17,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Yurchik_Wizrate",
+    "status": "Аукцион",
+    "x": -2671.31,
+    "y": 927.4249,
+    "price": 2000000000,
     "district": "Сан-Андреас"
   },
   {
