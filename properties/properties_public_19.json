@@ -927,7 +927,7 @@
     "id": 77,
     "server_id": 19,
     "type": "house",
-    "name": "Дом",
+    "name": "ognemetchiki",
     "owner": "Vladimir_Ognemet",
     "status": "Занято",
     "x": 2308.85,
@@ -1239,7 +1239,7 @@
     "id": 103,
     "server_id": 19,
     "type": "house",
-    "name": "Дом",
+    "name": "ognemetchiki",
     "owner": "Vladimir_Ognemet",
     "status": "Занято",
     "x": 1908.1,
@@ -1352,6 +1352,18 @@
     "status": "Занято",
     "x": 2241.99,
     "y": -1882.29,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 113,
+    "server_id": 19,
+    "type": "house",
+    "name": "ognemetchiki",
+    "owner": "Vladimir_Ognemet",
+    "status": "Занято",
+    "x": 2238.11,
+    "y": -1906.59,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14484,6 +14496,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1212,
+    "server_id": 19,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Rino_Offline",
+    "status": "Занято",
+    "x": -2880.74,
+    "y": 797.6329,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1213,
     "server_id": 19,
     "type": "house",
@@ -14492,6 +14516,18 @@
     "status": "Занято",
     "x": -2868.75,
     "y": 820.994,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1214,
+    "server_id": 19,
+    "type": "house",
+    "name": "ownage",
+    "owner": "Disa_Kisa",
+    "status": "Занято",
+    "x": -2863.65,
+    "y": 829.838,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15092,18 +15128,6 @@
     "status": "Занято",
     "x": -2338.49,
     "y": 580.0319,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1266,
-    "server_id": 19,
-    "type": "house",
-    "name": "Katsu House",
-    "owner": "Chapo_Chapo",
-    "status": "Занято",
-    "x": -2320.15,
-    "y": 580.036,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19684,7 +19708,7 @@
     "server_id": 19,
     "type": "house",
     "name": "Дом",
-    "owner": "Siri_best",
+    "owner": "Siri_Best",
     "status": "Занято",
     "x": 1775.03,
     "y": 2870.98,
@@ -19696,7 +19720,7 @@
     "server_id": 19,
     "type": "house",
     "name": "dlyalovli.ua",
-    "owner": "Siri_best",
+    "owner": "Siri_Best",
     "status": "Занято",
     "x": 1760.14,
     "y": 2871.07,
@@ -21948,30 +21972,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 762,
-    "server_id": 19,
-    "type": "house",
-    "name": "711",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": -2667.07,
-    "y": 820.3189,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 113,
-    "server_id": 19,
-    "type": "house",
-    "name": "ASYLUM EMPIRE",
-    "owner": "Paki_Stan",
-    "status": "Аукцион",
-    "x": 2238.11,
-    "y": -1906.59,
-    "price": 100123123,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 114,
     "server_id": 19,
     "type": "house",
@@ -21996,27 +21996,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1212,
+    "id": 762,
     "server_id": 19,
     "type": "house",
-    "name": "Дом",
-    "owner": "Rino_Offline",
+    "name": "711",
+    "owner": "Chapo_Chapo",
     "status": "Аукцион",
-    "x": -2880.74,
-    "y": 797.6329,
-    "price": 50000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1214,
-    "server_id": 19,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Rino_Offline",
-    "status": "Аукцион",
-    "x": -2863.65,
-    "y": 829.838,
-    "price": 50000000,
+    "x": -2667.07,
+    "y": 820.3189,
+    "price": 200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22029,6 +22017,18 @@
     "x": -2856.66,
     "y": 841.9479,
     "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1266,
+    "server_id": 19,
+    "type": "house",
+    "name": "Katsu House",
+    "owner": "Chapo_Chapo",
+    "status": "Аукцион",
+    "x": -2320.15,
+    "y": 580.036,
+    "price": 20000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22053,18 +22053,6 @@
     "x": 2690.54,
     "y": -1203.07,
     "price": 10000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 466,
-    "server_id": 19,
-    "type": "business",
-    "name": "Отель",
-    "owner": "Fabio_Page",
-    "status": "Аукцион",
-    "x": 1365.16,
-    "y": -1859.35,
-    "price": 605000,
     "district": "Сан-Андреас"
   },
   {
@@ -24812,6 +24800,18 @@
     "status": "Занято",
     "x": 2235.13,
     "y": -1148.169,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 466,
+    "server_id": 19,
+    "type": "business",
+    "name": "Отель",
+    "owner": "Fabio_Page",
+    "status": "Занято",
+    "x": 1365.16,
+    "y": -1859.35,
     "price": 0,
     "district": "Сан-Андреас"
   },

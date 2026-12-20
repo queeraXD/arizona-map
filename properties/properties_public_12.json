@@ -5184,6 +5184,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 432,
+    "server_id": 12,
+    "type": "house",
+    "name": "ЛЕГЕНДЫ",
+    "owner": "Danka_Whynot",
+    "status": "Занято",
+    "x": 2279.2,
+    "y": -1076.63,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 433,
     "server_id": 12,
     "type": "house",
@@ -5768,18 +5780,6 @@
     "status": "Занято",
     "x": 2228.36,
     "y": 734.7039,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 482,
-    "server_id": 12,
-    "type": "house",
-    "name": "RossHouse",
-    "owner": "Rus_Smounser",
-    "status": "Занято",
-    "x": 2206.36,
-    "y": 691.505,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9420,18 +9420,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 786,
-    "server_id": 12,
-    "type": "house",
-    "name": "Blackwood MONOPOLY",
-    "owner": "Lacosta_Monopoly",
-    "status": "Занято",
-    "x": -2513.51,
-    "y": 885.7399,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 787,
     "server_id": 12,
     "type": "house",
@@ -9464,18 +9452,6 @@
     "status": "Занято",
     "x": -2580.91,
     "y": 920.38,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 790,
-    "server_id": 12,
-    "type": "house",
-    "name": "Berloga ",
-    "owner": "Brain_Hunt",
-    "status": "Занято",
-    "x": -2583.75,
-    "y": 896.255,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22320,18 +22296,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1861,
-    "server_id": 12,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Ywers_Lamborghini",
-    "status": "Занято",
-    "x": 1748.72,
-    "y": 2867.59,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1862,
     "server_id": 12,
     "type": "house",
@@ -23808,15 +23772,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 432,
+    "id": 482,
     "server_id": 12,
     "type": "house",
-    "name": "ЛЕГЕНДЫ",
-    "owner": "Danka_Whynot",
+    "name": "RossHouse",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 2206.36,
+    "y": 691.505,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1861,
+    "server_id": 12,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 1748.72,
+    "y": 2867.59,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 786,
+    "server_id": 12,
+    "type": "house",
+    "name": "Blackwood MONOPOLY",
+    "owner": "Lacosta_Monopoly",
     "status": "Аукцион",
-    "x": 2279.2,
-    "y": -1076.63,
-    "price": 250123123,
+    "x": -2513.51,
+    "y": 885.7399,
+    "price": 450000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 790,
+    "server_id": 12,
+    "type": "house",
+    "name": "Berloga ",
+    "owner": "Brain_Hunt",
+    "status": "Аукцион",
+    "x": -2583.75,
+    "y": 896.255,
+    "price": 400123123,
     "district": "Сан-Андреас"
   },
   {
