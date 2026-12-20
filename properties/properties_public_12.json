@@ -72,18 +72,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 6,
-    "server_id": 12,
-    "type": "house",
-    "name": "Владение Rockstar",
-    "owner": "Rockstar_Skyworth",
-    "status": "Занято",
-    "x": 1997.48,
-    "y": -1116.92,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 7,
     "server_id": 12,
     "type": "house",
@@ -10160,18 +10148,6 @@
     "status": "Занято",
     "x": -2157.62,
     "y": 1117.52,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 849,
-    "server_id": 12,
-    "type": "house",
-    "name": "SF house",
-    "owner": "Kino_Miracle",
-    "status": "Занято",
-    "x": -2158.05,
-    "y": 1148.62,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23760,6 +23736,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 6,
+    "server_id": 12,
+    "type": "house",
+    "name": "Владение Rockstar",
+    "owner": "Rockstar_Skyworth",
+    "status": "Аукцион",
+    "x": 1997.48,
+    "y": -1116.92,
+    "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 482,
     "server_id": 12,
     "type": "house",
@@ -23780,7 +23768,19 @@
     "status": "Аукцион",
     "x": -766.3779,
     "y": 1614.21,
-    "price": 75000000,
+    "price": 80000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 849,
+    "server_id": 12,
+    "type": "house",
+    "name": "SF house",
+    "owner": "Kino_Miracle",
+    "status": "Аукцион",
+    "x": -2158.05,
+    "y": 1148.62,
+    "price": 300000000,
     "district": "Сан-Андреас"
   },
   {

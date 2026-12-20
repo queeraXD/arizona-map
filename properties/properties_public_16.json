@@ -216,18 +216,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 18,
-    "server_id": 16,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Ivan_California",
-    "status": "Занято",
-    "x": 2126.67,
-    "y": -1320.71,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 19,
     "server_id": 16,
     "type": "house",
@@ -988,7 +976,7 @@
     "server_id": 16,
     "type": "house",
     "name": "хата винтера",
-    "owner": "Afasdasd_Aplafaf",
+    "owner": "Edward_Winter",
     "status": "Занято",
     "x": 2069.08,
     "y": -1628.9,
@@ -1108,7 +1096,7 @@
     "server_id": 16,
     "type": "house",
     "name": "хата винтера",
-    "owner": "Afasdasd_Aplafaf",
+    "owner": "Edward_Winter",
     "status": "Занято",
     "x": 2015.37,
     "y": -1641.7,
@@ -2032,7 +2020,7 @@
     "server_id": 16,
     "type": "house",
     "name": "Дом",
-    "owner": "Lacosta_Mensory",
+    "owner": "Matvey_Manhattan",
     "status": "Занято",
     "x": 883.2899,
     "y": -1800.01,
@@ -2444,6 +2432,18 @@
     "status": "Занято",
     "x": 1534.75,
     "y": -800.32,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 204,
+    "server_id": 16,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Only_House",
+    "status": "Занято",
+    "x": 1527.47,
+    "y": -772.895,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -8040,18 +8040,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 671,
-    "server_id": 16,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Ivan_California",
-    "status": "Занято",
-    "x": 1085.88,
-    "y": 2000.85,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 672,
     "server_id": 16,
     "type": "house",
@@ -9792,18 +9780,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 817,
-    "server_id": 16,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Glebaryshnya",
-    "status": "Занято",
-    "x": -2621.01,
-    "y": -173.2859,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 818,
     "server_id": 16,
     "type": "house",
@@ -10196,6 +10172,18 @@
     "status": "Занято",
     "x": -2222.18,
     "y": 1163.98,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 851,
+    "server_id": 16,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Luziano_Gruzin",
+    "status": "Занято",
+    "x": -2189.26,
+    "y": 1164.27,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14948,18 +14936,6 @@
     "status": "Занято",
     "x": -2477.23,
     "y": 1281.45,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1249,
-    "server_id": 16,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Sasha_Depp",
-    "status": "Занято",
-    "x": -2477.91,
-    "y": 1301.07,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22440,26 +22416,50 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 204,
+    "id": 18,
     "server_id": 16,
     "type": "house",
     "name": "Дом",
-    "owner": "Only_House",
+    "owner": "Ivan_California",
     "status": "Аукцион",
-    "x": 1527.47,
-    "y": -772.895,
-    "price": 3000000000,
+    "x": 2126.67,
+    "y": -1320.71,
+    "price": 400000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 851,
+    "id": 671,
     "server_id": 16,
     "type": "house",
     "name": "Дом",
-    "owner": "Luziano_Gruzin",
+    "owner": "Ivan_California",
     "status": "Аукцион",
-    "x": -2189.26,
-    "y": 1164.27,
+    "x": 1085.88,
+    "y": 2000.85,
+    "price": 400000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 817,
+    "server_id": 16,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Glebaryshnya",
+    "status": "Аукцион",
+    "x": -2621.01,
+    "y": -173.2859,
+    "price": 150000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1249,
+    "server_id": 16,
+    "type": "house",
+    "name": "Depp",
+    "owner": "Sasha_Depp",
+    "status": "Аукцион",
+    "x": -2477.91,
+    "y": 1301.07,
     "price": 300000000,
     "district": "Сан-Андреас"
   },

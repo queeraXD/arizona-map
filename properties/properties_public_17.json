@@ -1848,18 +1848,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 154,
-    "server_id": 17,
-    "type": "house",
-    "name": "топовая хата в шкафу приз",
-    "owner": "Blat_Komitet",
-    "status": "Занято",
-    "x": 1051.14,
-    "y": -1058.51,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 155,
     "server_id": 17,
     "type": "house",
@@ -2624,6 +2612,18 @@
     "status": "Занято",
     "x": 836.2189,
     "y": -894.2999,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 219,
+    "server_id": 17,
+    "type": "house",
+    "name": "1.5ккк",
+    "owner": "Hood_Trap",
+    "status": "Занято",
+    "x": 785.828,
+    "y": -828.3469,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6144,18 +6144,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 513,
-    "server_id": 17,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Declan_Davis",
-    "status": "Занято",
-    "x": 1548.62,
-    "y": 2125.54,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 514,
     "server_id": 17,
     "type": "house",
@@ -6196,7 +6184,7 @@
     "server_id": 17,
     "type": "house",
     "name": "151кк",
-    "owner": "Mei_Kalagan",
+    "owner": "Mei_Shotaet",
     "status": "Занято",
     "x": 1595.41,
     "y": 2070.99,
@@ -6232,7 +6220,7 @@
     "server_id": 17,
     "type": "house",
     "name": "Дом",
-    "owner": "Fabio_LaViola",
+    "owner": "Aaron_LaViola",
     "status": "Занято",
     "x": 1639.79,
     "y": 2102.8,
@@ -6272,6 +6260,18 @@
     "status": "Занято",
     "x": 1596.98,
     "y": 2147.31,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 525,
+    "server_id": 17,
+    "type": "house",
+    "name": "Дом",
+    "owner": "David_Niki",
+    "status": "Занято",
+    "x": 1595.81,
+    "y": 2123.15,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10040,18 +10040,6 @@
     "status": "Занято",
     "x": 253.229,
     "y": -1269.99,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 844,
-    "server_id": 17,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Miller_J",
-    "status": "Занято",
-    "x": -2227.81,
-    "y": 1080.63,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14184,6 +14172,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1195,
+    "server_id": 17,
+    "type": "house",
+    "name": "mipix house",
+    "owner": "Mipix_Mavery",
+    "status": "Занято",
+    "x": -2790.25,
+    "y": 7.2234,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1196,
     "server_id": 17,
     "type": "house",
@@ -17884,7 +17884,7 @@
     "server_id": 17,
     "type": "house",
     "name": "tg/vk: @hirotoqq",
-    "owner": "Dima_Jesus",
+    "owner": "Techno_Music",
     "status": "Занято",
     "x": 1806.69,
     "y": 2797.9,
@@ -22272,15 +22272,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 219,
+    "id": 154,
     "server_id": 17,
     "type": "house",
-    "name": "1.5ккк",
-    "owner": "Hood_Trap",
+    "name": "топовая хата в шкафу приз",
+    "owner": "Blat_Komitet",
     "status": "Аукцион",
-    "x": 785.828,
-    "y": -828.3469,
-    "price": 1500000000,
+    "x": 1051.14,
+    "y": -1058.51,
+    "price": 3000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 513,
+    "server_id": 17,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Declan_Davis",
+    "status": "Аукцион",
+    "x": 1548.62,
+    "y": 2125.54,
+    "price": 150123123,
     "district": "Сан-Андреас"
   },
   {
@@ -22293,18 +22305,6 @@
     "x": 1554.39,
     "y": 2074.34,
     "price": 200000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 525,
-    "server_id": 17,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Tvicsi_Dior",
-    "status": "Аукцион",
-    "x": 1595.81,
-    "y": 2123.15,
-    "price": 200111222,
     "district": "Сан-Андреас"
   },
   {
@@ -22356,11 +22356,23 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 844,
+    "server_id": 17,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Государство",
+    "status": "Аукцион",
+    "x": -2227.81,
+    "y": 1080.63,
+    "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 934,
     "server_id": 17,
     "type": "house",
     "name": "Дом",
-    "owner": "Yuki_Lin",
+    "owner": "Cold_Trendsetter",
     "status": "Аукцион",
     "x": -2112.64,
     "y": 745.564,
@@ -22425,18 +22437,6 @@
     "x": -865.7399,
     "y": -1849.4,
     "price": 1500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1195,
-    "server_id": 17,
-    "type": "house",
-    "name": "mipix house",
-    "owner": "Mipix_Mavery",
-    "status": "Аукцион",
-    "x": -2790.25,
-    "y": 7.2234,
-    "price": 250000000,
     "district": "Сан-Андреас"
   },
   {

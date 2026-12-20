@@ -3624,30 +3624,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 303,
-    "server_id": 28,
-    "type": "house",
-    "name": "Zeng Corporation 1",
-    "owner": "Sung_Zeng",
-    "status": "Занято",
-    "x": 2081.98,
-    "y": -1086.5,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 304,
-    "server_id": 28,
-    "type": "house",
-    "name": "Zeng Corporation 2",
-    "owner": "Sung_Zeng",
-    "status": "Занято",
-    "x": 2074.85,
-    "y": -1083.23,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 305,
     "server_id": 28,
     "type": "house",
@@ -6164,18 +6140,6 @@
     "status": "Занято",
     "x": 1549.98,
     "y": 2096.4,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 515,
-    "server_id": 28,
-    "type": "house",
-    "name": "KUZIA",
-    "owner": "Angel_Qwinside",
-    "status": "Занято",
-    "x": 1554.39,
-    "y": 2074.34,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15432,6 +15396,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1289,
+    "server_id": 28,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Sticki_BurgerKing",
+    "status": "Занято",
+    "x": -2558.72,
+    "y": -79.9783,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1290,
     "server_id": 28,
     "type": "house",
@@ -16068,18 +16044,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1343,
-    "server_id": 28,
-    "type": "house",
-    "name": "Zeng Corporation 4",
-    "owner": "Sung_Zeng",
-    "status": "Занято",
-    "x": 1646.47,
-    "y": 2569.59,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1344,
     "server_id": 28,
     "type": "house",
@@ -16100,18 +16064,6 @@
     "status": "Занято",
     "x": 1564.61,
     "y": 2565.43,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1346,
-    "server_id": 28,
-    "type": "house",
-    "name": "Zeng Corporation 5",
-    "owner": "Sung_Zeng",
-    "status": "Занято",
-    "x": 1551.52,
-    "y": 2567.55,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18411,7 +18363,7 @@
     "id": 1539,
     "server_id": 28,
     "type": "house",
-    "name": "Дом",
+    "name": "Основа",
     "owner": "Asumi_Arasaka",
     "status": "Занято",
     "x": -12.6238,
@@ -19928,18 +19880,6 @@
     "status": "Занято",
     "x": -789.7039,
     "y": 2757.23,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1667,
-    "server_id": 28,
-    "type": "house",
-    "name": "Medovskiy",
-    "owner": "Eugene_Macedonsky",
-    "status": "Занято",
-    "x": -789.7039,
-    "y": 2763.76,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22332,6 +22272,42 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 303,
+    "server_id": 28,
+    "type": "house",
+    "name": "Zeng Corporation 1",
+    "owner": "Sung_Zeng",
+    "status": "Аукцион",
+    "x": 2081.98,
+    "y": -1086.5,
+    "price": 600000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 304,
+    "server_id": 28,
+    "type": "house",
+    "name": "Zeng Corporation 2",
+    "owner": "Sung_Zeng",
+    "status": "Аукцион",
+    "x": 2074.85,
+    "y": -1083.23,
+    "price": 600000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 515,
+    "server_id": 28,
+    "type": "house",
+    "name": "KUZIA",
+    "owner": "Angel_Qwinside",
+    "status": "Аукцион",
+    "x": 1554.39,
+    "y": 2074.34,
+    "price": 250000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 575,
     "server_id": 28,
     "type": "house",
@@ -22344,15 +22320,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1289,
+    "id": 1343,
     "server_id": 28,
     "type": "house",
-    "name": "Дом",
-    "owner": "Sticki_BurgerKing",
+    "name": "Zeng Corporation 4",
+    "owner": "Sung_Zeng",
     "status": "Аукцион",
-    "x": -2558.72,
-    "y": -79.9783,
-    "price": 300000000,
+    "x": 1646.47,
+    "y": 2569.59,
+    "price": 350000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1346,
+    "server_id": 28,
+    "type": "house",
+    "name": "Zeng Corporation 5",
+    "owner": "Sung_Zeng",
+    "status": "Аукцион",
+    "x": 1551.52,
+    "y": 2567.55,
+    "price": 350000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22364,7 +22352,7 @@
     "status": "Аукцион",
     "x": 739.0449,
     "y": -1428.77,
-    "price": 4000000000,
+    "price": 4001000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22377,6 +22365,18 @@
     "x": 1781.62,
     "y": 2747.35,
     "price": 150000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1667,
+    "server_id": 28,
+    "type": "house",
+    "name": "Medovskiy",
+    "owner": "Eugene_Macedonsky",
+    "status": "Аукцион",
+    "x": -789.7039,
+    "y": 2763.76,
+    "price": 100000000,
     "district": "Сан-Андреас"
   },
   {
