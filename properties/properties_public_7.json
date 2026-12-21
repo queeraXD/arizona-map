@@ -3324,18 +3324,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 277,
-    "server_id": 7,
-    "type": "house",
-    "name": "Waldemar_07",
-    "owner": "Manuel_Miutto",
-    "status": "Занято",
-    "x": 2549.37,
-    "y": -1032.24,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 278,
     "server_id": 7,
     "type": "house",
@@ -6524,6 +6512,18 @@
     "status": "Занято",
     "x": 1950.41,
     "y": 2663.21,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 544,
+    "server_id": 7,
+    "type": "house",
+    "name": "Бандерштат",
+    "owner": "Tom_Clansys",
+    "status": "Занято",
+    "x": 1921.69,
+    "y": 2664.64,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10971,7 +10971,7 @@
     "id": 916,
     "server_id": 7,
     "type": "house",
-    "name": ":uf259:NIGHT WOLVES :Uf259:",
+    "name": ":u1f384: NIGHT WOLVES :u1f384:",
     "owner": "James_Wolves",
     "status": "Занято",
     "x": -2159.83,
@@ -11788,7 +11788,7 @@
     "server_id": 7,
     "type": "house",
     "name": "Backer",
-    "owner": "Ostap_Backer",
+    "owner": "Setoshi_Martini",
     "status": "Занято",
     "x": -2234.02,
     "y": 848.986,
@@ -14484,18 +14484,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1209,
-    "server_id": 7,
-    "type": "house",
-    "name": "Домик",
-    "owner": "Arsen_Purl",
-    "status": "Занято",
-    "x": -2351.14,
-    "y": 1317.97,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1210,
     "server_id": 7,
     "type": "house",
@@ -16724,6 +16712,18 @@
     "status": "Занято",
     "x": 566.3729,
     "y": -1112.95,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1396,
+    "server_id": 7,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Alexsandro_Kulin",
+    "status": "Занято",
+    "x": 558.58,
+    "y": -1161.16,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21204,6 +21204,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1770,
+    "server_id": 7,
+    "type": "house",
+    "name": "Дом Продается",
+    "owner": "Old_Craster",
+    "status": "Занято",
+    "x": 1495.69,
+    "y": 2033.21,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1771,
     "server_id": 7,
     "type": "house",
@@ -21944,18 +21956,6 @@
     "status": "Занято",
     "x": 2794.25,
     "y": 2260.94,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1833,
-    "server_id": 7,
-    "type": "house",
-    "name": "Cvlt",
-    "owner": "Lovely_Lovec",
-    "status": "Занято",
-    "x": 2794.28,
-    "y": 2268.49,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25500,15 +25500,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 544,
+    "id": 277,
     "server_id": 7,
     "type": "house",
-    "name": "Бандерштат",
-    "owner": "Tom_Clansys",
+    "name": "Waldemar_07",
+    "owner": "Manuel_Miutto",
     "status": "Аукцион",
-    "x": 1921.69,
-    "y": 2664.64,
-    "price": 8000000000,
+    "x": 2549.37,
+    "y": -1032.24,
+    "price": 4000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25520,31 +25520,31 @@
     "status": "Аукцион",
     "x": 2196.97,
     "y": 1667.79,
-    "price": 2500000,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1396,
+    "id": 1209,
     "server_id": 7,
     "type": "house",
-    "name": "Дом",
-    "owner": "Alexsandro_Kulin",
+    "name": "Домик",
+    "owner": "Arsen_Purl",
     "status": "Аукцион",
-    "x": 558.58,
-    "y": -1161.16,
-    "price": 8000000000,
+    "x": -2351.14,
+    "y": 1317.97,
+    "price": 4000000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1770,
+    "id": 1833,
     "server_id": 7,
     "type": "house",
-    "name": "Дом Продается",
-    "owner": "Old_Craster",
+    "name": "Cvlt",
+    "owner": "Ryan_DeLuxe",
     "status": "Аукцион",
-    "x": 1495.69,
-    "y": 2033.21,
-    "price": 1999000000,
+    "x": 2794.28,
+    "y": 2268.49,
+    "price": 1999999999,
     "district": "Сан-Андреас"
   },
   {

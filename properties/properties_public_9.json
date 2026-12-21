@@ -4144,7 +4144,7 @@
     "server_id": 9,
     "type": "house",
     "name": "Домик половины",
-    "owner": "Sasha_Shlyapkin",
+    "owner": "Techno_Music",
     "status": "Занято",
     "x": 1252.6,
     "y": -901.893,
@@ -8844,18 +8844,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 738,
-    "server_id": 9,
-    "type": "house",
-    "name": "Халупа",
-    "owner": "Evgesha_Samarin",
-    "status": "Занято",
-    "x": -2857.66,
-    "y": 957.028,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 739,
     "server_id": 9,
     "type": "house",
@@ -9128,18 +9116,6 @@
     "status": "Занято",
     "x": -2700.33,
     "y": 820.8649,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 762,
-    "server_id": 9,
-    "type": "house",
-    "name": "конура ",
-    "owner": "Uruz_Alagov",
-    "status": "Занято",
-    "x": -2667.07,
-    "y": 820.3189,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -13192,7 +13168,7 @@
     "server_id": 9,
     "type": "house",
     "name": "Devstvennik empire",
-    "owner": "Evgesha_Samarin",
+    "owner": "Lizka_Vaginka",
     "status": "Занято",
     "x": 1749.74,
     "y": 2756.06,
@@ -15435,8 +15411,8 @@
     "id": 1288,
     "server_id": 9,
     "type": "house",
-    "name": "Old school",
-    "owner": "New_Old",
+    "name": "Дом Димасика",
+    "owner": "Dmitry_Martinov",
     "status": "Занято",
     "x": -2900.45,
     "y": 1056.91,
@@ -19392,18 +19368,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1619,
-    "server_id": 9,
-    "type": "house",
-    "name": "Flux Empire",
-    "owner": "Stenley_Steinway",
-    "status": "Занято",
-    "x": 2049.1,
-    "y": -987.2739,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1620,
     "server_id": 9,
     "type": "house",
@@ -20548,7 +20512,7 @@
     "server_id": 9,
     "type": "house",
     "name": "Дом",
-    "owner": "Guba_Shlep",
+    "owner": "Bomj_Investor",
     "status": "Занято",
     "x": 1515.93,
     "y": 2610.18,
@@ -23292,6 +23256,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1947,
+    "server_id": 9,
+    "type": "house",
+    "name": "Квартира в LV",
+    "owner": "Elite_Enforcer",
+    "status": "Занято",
+    "x": 1734.22,
+    "y": 2812.17,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1948,
     "server_id": 9,
     "type": "house",
@@ -23900,7 +23876,31 @@
     "status": "Аукцион",
     "x": 1674.01,
     "y": -2122.19,
-    "price": 4000000000,
+    "price": 3500123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 738,
+    "server_id": 9,
+    "type": "house",
+    "name": "Халупа",
+    "owner": "Techno_Music",
+    "status": "Аукцион",
+    "x": -2857.66,
+    "y": 957.028,
+    "price": 999123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 762,
+    "server_id": 9,
+    "type": "house",
+    "name": "конура ",
+    "owner": "Uruz_Alagov",
+    "status": "Аукцион",
+    "x": -2667.07,
+    "y": 820.3189,
+    "price": 3000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23912,31 +23912,31 @@
     "status": "Аукцион",
     "x": -1997.53,
     "y": 1190.55,
-    "price": 2000000000,
+    "price": 1000000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1947,
+    "id": 1619,
     "server_id": 9,
     "type": "house",
-    "name": "База ЧВК Кузя Лакомкин",
-    "owner": "Solvatore_Leon",
+    "name": "Flux Empire",
+    "owner": "Techno_Music",
     "status": "Аукцион",
-    "x": 1734.22,
-    "y": 2812.17,
-    "price": 1500000000,
+    "x": 2049.1,
+    "y": -987.2739,
+    "price": 2500123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 300,
+    "id": 55,
     "server_id": 9,
     "type": "business",
-    "name": "Отель",
-    "owner": "Filip_Alvarez",
+    "name": "Аренда транспорта",
+    "owner": "Eskandyr_Nagibaevich",
     "status": "Аукцион",
-    "x": 1858.639,
-    "y": 2159.243,
-    "price": 1000000,
+    "x": 2262.75,
+    "y": 2036.09,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24184,7 +24184,7 @@
     "server_id": 9,
     "type": "business",
     "name": "Бар",
-    "owner": "Candy_Flip",
+    "owner": "Merino_Adams",
     "status": "Занято",
     "x": -88.742,
     "y": 1378.27,
@@ -26136,18 +26136,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 55,
-    "server_id": 9,
-    "type": "business",
-    "name": "Аренда транспорта",
-    "owner": "Eskandyr_Nagibaevich",
-    "status": "Занято",
-    "x": 2262.75,
-    "y": 2036.09,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 56,
     "server_id": 9,
     "type": "business",
@@ -26640,6 +26628,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 300,
+    "server_id": 9,
+    "type": "business",
+    "name": "Отель",
+    "owner": "Filip_Alvarez",
+    "status": "Занято",
+    "x": 1858.639,
+    "y": 2159.243,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 321,
     "server_id": 9,
     "type": "business",
@@ -26896,7 +26896,7 @@
     "server_id": 9,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Guba_Shlep",
+    "owner": "Bomj_Investor",
     "status": "Занято",
     "x": -2022.61,
     "y": 459.31,

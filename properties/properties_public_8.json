@@ -807,7 +807,7 @@
     "id": 68,
     "server_id": 8,
     "type": "house",
-    "name": "Notem",
+    "name": "Сальтисон",
     "owner": "Nasvay_McTraher",
     "status": "Занято",
     "x": 2393.19,
@@ -2052,6 +2052,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 172,
+    "server_id": 8,
+    "type": "house",
+    "name": "Депозит, Набор Архи., Подвал",
+    "owner": "Evgeniy_Diablo",
+    "status": "Занято",
+    "x": 797.6589,
+    "y": -1729.31,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 173,
     "server_id": 8,
     "type": "house",
@@ -3188,6 +3200,18 @@
     "status": "Занято",
     "x": 1226.88,
     "y": -1010.94,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 268,
+    "server_id": 8,
+    "type": "house",
+    "name": "О братик ты тоже здесь",
+    "owner": "Markus_Fernandes",
+    "status": "Занято",
+    "x": 1188.36,
+    "y": -1011.85,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -5412,18 +5436,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 454,
-    "server_id": 8,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Finish_Quantum",
-    "status": "Занято",
-    "x": 2014.05,
-    "y": 650.828,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 455,
     "server_id": 8,
     "type": "house",
@@ -5744,18 +5756,6 @@
     "status": "Занято",
     "x": 2228.36,
     "y": 734.7039,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 482,
-    "server_id": 8,
-    "type": "house",
-    "name": "деп усл+два подвала+терра",
-    "owner": "Luke_Bailey",
-    "status": "Занято",
-    "x": 2206.36,
-    "y": 691.505,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6760,7 +6760,7 @@
     "server_id": 8,
     "type": "house",
     "name": "Дом",
-    "owner": "Mitrandir_Hudson",
+    "owner": "Thomas_Holloway",
     "status": "Занято",
     "x": 386.686,
     "y": 1272.14,
@@ -9072,6 +9072,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 760,
+    "server_id": 8,
+    "type": "house",
+    "name": "Night",
+    "owner": "Blake_Night",
+    "status": "Занято",
+    "x": -2726.67,
+    "y": 822.992,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 761,
     "server_id": 8,
     "type": "house",
@@ -11076,18 +11088,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 929,
-    "server_id": 8,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Van_Guard",
-    "status": "Занято",
-    "x": -2017.64,
-    "y": 1017.06,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 930,
     "server_id": 8,
     "type": "house",
@@ -11132,18 +11132,6 @@
     "status": "Занято",
     "x": -2094.28,
     "y": 745.752,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 934,
-    "server_id": 8,
-    "type": "house",
-    "name": "ПИВНУХА",
-    "owner": "Shakin_Booty",
-    "status": "Занято",
-    "x": -2112.64,
-    "y": 745.564,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12820,7 +12808,7 @@
     "server_id": 8,
     "type": "house",
     "name": "Тут бомжует Mia Nesquik",
-    "owner": "Mia_Nesquik",
+    "owner": "Sos_Negodnicov",
     "status": "Занято",
     "x": 1734.02,
     "y": 2812.44,
@@ -12856,7 +12844,7 @@
     "server_id": 8,
     "type": "house",
     "name": "Тут бомжует Mia Nesquik",
-    "owner": "Mia_Nesquik",
+    "owner": "Mega_Fame",
     "status": "Занято",
     "x": 1730.71,
     "y": 2823.89,
@@ -13104,11 +13092,23 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1098,
+    "server_id": 8,
+    "type": "house",
+    "name": "Гэнг Бэнг",
+    "owner": "Animus_Valkyrie",
+    "status": "Занято",
+    "x": 1728.09,
+    "y": 2834.84,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1099,
     "server_id": 8,
     "type": "house",
     "name": "Тут бомжует Mia Nesquik",
-    "owner": "Mia_Nesquik",
+    "owner": "Sos_Negodnicov",
     "status": "Занято",
     "x": 1728.2,
     "y": 2835.42,
@@ -13120,7 +13120,7 @@
     "server_id": 8,
     "type": "house",
     "name": "Тут бомжует Mia Nesquik",
-    "owner": "Mia_Nesquik",
+    "owner": "Ophiterian_Citadel",
     "status": "Занято",
     "x": 1730.6,
     "y": 2826.12,
@@ -15828,6 +15828,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1326,
+    "server_id": 8,
+    "type": "house",
+    "name": "Nosell",
+    "owner": "Danil_Ozzy",
+    "status": "Занято",
+    "x": -2515.38,
+    "y": -189.49,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1327,
     "server_id": 8,
     "type": "house",
@@ -16012,7 +16024,7 @@
     "server_id": 8,
     "type": "house",
     "name": "наркопритон",
-    "owner": "Yuki_Kasumi",
+    "owner": "Yuki_Harrington",
     "status": "Занято",
     "x": -2686.8,
     "y": 115.5299,
@@ -17736,6 +17748,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1486,
+    "server_id": 8,
+    "type": "house",
+    "name": "Night",
+    "owner": "Blake_Night",
+    "status": "Занято",
+    "x": 566.083,
+    "y": -1113.16,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1487,
     "server_id": 8,
     "type": "house",
@@ -18668,6 +18692,18 @@
     "status": "Занято",
     "x": 2073.37,
     "y": -1583.1,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1565,
+    "server_id": 8,
+    "type": "house",
+    "name": "T.HISK BUILDING",
+    "owner": "Tailer_Hisk",
+    "status": "Занято",
+    "x": 2075.97,
+    "y": -1588.67,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19956,6 +19992,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1673,
+    "server_id": 8,
+    "type": "house",
+    "name": "Дом",
+    "owner": "kuruma",
+    "status": "Занято",
+    "x": -2905.2,
+    "y": 1154.76,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1674,
     "server_id": 8,
     "type": "house",
@@ -20900,18 +20948,6 @@
     "status": "Занято",
     "x": 884.517,
     "y": 2076.63,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1753,
-    "server_id": 8,
-    "type": "house",
-    "name": "ОСОБНЯК ЭЛИТ",
-    "owner": "Mark_Golovanskiy",
-    "status": "Занято",
-    "x": 885.9019,
-    "y": 2211.72,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23844,6 +23880,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1998,
+    "server_id": 8,
+    "type": "house",
+    "name": "Мууррр",
+    "owner": "Bigg_Bratok",
+    "status": "Занято",
+    "x": 2511.58,
+    "y": 1682.87,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1999,
     "server_id": 8,
     "type": "house",
@@ -24396,6 +24444,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 2045,
+    "server_id": 8,
+    "type": "house",
+    "name": "Milfs",
+    "owner": "Gustavo_Perez",
+    "status": "Занято",
+    "x": 2594.49,
+    "y": -1200.01,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 2046,
     "server_id": 8,
     "type": "house",
@@ -24608,18 +24668,6 @@
     "status": "Занято",
     "x": 2587.4,
     "y": -1203.1,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 2066,
-    "server_id": 8,
-    "type": "house",
-    "name": "21 savage",
-    "owner": "Ded_Mental",
-    "status": "Занято",
-    "x": 2615.11,
-    "y": -1216.32,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25636,7 +25684,7 @@
     "server_id": 8,
     "type": "house",
     "name": "Nosell",
-    "owner": "Blake_Night",
+    "owner": "Boxer_Forelli",
     "status": "Аукцион",
     "x": 2150.17,
     "y": -1286.35,
@@ -25644,135 +25692,75 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 172,
+    "id": 454,
     "server_id": 8,
     "type": "house",
-    "name": "Депозит, Набор Архи., Подвал",
-    "owner": "Evgeniy_Diablo",
+    "name": "Дом",
+    "owner": "Finish_Quantum",
     "status": "Аукцион",
-    "x": 797.6589,
-    "y": -1729.31,
-    "price": 144000,
+    "x": 2014.05,
+    "y": 650.828,
+    "price": 500000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 268,
+    "id": 482,
     "server_id": 8,
     "type": "house",
-    "name": "О братик ты тоже здесь",
-    "owner": "Markus_Fernandes",
+    "name": "деп усл+два подвала+терра",
+    "owner": "Luke_Bailey",
     "status": "Аукцион",
-    "x": 1188.36,
-    "y": -1011.85,
-    "price": 380228228,
+    "x": 2206.36,
+    "y": 691.505,
+    "price": 500000000,
     "district": "Сан-Андреас"
   },
   {
     "id": 490,
     "server_id": 8,
     "type": "house",
-    "name": "brood house<3",
-    "owner": "Государство",
+    "name": "EMPIRE LLC",
+    "owner": "Mark_Golovanskiy",
     "status": "Аукцион",
     "x": 2065.03,
     "y": 730.408,
-    "price": 10000000,
+    "price": 470000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 760,
+    "id": 929,
     "server_id": 8,
     "type": "house",
-    "name": "Night",
-    "owner": "Blake_Night",
+    "name": "Дом",
+    "owner": "Vladosio_Negodnicov",
     "status": "Аукцион",
-    "x": -2726.67,
-    "y": 822.992,
-    "price": 400000000,
+    "x": -2017.64,
+    "y": 1017.06,
+    "price": 400123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1098,
+    "id": 934,
     "server_id": 8,
     "type": "house",
-    "name": "Гэнг Бэнг",
-    "owner": "Animus_Valkyrie",
+    "name": "ПИВНУХА",
+    "owner": "Max_Laber",
     "status": "Аукцион",
-    "x": 1728.09,
-    "y": 2834.84,
-    "price": 120000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1326,
-    "server_id": 8,
-    "type": "house",
-    "name": "Nosell",
-    "owner": "Danil_Ozzy",
-    "status": "Аукцион",
-    "x": -2515.38,
-    "y": -189.49,
+    "x": -2112.64,
+    "y": 745.564,
     "price": 450000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1486,
+    "id": 1753,
     "server_id": 8,
     "type": "house",
-    "name": "Night",
-    "owner": "Blake_Night",
+    "name": "ОСОБНЯК ЭЛИТ",
+    "owner": "Mark_Golovanskiy",
     "status": "Аукцион",
-    "x": 566.083,
-    "y": -1113.16,
-    "price": 2200000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1565,
-    "server_id": 8,
-    "type": "house",
-    "name": "T.HISK BUILDING",
-    "owner": "Tailer_Hisk",
-    "status": "Аукцион",
-    "x": 2075.97,
-    "y": -1588.67,
-    "price": 250000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1673,
-    "server_id": 8,
-    "type": "house",
-    "name": "Дом",
-    "owner": "kuruma",
-    "status": "Аукцион",
-    "x": -2905.2,
-    "y": 1154.76,
-    "price": 300000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1998,
-    "server_id": 8,
-    "type": "house",
-    "name": "Мууррр",
-    "owner": "Bigg_Bratok",
-    "status": "Аукцион",
-    "x": 2511.58,
-    "y": 1682.87,
-    "price": 150000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 2045,
-    "server_id": 8,
-    "type": "house",
-    "name": "Milfs",
-    "owner": "Gustavo_Perez",
-    "status": "Аукцион",
-    "x": 2594.49,
-    "y": -1200.01,
-    "price": 250000000,
+    "x": 885.9019,
+    "y": 2211.72,
+    "price": 1200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25784,7 +25772,67 @@
     "status": "Аукцион",
     "x": 2601.05,
     "y": -1207.62,
-    "price": 100000000,
+    "price": 1231230,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 2066,
+    "server_id": 8,
+    "type": "house",
+    "name": "21 savage",
+    "owner": "Ded_Mental",
+    "status": "Аукцион",
+    "x": 2615.11,
+    "y": -1216.32,
+    "price": 150000228,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 63,
+    "server_id": 8,
+    "type": "business",
+    "name": "АЗС/Магазин механики",
+    "owner": "Alex_Garrison",
+    "status": "Аукцион",
+    "x": -1320.49,
+    "y": 2698.65,
+    "price": 895000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 125,
+    "server_id": 8,
+    "type": "business",
+    "name": "Аренда транспорта",
+    "owner": "Alex_Garrison",
+    "status": "Аукцион",
+    "x": -1757.81,
+    "y": 964.127,
+    "price": 560000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 143,
+    "server_id": 8,
+    "type": "business",
+    "name": "Отель",
+    "owner": "Alex_Garrison",
+    "status": "Аукцион",
+    "x": 1985.988,
+    "y": 1077.156,
+    "price": 1230000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 150,
+    "server_id": 8,
+    "type": "business",
+    "name": "Отель",
+    "owner": "Alex_Garrison",
+    "status": "Аукцион",
+    "x": 2386.539,
+    "y": 2478.348,
+    "price": 1005000,
     "district": "Сан-Андреас"
   },
   {
@@ -27156,18 +27204,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 63,
-    "server_id": 8,
-    "type": "business",
-    "name": "АЗС/Магазин механики",
-    "owner": "Alex_Garrison",
-    "status": "Занято",
-    "x": -1320.49,
-    "y": 2698.65,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 64,
     "server_id": 8,
     "type": "business",
@@ -28068,18 +28104,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 125,
-    "server_id": 8,
-    "type": "business",
-    "name": "Аренда транспорта",
-    "owner": "Alex_Garrison",
-    "status": "Занято",
-    "x": -1757.81,
-    "y": 964.127,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 215,
     "server_id": 8,
     "type": "business",
@@ -28260,18 +28284,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 143,
-    "server_id": 8,
-    "type": "business",
-    "name": "Отель",
-    "owner": "Alex_Garrison",
-    "status": "Занято",
-    "x": 1985.988,
-    "y": 1077.156,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 144,
     "server_id": 8,
     "type": "business",
@@ -28340,18 +28352,6 @@
     "status": "Занято",
     "x": 2135.145,
     "y": 2379.054,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 150,
-    "server_id": 8,
-    "type": "business",
-    "name": "Отель",
-    "owner": "Alex_Garrison",
-    "status": "Занято",
-    "x": 2386.539,
-    "y": 2478.348,
     "price": 0,
     "district": "Сан-Андреас"
   },
