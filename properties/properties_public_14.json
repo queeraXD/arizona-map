@@ -1680,6 +1680,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 140,
+    "server_id": 14,
+    "type": "house",
+    "name": "Дом Жонсона ",
+    "owner": "Axaxa_Axaxaxa",
+    "status": "Занято",
+    "x": 1674.01,
+    "y": -2122.19,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 141,
     "server_id": 14,
     "type": "house",
@@ -4124,18 +4136,6 @@
     "status": "Занято",
     "x": 746.4089,
     "y": 304.946,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 345,
-    "server_id": 14,
-    "type": "house",
-    "name": "ЧЕКНИ ШКАФ",
-    "owner": "Itsuki_Yokosumi",
-    "status": "Занято",
-    "x": 1245.81,
-    "y": -902.788,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -7056,6 +7056,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 589,
+    "server_id": 14,
+    "type": "house",
+    "name": "Любовь это взаимная зависимость",
+    "owner": "Tom_Nikollenko",
+    "status": "Занято",
+    "x": -672.9439,
+    "y": 2705.81,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 590,
     "server_id": 14,
     "type": "house",
@@ -7844,18 +7856,6 @@
     "status": "Занято",
     "x": 2013.32,
     "y": 730.669,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 656,
-    "server_id": 14,
-    "type": "house",
-    "name": "Чукур 3",
-    "owner": "Ibrogim_Shakur",
-    "status": "Занято",
-    "x": 1978.35,
-    "y": 665.8079,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10368,18 +10368,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 866,
-    "server_id": 14,
-    "type": "house",
-    "name": "Чукур 7",
-    "owner": "Benya_Campton",
-    "status": "Занято",
-    "x": -340.7749,
-    "y": 2565.41,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 867,
     "server_id": 14,
     "type": "house",
@@ -11028,6 +11016,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 921,
+    "server_id": 14,
+    "type": "house",
+    "name": "vroto vroto vroto vroto",
+    "owner": "Josef_Wilford",
+    "status": "Занято",
+    "x": -2282.07,
+    "y": 1089.04,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 922,
     "server_id": 14,
     "type": "house",
@@ -11092,7 +11092,7 @@
     "server_id": 14,
     "type": "house",
     "name": "paxanskaya hata",
-    "owner": "Azamat_Morris",
+    "owner": "Night_Sosiska",
     "status": "Занято",
     "x": -1842.22,
     "y": 1114.76,
@@ -17583,7 +17583,7 @@
     "id": 1468,
     "server_id": 14,
     "type": "house",
-    "name": "dragonborn 4",
+    "name": "1111",
     "owner": "Omega_Omega",
     "status": "Занято",
     "x": 2782.15,
@@ -23664,39 +23664,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 589,
+    "id": 345,
     "server_id": 14,
     "type": "house",
-    "name": "Любовь это взаимная зависимость",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": -672.9439,
-    "y": 2705.81,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 921,
-    "server_id": 14,
-    "type": "house",
-    "name": "vroto vroto vroto vroto",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": -2282.07,
-    "y": 1089.04,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 140,
-    "server_id": 14,
-    "type": "house",
-    "name": "Дом Жонсона ",
-    "owner": "Axaxa_Axaxaxa",
+    "name": "ЧЕКНИ ШКАФ",
+    "owner": "Itsuki_Yokosumi",
     "status": "Аукцион",
-    "x": 1674.01,
-    "y": -2122.19,
-    "price": 1000000000,
+    "x": 1245.81,
+    "y": -902.788,
+    "price": 650000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 656,
+    "server_id": 14,
+    "type": "house",
+    "name": "Чукур 3",
+    "owner": "Ibrogim_Shakur",
+    "status": "Аукцион",
+    "x": 1978.35,
+    "y": 665.8079,
+    "price": 50000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 866,
+    "server_id": 14,
+    "type": "house",
+    "name": "Чукур 7",
+    "owner": "Benya_Campton",
+    "status": "Аукцион",
+    "x": -340.7749,
+    "y": 2565.41,
+    "price": 599999999,
     "district": "Сан-Андреас"
   },
   {

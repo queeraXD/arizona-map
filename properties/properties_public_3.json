@@ -6648,6 +6648,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 554,
+    "server_id": 3,
+    "type": "house",
+    "name": "...:::Montefeller House:::...",
+    "owner": "Meme_Coin",
+    "status": "Занято",
+    "x": 352.9729,
+    "y": 1099.58,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 555,
     "server_id": 3,
     "type": "house",
@@ -9396,18 +9408,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 784,
-    "server_id": 3,
-    "type": "house",
-    "name": "Братва ",
-    "owner": "Axel_Blade",
-    "status": "Занято",
-    "x": -2513.5,
-    "y": 849.1569,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 785,
     "server_id": 3,
     "type": "house",
@@ -9460,7 +9460,7 @@
     "server_id": 3,
     "type": "house",
     "name": "Дом",
-    "owner": "Ice_Mercenari",
+    "owner": "Seva_Arlequin",
     "status": "Занято",
     "x": -2580.91,
     "y": 920.38,
@@ -13844,18 +13844,6 @@
     "status": "Занято",
     "x": -2791.92,
     "y": -160.4669,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1156,
-    "server_id": 3,
-    "type": "house",
-    "name": "955 звони продам",
-    "owner": "Axel_Blade",
-    "status": "Занято",
-    "x": -2793.43,
-    "y": -153.1119,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24000,15 +23988,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 554,
+    "id": 784,
     "server_id": 3,
     "type": "house",
-    "name": "...:::Montefeller House:::...",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 352.9729,
-    "y": 1099.58,
-    "price": 0,
+    "name": "Братва ",
+    "owner": "Axel_Blade",
+    "status": "Аукцион",
+    "x": -2513.5,
+    "y": 849.1569,
+    "price": 800000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1156,
+    "server_id": 3,
+    "type": "house",
+    "name": "955 звони продам",
+    "owner": "Axel_Blade",
+    "status": "Аукцион",
+    "x": -2793.43,
+    "y": -153.1119,
+    "price": 1000000,
     "district": "Сан-Андреас"
   },
   {

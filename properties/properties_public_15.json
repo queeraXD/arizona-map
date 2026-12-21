@@ -3244,7 +3244,7 @@
     "server_id": 15,
     "type": "house",
     "name": "REJECT CORP",
-    "owner": "Jimmy_Freeman",
+    "owner": "Konstantin_McCloud",
     "status": "Занято",
     "x": 2628.1,
     "y": -1067.95,
@@ -4776,30 +4776,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 398,
-    "server_id": 15,
-    "type": "house",
-    "name": "Happy Man",
-    "owner": "Happy_Man",
-    "status": "Занято",
-    "x": 2367.38,
-    "y": -48.8526,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 399,
-    "server_id": 15,
-    "type": "house",
-    "name": "Happy Man",
-    "owner": "Happy_Man",
-    "status": "Занято",
-    "x": 2392.35,
-    "y": -54.2308,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 400,
     "server_id": 15,
     "type": "house",
@@ -4808,18 +4784,6 @@
     "status": "Занято",
     "x": 2415.43,
     "y": -51.5713,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 401,
-    "server_id": 15,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Happy_Man",
-    "status": "Занято",
-    "x": 2438.82,
-    "y": -54.6911,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10540,7 +10504,7 @@
     "server_id": 15,
     "type": "house",
     "name": "Turbo Klads Domination",
-    "owner": "Qwinton_Inary",
+    "owner": "Laurence_Rousset",
     "status": "Занято",
     "x": -186.8869,
     "y": 2539.08,
@@ -11628,6 +11592,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 970,
+    "server_id": 15,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Main_Knight",
+    "status": "Занято",
+    "x": -2379.32,
+    "y": 2444.1,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 971,
     "server_id": 15,
     "type": "house",
@@ -11664,6 +11640,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 974,
+    "server_id": 15,
+    "type": "house",
+    "name": "Pozitiv Monopoly",
+    "owner": "Main_Knight",
+    "status": "Занято",
+    "x": -2479.06,
+    "y": 2509.42,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 975,
     "server_id": 15,
     "type": "house",
@@ -11684,6 +11672,18 @@
     "status": "Занято",
     "x": -2446.17,
     "y": 2491.81,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 977,
+    "server_id": 15,
+    "type": "house",
+    "name": "owen in the house",
+    "owner": "Main_Knight",
+    "status": "Занято",
+    "x": -2422.26,
+    "y": 2491.39,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18940,7 +18940,7 @@
     "server_id": 15,
     "type": "house",
     "name": "Дом",
-    "owner": "Morty_Smid",
+    "owner": "Laurence_Rousset",
     "status": "Занято",
     "x": 2519.03,
     "y": -1113.07,
@@ -21288,39 +21288,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 970,
+    "id": 398,
+    "server_id": 15,
+    "type": "house",
+    "name": "Happy Man",
+    "owner": "Happy_Man",
+    "status": "Аукцион",
+    "x": 2367.38,
+    "y": -48.8526,
+    "price": 75750,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 399,
+    "server_id": 15,
+    "type": "house",
+    "name": "Happy Man",
+    "owner": "Happy_Man",
+    "status": "Аукцион",
+    "x": 2392.35,
+    "y": -54.2308,
+    "price": 75750,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 401,
     "server_id": 15,
     "type": "house",
     "name": "Дом",
-    "owner": "Main_Knight",
+    "owner": "Happy_Man",
     "status": "Аукцион",
-    "x": -2379.32,
-    "y": 2444.1,
-    "price": 1000123123,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 974,
-    "server_id": 15,
-    "type": "house",
-    "name": "Pozitiv Monopoly",
-    "owner": "Main_Knight",
-    "status": "Аукцион",
-    "x": -2479.06,
-    "y": 2509.42,
-    "price": 600123123,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 977,
-    "server_id": 15,
-    "type": "house",
-    "name": "owen in the house",
-    "owner": "Main_Knight",
-    "status": "Аукцион",
-    "x": -2422.26,
-    "y": 2491.39,
-    "price": 600123123,
+    "x": 2438.82,
+    "y": -54.6911,
+    "price": 75750,
     "district": "Сан-Андреас"
   },
   {
