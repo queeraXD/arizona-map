@@ -2928,18 +2928,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 244,
-    "server_id": 31,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Sos_Krutoy",
-    "status": "Занято",
-    "x": 354.445,
-    "y": -1280.53,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 245,
     "server_id": 31,
     "type": "house",
@@ -10508,6 +10496,18 @@
     "status": "Занято",
     "x": -192.645,
     "y": 2552.0,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 879,
+    "server_id": 31,
+    "type": "house",
+    "name": "Деп. условия + Подвал",
+    "owner": "Vex_Core",
+    "status": "Занято",
+    "x": -186.8869,
+    "y": 2539.08,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19008,18 +19008,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1590,
-    "server_id": 31,
-    "type": "house",
-    "name": "Zeuss [1]",
-    "owner": "Sos_Krutoy",
-    "status": "Занято",
-    "x": 2441.54,
-    "y": 1233.14,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1591,
     "server_id": 31,
     "type": "house",
@@ -19340,18 +19328,6 @@
     "status": "Занято",
     "x": 2541.53,
     "y": 1231.68,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1618,
-    "server_id": 31,
-    "type": "house",
-    "name": "7lvl mining",
-    "owner": "Sos_Krutoy",
-    "status": "Занято",
-    "x": 2541.53,
-    "y": 1225.79,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20764,7 +20740,7 @@
     "server_id": 31,
     "type": "house",
     "name": "Ta ya cho eby cho pisat",
-    "owner": "Farmilus_Fazovski",
+    "owner": "Yanis_Lulisse",
     "status": "Занято",
     "x": 1796.76,
     "y": 2861.56,
@@ -22176,6 +22152,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1856,
+    "server_id": 31,
+    "type": "house",
+    "name": "Дом Легита",
+    "owner": "Axaxaxa_Xaxaxaxa",
+    "status": "Занято",
+    "x": 2651.69,
+    "y": 1978.84,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1857,
     "server_id": 31,
     "type": "house",
@@ -22424,18 +22412,6 @@
     "status": "Занято",
     "x": -2510.92,
     "y": 1053.83,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1879,
-    "server_id": 31,
-    "type": "house",
-    "name": "Gorodskoy",
-    "owner": "Sos_Krutoy",
-    "status": "Занято",
-    "x": -2511.77,
-    "y": 1008.79,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23292,6 +23268,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 244,
+    "server_id": 31,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Sos_Krutoy",
+    "status": "Аукцион",
+    "x": 354.445,
+    "y": -1280.53,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 528,
     "server_id": 31,
     "type": "house",
@@ -23316,18 +23304,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 879,
-    "server_id": 31,
-    "type": "house",
-    "name": "Деп. условия + Подвал",
-    "owner": "Vex_Core",
-    "status": "Аукцион",
-    "x": -186.8869,
-    "y": 2539.08,
-    "price": 1500000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1471,
     "server_id": 31,
     "type": "house",
@@ -23340,15 +23316,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1856,
+    "id": 1590,
     "server_id": 31,
     "type": "house",
-    "name": "Дом Легита",
-    "owner": "Axaxaxa_Xaxaxaxa",
+    "name": "Zeuss [1]",
+    "owner": "Sos_Krutoy",
     "status": "Аукцион",
-    "x": 2651.69,
-    "y": 1978.84,
-    "price": 1000000000,
+    "x": 2441.54,
+    "y": 1233.14,
+    "price": 1200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1618,
+    "server_id": 31,
+    "type": "house",
+    "name": "7lvl mining",
+    "owner": "Sos_Krutoy",
+    "status": "Аукцион",
+    "x": 2541.53,
+    "y": 1225.79,
+    "price": 1200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23361,6 +23349,18 @@
     "x": -216.6309,
     "y": 930.1619,
     "price": 1900000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1879,
+    "server_id": 31,
+    "type": "house",
+    "name": "Gorodskoy",
+    "owner": "Sos_Krutoy",
+    "status": "Аукцион",
+    "x": -2511.77,
+    "y": 1008.79,
+    "price": 1300000000,
     "district": "Сан-Андреас"
   },
   {

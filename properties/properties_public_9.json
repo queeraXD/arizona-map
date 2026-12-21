@@ -1684,7 +1684,7 @@
     "server_id": 9,
     "type": "house",
     "name": "набор архитектера тут",
-    "owner": "Sasha_Shlyapkin",
+    "owner": "Michail_Shtyh",
     "status": "Занято",
     "x": 1674.01,
     "y": -2122.19,
@@ -20211,8 +20211,8 @@
     "id": 1685,
     "server_id": 9,
     "type": "house",
-    "name": "Дом",
-    "owner": "Non_Patta",
+    "name": "BebraSquad",
+    "owner": "Herbata_Lipton",
     "status": "Занято",
     "x": 2150.39,
     "y": -1583.96,
@@ -23304,6 +23304,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1947,
+    "server_id": 9,
+    "type": "house",
+    "name": "База ЧВК Кузя Лакомкин",
+    "owner": "Solvatore_Leon",
+    "status": "Занято",
+    "x": 1734.22,
+    "y": 2812.17,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1948,
     "server_id": 9,
     "type": "house",
@@ -23913,42 +23925,6 @@
     "x": 2476.34,
     "y": -1410.34,
     "price": 1000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1947,
-    "server_id": 9,
-    "type": "house",
-    "name": "База ЧВК Кузя Лакомкин",
-    "owner": "Solvatore_Leon",
-    "status": "Аукцион",
-    "x": 1734.22,
-    "y": 2812.17,
-    "price": 2000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 57,
-    "server_id": 9,
-    "type": "business",
-    "name": "Аренда транспорта",
-    "owner": "Billie_EiIish",
-    "status": "Аукцион",
-    "x": 2085.84,
-    "y": 2486.25,
-    "price": 355555,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 108,
-    "server_id": 9,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "[17]Jackson_Sparks",
-    "status": "Аукцион",
-    "x": -1721.53,
-    "y": 1359.81,
-    "price": 650000,
     "district": "Сан-Андреас"
   },
   {
@@ -25760,6 +25736,18 @@
     "status": "Занято",
     "x": -1816.68,
     "y": 617.577,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 108,
+    "server_id": 9,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "[17]Jackson_Sparks",
+    "status": "Занято",
+    "x": -1721.53,
+    "y": 1359.81,
     "price": 0,
     "district": "Сан-Андреас"
   },

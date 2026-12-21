@@ -3144,6 +3144,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 262,
+    "server_id": 10,
+    "type": "house",
+    "name": "pes family",
+    "owner": "antioxidantes",
+    "status": "Занято",
+    "x": 2373.85,
+    "y": -8.6736,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 263,
     "server_id": 10,
     "type": "house",
@@ -7248,6 +7260,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 605,
+    "server_id": 10,
+    "type": "house",
+    "name": "Деп условия",
+    "owner": "Bulava_Chuma",
+    "status": "Занято",
+    "x": -1577.62,
+    "y": 2686.93,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 606,
     "server_id": 10,
     "type": "house",
@@ -10860,18 +10884,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 908,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Metka_Doma",
-    "status": "Занято",
-    "x": -2126.98,
-    "y": 1014.21,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 909,
     "server_id": 10,
     "type": "house",
@@ -12800,18 +12812,6 @@
     "status": "Занято",
     "x": -2904.45,
     "y": 1171.7,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1070,
-    "server_id": 10,
-    "type": "house",
-    "name": "DESTRY",
-    "owner": "Metka_Doma",
-    "status": "Занято",
-    "x": -2905.16,
-    "y": 1165.02,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15104,18 +15104,6 @@
     "status": "Занято",
     "x": -2301.74,
     "y": 580.036,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1262,
-    "server_id": 10,
-    "type": "house",
-    "name": "DESTRY",
-    "owner": "Metka_Doma",
-    "status": "Занято",
-    "x": -2621.98,
-    "y": 168.6239,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21972,18 +21960,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1834,
-    "server_id": 10,
-    "type": "house",
-    "name": " < $ Karleone $ >",
-    "owner": "Petryk_Gucci",
-    "status": "Занято",
-    "x": 2473.07,
-    "y": -1359.1,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1835,
     "server_id": 10,
     "type": "house",
@@ -23328,51 +23304,63 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 262,
+    "id": 1834,
     "server_id": 10,
     "type": "house",
-    "name": "pes family",
-    "owner": "antioxidantes",
-    "status": "Аукцион",
-    "x": 2373.85,
-    "y": -8.6736,
-    "price": 400000000,
+    "name": " < $ Karleone $ >",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 2473.07,
+    "y": -1359.1,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
-    "id": 605,
+    "id": 908,
     "server_id": 10,
     "type": "house",
-    "name": "Деп условия",
-    "owner": "Qwrqkfsakfkwqeos_Qwe",
+    "name": "Дом",
+    "owner": "Metka_Doma",
     "status": "Аукцион",
-    "x": -1577.62,
-    "y": 2686.93,
-    "price": 50000000,
+    "x": -2126.98,
+    "y": 1014.21,
+    "price": 100123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 99,
+    "id": 1070,
     "server_id": 10,
-    "type": "business",
-    "name": "Магазин аксессуаров",
-    "owner": "Vulfi_Karleone",
+    "type": "house",
+    "name": "DESTRY",
+    "owner": "Metka_Doma",
     "status": "Аукцион",
-    "x": -2089.11,
-    "y": 84.268,
-    "price": 310123,
+    "x": -2905.16,
+    "y": 1165.02,
+    "price": 100123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 301,
+    "id": 1262,
+    "server_id": 10,
+    "type": "house",
+    "name": "DESTRY",
+    "owner": "Metka_Doma",
+    "status": "Аукцион",
+    "x": -2621.98,
+    "y": 168.6239,
+    "price": 100123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 216,
     "server_id": 10,
     "type": "business",
-    "name": "Лотерейная",
-    "owner": "Young_Way",
+    "name": "Ларек с уличной едой",
+    "owner": "Chukwudubem_Okonkwo",
     "status": "Аукцион",
-    "x": 1288.7,
-    "y": 271.232,
-    "price": 1173600,
+    "x": 2327.86,
+    "y": 2421.25,
+    "price": 220000,
     "district": "Сан-Андреас"
   },
   {
@@ -25740,6 +25728,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 99,
+    "server_id": 10,
+    "type": "business",
+    "name": "Магазин аксессуаров",
+    "owner": "Vulfi_Karleone",
+    "status": "Занято",
+    "x": -2089.11,
+    "y": 84.268,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 100,
     "server_id": 10,
     "type": "business",
@@ -26520,18 +26520,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 216,
-    "server_id": 10,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Chukwudubem_Okonkwo",
-    "status": "Занято",
-    "x": 2327.86,
-    "y": 2421.25,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 217,
     "server_id": 10,
     "type": "business",
@@ -27020,6 +27008,18 @@
     "status": "Занято",
     "x": -2591.49,
     "y": 170.493,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 301,
+    "server_id": 10,
+    "type": "business",
+    "name": "Лотерейная",
+    "owner": "Young_Way",
+    "status": "Занято",
+    "x": 1288.7,
+    "y": 271.232,
     "price": 0,
     "district": "Сан-Андреас"
   },
