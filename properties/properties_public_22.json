@@ -372,18 +372,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 31,
-    "server_id": 22,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Vanek_Kamatov",
-    "status": "Занято",
-    "x": 2110.99,
-    "y": -1244.14,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 32,
     "server_id": 22,
     "type": "house",
@@ -3408,18 +3396,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 284,
-    "server_id": 22,
-    "type": "house",
-    "name": "подснежники",
-    "owner": "[32]Michael_Wright",
-    "status": "Занято",
-    "x": 2462.37,
-    "y": -1011.12,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 285,
     "server_id": 22,
     "type": "house",
@@ -3828,6 +3804,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 319,
+    "server_id": 22,
+    "type": "house",
+    "name": "[$] Zangetsu Monopoly [$]",
+    "owner": "Viper_Darkness",
+    "status": "Занято",
+    "x": 745.127,
+    "y": -556.7839,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 320,
     "server_id": 22,
     "type": "house",
@@ -3860,18 +3848,6 @@
     "status": "Занято",
     "x": 795.195,
     "y": -506.406,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 323,
-    "server_id": 22,
-    "type": "house",
-    "name": "[$] Zangetsu Monopoly [$]",
-    "owner": "Hood_Richh",
-    "status": "Занято",
-    "x": 776.6719,
-    "y": -503.492,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11848,7 +11824,7 @@
     "server_id": 22,
     "type": "house",
     "name": "b a d v i b e [PC]",
-    "owner": "Obladaet_Courage",
+    "owner": "Sergio_Tohok",
     "status": "Занято",
     "x": 2446.82,
     "y": 18.8796,
@@ -12536,18 +12512,6 @@
     "status": "Занято",
     "x": -1831.83,
     "y": 1166.06,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1046,
-    "server_id": 22,
-    "type": "house",
-    "name": "#ОТВЕРНИСЬ",
-    "owner": "Kirill_Usdt",
-    "status": "Занято",
-    "x": -1872.44,
-    "y": 1146.74,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22032,15 +21996,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 319,
+    "id": 31,
+    "server_id": 22,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Vanek_Kamatov",
+    "status": "Аукцион",
+    "x": 2110.99,
+    "y": -1244.14,
+    "price": 300123213,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 284,
+    "server_id": 22,
+    "type": "house",
+    "name": "подснежники",
+    "owner": "[32]Michael_Wright",
+    "status": "Аукцион",
+    "x": 2462.37,
+    "y": -1011.12,
+    "price": 600000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 323,
     "server_id": 22,
     "type": "house",
     "name": "[$] Zangetsu Monopoly [$]",
-    "owner": "Viper_Darkness",
+    "owner": "Hood_Richh",
     "status": "Аукцион",
-    "x": 745.127,
-    "y": -556.7839,
-    "price": 5000000123,
+    "x": 776.6719,
+    "y": -503.492,
+    "price": 5000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1046,
+    "server_id": 22,
+    "type": "house",
+    "name": "#ОТВЕРНИСЬ",
+    "owner": "Kirill_Usdt",
+    "status": "Аукцион",
+    "x": -1872.44,
+    "y": 1146.74,
+    "price": 900000123,
     "district": "Сан-Андреас"
   },
   {
