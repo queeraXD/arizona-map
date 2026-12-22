@@ -4864,7 +4864,7 @@
     "server_id": 25,
     "type": "house",
     "name": "Reok House",
-    "owner": "Ghost_Notte",
+    "owner": "Vanechka_Implored",
     "status": "Занято",
     "x": 1451.08,
     "y": 374.286,
@@ -7944,18 +7944,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 662,
-    "server_id": 25,
-    "type": "house",
-    "name": "Дом яблока",
-    "owner": "ImLeaving_ToTokyo",
-    "status": "Занято",
-    "x": 985.838,
-    "y": 1901.11,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 663,
     "server_id": 25,
     "type": "house",
@@ -9236,6 +9224,18 @@
     "status": "Занято",
     "x": -2594.19,
     "y": 768.164,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 770,
+    "server_id": 25,
+    "type": "house",
+    "name": "Форумник GTA",
+    "owner": "Gyd_Ropouse",
+    "status": "Занято",
+    "x": -2594.19,
+    "y": 785.1649,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11728,7 +11728,7 @@
     "server_id": 25,
     "type": "house",
     "name": "Reok House",
-    "owner": "Ghost_Notte",
+    "owner": "Gyd_Ropouse",
     "status": "Занято",
     "x": -2278.21,
     "y": 768.1019,
@@ -19440,18 +19440,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1623,
-    "server_id": 25,
-    "type": "house",
-    "name": "Qwinside",
-    "owner": "Nash_Gold",
-    "status": "Занято",
-    "x": 99.2854,
-    "y": 1179.52,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1624,
     "server_id": 25,
     "type": "house",
@@ -20584,7 +20572,7 @@
     "server_id": 25,
     "type": "house",
     "name": "Pirates",
-    "owner": "Nikita_Pirate",
+    "owner": "Farmila_Vice",
     "status": "Занято",
     "x": -775.166,
     "y": 2765.4,
@@ -20659,18 +20647,6 @@
     "owner": "Leonardo_Solieri",
     "status": "Занято",
     "x": -760.5659,
-    "y": 2765.4,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1725,
-    "server_id": 25,
-    "type": "house",
-    "name": "Minister’s Hub (Drugs)",
-    "owner": "Vibe_Slang",
-    "status": "Занято",
-    "x": -767.1149,
     "y": 2765.4,
     "price": 0,
     "district": "Сан-Андреас"
@@ -21628,7 +21604,7 @@
     "server_id": 25,
     "type": "house",
     "name": "vpiska 10",
-    "owner": "Ghost_Notte",
+    "owner": "Vanechka_Implored",
     "status": "Занято",
     "x": 2517.04,
     "y": 1674.24,
@@ -23748,15 +23724,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 770,
+    "id": 662,
     "server_id": 25,
     "type": "house",
-    "name": "Форумник GTA",
-    "owner": "Alexey_Mann",
+    "name": "Дом яблока",
+    "owner": "ImLeaving_ToTokyo",
     "status": "Аукцион",
-    "x": -2594.19,
-    "y": 785.1649,
-    "price": 100000000,
+    "x": 985.838,
+    "y": 1901.11,
+    "price": 100000123,
     "district": "Сан-Андреас"
   },
   {
@@ -23768,7 +23744,43 @@
     "status": "Аукцион",
     "x": -302.976,
     "y": 2552.28,
-    "price": 150755555,
+    "price": 150000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1623,
+    "server_id": 25,
+    "type": "house",
+    "name": "Qwinside",
+    "owner": "Nash_Gold",
+    "status": "Аукцион",
+    "x": 99.2854,
+    "y": 1179.52,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1725,
+    "server_id": 25,
+    "type": "house",
+    "name": "Minister’s Hub (Drugs)",
+    "owner": "Vibe_Slang",
+    "status": "Аукцион",
+    "x": -767.1149,
+    "y": 2765.4,
+    "price": 50123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 217,
+    "server_id": 25,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Michael_Rapaport",
+    "status": "Аукцион",
+    "x": 2537.82,
+    "y": 2137.12,
+    "price": 8500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25420,7 +25432,7 @@
     "server_id": 25,
     "type": "business",
     "name": "Закусочная",
-    "owner": "John_Backford",
+    "owner": "[29]Tvoy_Kuper",
     "status": "Занято",
     "x": 2105.21,
     "y": -1806.49,
@@ -26936,18 +26948,6 @@
     "status": "Занято",
     "x": 2327.86,
     "y": 2421.25,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 217,
-    "server_id": 25,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Michael_Rapaport",
-    "status": "Занято",
-    "x": 2537.82,
-    "y": 2137.12,
     "price": 0,
     "district": "Сан-Андреас"
   },

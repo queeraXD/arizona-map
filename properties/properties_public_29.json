@@ -3756,18 +3756,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 313,
-    "server_id": 29,
-    "type": "house",
-    "name": "Первый",
-    "owner": "Thomas_Reed",
-    "status": "Занято",
-    "x": 1939.25,
-    "y": -1066.56,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 314,
     "server_id": 29,
     "type": "house",
@@ -5568,18 +5556,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 464,
-    "server_id": 29,
-    "type": "house",
-    "name": "Подвал + деп условия",
-    "owner": "Ilya_Kruger",
-    "status": "Занято",
-    "x": 2228.91,
-    "y": 654.7739,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 465,
     "server_id": 29,
     "type": "house",
@@ -5900,6 +5876,18 @@
     "status": "Занято",
     "x": 1756.79,
     "y": 66.9654,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 492,
+    "server_id": 29,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Okak_Okak",
+    "status": "Занято",
+    "x": 2042.4,
+    "y": 731.6829,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20076,18 +20064,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1677,
-    "server_id": 29,
-    "type": "house",
-    "name": "heavenly ",
-    "owner": "Nax_Odka",
-    "status": "Занято",
-    "x": 2495.21,
-    "y": -1391.65,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1678,
     "server_id": 29,
     "type": "house",
@@ -21228,14 +21204,26 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 492,
+    "id": 313,
     "server_id": 29,
     "type": "house",
-    "name": "Дом",
-    "owner": "Okak_Okak",
+    "name": "Первый",
+    "owner": "Thomas_Reed",
     "status": "Аукцион",
-    "x": 2042.4,
-    "y": 731.6829,
+    "x": 1939.25,
+    "y": -1066.56,
+    "price": 400000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 464,
+    "server_id": 29,
+    "type": "house",
+    "name": "Подвал + деп условия",
+    "owner": "Ilya_Kruger",
+    "status": "Аукцион",
+    "x": 2228.91,
+    "y": 654.7739,
     "price": 350000000,
     "district": "Сан-Андреас"
   },
@@ -21248,7 +21236,7 @@
     "status": "Аукцион",
     "x": -2017.94,
     "y": 970.2399,
-    "price": 200123123,
+    "price": 188888888,
     "district": "Сан-Андреас"
   },
   {
@@ -21261,6 +21249,18 @@
     "x": 1055.0,
     "y": 2315.2,
     "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1677,
+    "server_id": 29,
+    "type": "house",
+    "name": "heavenly ",
+    "owner": "Nax_Odka",
+    "status": "Аукцион",
+    "x": 2495.21,
+    "y": -1391.65,
+    "price": 400000000,
     "district": "Сан-Андреас"
   },
   {
