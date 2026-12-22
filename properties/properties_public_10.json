@@ -6348,18 +6348,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 529,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "LilDrey_Savchenko",
-    "status": "Занято",
-    "x": 1992.58,
-    "y": 2764.63,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 530,
     "server_id": 10,
     "type": "house",
@@ -7263,7 +7251,7 @@
     "id": 605,
     "server_id": 10,
     "type": "house",
-    "name": "Деп условия",
+    "name": "Жилье Булавки",
     "owner": "Bulava_Chuma",
     "status": "Занято",
     "x": -1577.62,
@@ -7928,18 +7916,6 @@
     "status": "Занято",
     "x": 1030.21,
     "y": 1848.1,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 661,
-    "server_id": 10,
-    "type": "house",
-    "name": "Seansiez House",
-    "owner": "martinerose",
-    "status": "Занято",
-    "x": 984.2689,
-    "y": 1878.91,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9327,7 +9303,7 @@
     "id": 777,
     "server_id": 10,
     "type": "house",
-    "name": "777",
+    "name": "Baltassare 777",
     "owner": "Suro_Baltassare",
     "status": "Занято",
     "x": -2548.71,
@@ -10812,18 +10788,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 902,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "LilDrey_Savchenko",
-    "status": "Занято",
-    "x": -2065.95,
-    "y": 1160.62,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 903,
     "server_id": 10,
     "type": "house",
@@ -11420,18 +11384,6 @@
     "status": "Занято",
     "x": -2159.84,
     "y": 1001.99,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 953,
-    "server_id": 10,
-    "type": "house",
-    "name": "Agressor Family",
-    "owner": "Unwritten_Reply",
-    "status": "Занято",
-    "x": -2160.15,
-    "y": 983.676,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15007,18 +14959,6 @@
     "owner": "Aomine_Kudo",
     "status": "Занято",
     "x": -2321.76,
-    "y": 656.7349,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1252,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "LilDrey_Savchenko",
-    "status": "Занято",
-    "x": -2340.02,
     "y": 656.7349,
     "price": 0,
     "district": "Сан-Андреас"
@@ -22128,6 +22068,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1846,
+    "server_id": 10,
+    "type": "house",
+    "name": "7 лвл лкн",
+    "owner": "Mapk_Parliament",
+    "status": "Занято",
+    "x": 1784.51,
+    "y": 2758.72,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1847,
     "server_id": 10,
     "type": "house",
@@ -23316,6 +23268,66 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 529,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "LilDrey_Savchenko",
+    "status": "Аукцион",
+    "x": 1992.58,
+    "y": 2764.63,
+    "price": 199999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 661,
+    "server_id": 10,
+    "type": "house",
+    "name": "Seansiez House",
+    "owner": "martinerose",
+    "status": "Аукцион",
+    "x": 984.2689,
+    "y": 1878.91,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 902,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "LilDrey_Savchenko",
+    "status": "Аукцион",
+    "x": -2065.95,
+    "y": 1160.62,
+    "price": 199999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 953,
+    "server_id": 10,
+    "type": "house",
+    "name": "Agressor Family",
+    "owner": "Unwritten_Reply",
+    "status": "Аукцион",
+    "x": -2160.15,
+    "y": 983.676,
+    "price": 50123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1252,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "LilDrey_Savchenko",
+    "status": "Аукцион",
+    "x": -2340.02,
+    "y": 656.7349,
+    "price": 199999999,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1810,
     "server_id": 10,
     "type": "house",
@@ -23324,19 +23336,7 @@
     "status": "Аукцион",
     "x": 2492.24,
     "y": -1398.81,
-    "price": 350123123,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1846,
-    "server_id": 10,
-    "type": "house",
-    "name": "7 лвл лкн",
-    "owner": "martinerose",
-    "status": "Аукцион",
-    "x": 1784.51,
-    "y": 2758.72,
-    "price": 10000000,
+    "price": 250123123,
     "district": "Сан-Андреас"
   },
   {
@@ -23361,18 +23361,6 @@
     "x": -2089.11,
     "y": 84.268,
     "price": 300123,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 295,
-    "server_id": 10,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Quantum_Kot",
-    "status": "Аукцион",
-    "x": 2392.56,
-    "y": 2042.21,
-    "price": 8500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25440,6 +25428,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 295,
+    "server_id": 10,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Morty_Trappal",
+    "status": "Занято",
+    "x": 2392.56,
+    "y": 2042.21,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 296,
     "server_id": 10,
     "type": "business",
@@ -26140,7 +26140,7 @@
     "server_id": 10,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Siesta_August",
+    "owner": "Luiso_King",
     "status": "Занято",
     "x": 1521.99,
     "y": -1025.07,
