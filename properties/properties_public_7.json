@@ -3324,6 +3324,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 277,
+    "server_id": 7,
+    "type": "house",
+    "name": "Waldemar_07",
+    "owner": "Manuel_Miutto",
+    "status": "Занято",
+    "x": 2549.37,
+    "y": -1032.24,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 278,
     "server_id": 7,
     "type": "house",
@@ -11096,6 +11108,18 @@
     "status": "Занято",
     "x": -2209.77,
     "y": 1079.99,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 926,
+    "server_id": 7,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Mateo_Obrembo",
+    "status": "Занято",
+    "x": -2228.04,
+    "y": 1079.82,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19888,7 +19912,7 @@
     "server_id": 7,
     "type": "house",
     "name": "ДОМ ФАРМИЛЫ",
-    "owner": "Sanya_Verstappen",
+    "owner": "Gryaznulechka_Shelby",
     "status": "Занято",
     "x": 885.4229,
     "y": 1922.62,
@@ -21216,18 +21240,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1770,
-    "server_id": 7,
-    "type": "house",
-    "name": "Дом Продается",
-    "owner": "Old_Craster",
-    "status": "Занято",
-    "x": 1495.69,
-    "y": 2033.21,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1771,
     "server_id": 7,
     "type": "house",
@@ -21968,18 +21980,6 @@
     "status": "Занято",
     "x": 2794.25,
     "y": 2260.94,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1833,
-    "server_id": 7,
-    "type": "house",
-    "name": "Cvlt",
-    "owner": "Brazilian_Phonk",
-    "status": "Занято",
-    "x": 2794.28,
-    "y": 2268.49,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23300,6 +23300,18 @@
     "status": "Занято",
     "x": 1745.35,
     "y": 2770.02,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1945,
+    "server_id": 7,
+    "type": "house",
+    "name": "Домик N2",
+    "owner": "Akashi_Nevermore",
+    "status": "Занято",
+    "x": 1737.12,
+    "y": 2800.8,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25500,26 +25512,26 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 277,
+    "id": 1770,
     "server_id": 7,
     "type": "house",
-    "name": "Waldemar_07",
-    "owner": "Manuel_Miutto",
+    "name": "Дом Продается",
+    "owner": "Old_Craster",
     "status": "Аукцион",
-    "x": 2549.37,
-    "y": -1032.24,
-    "price": 3700000000,
+    "x": 1495.69,
+    "y": 2033.21,
+    "price": 1990000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 926,
+    "id": 1833,
     "server_id": 7,
     "type": "house",
-    "name": "Дом",
-    "owner": "Eugene_Macedonsky",
+    "name": "Cvlt",
+    "owner": "Brazilian_Phonk",
     "status": "Аукцион",
-    "x": -2228.04,
-    "y": 1079.82,
+    "x": 2794.28,
+    "y": 2268.49,
     "price": 2500000000,
     "district": "Сан-Андреас"
   },
@@ -25528,23 +25540,23 @@
     "server_id": 7,
     "type": "house",
     "name": "БИТОК 5",
-    "owner": "Akashi_Nevermore",
+    "owner": "Grinch_Walker",
     "status": "Аукцион",
     "x": 2541.53,
     "y": 1231.65,
-    "price": 1000000000,
+    "price": 2000000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1945,
+    "id": 54,
     "server_id": 7,
-    "type": "house",
-    "name": "Домик N2",
-    "owner": "Akashi_Nevermore",
+    "type": "business",
+    "name": "Аренда транспорта",
+    "owner": "Chelentano_Vaprosi",
     "status": "Аукцион",
-    "x": 1737.12,
-    "y": 2800.8,
-    "price": 1000000000,
+    "x": 2200.76,
+    "y": 1394.81,
+    "price": 950000,
     "district": "Сан-Андреас"
   },
   {
@@ -27728,18 +27740,6 @@
     "status": "Занято",
     "x": 157.238,
     "y": -1808.59,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 54,
-    "server_id": 7,
-    "type": "business",
-    "name": "Аренда транспорта",
-    "owner": "Chelentano_Vaprosi",
-    "status": "Занято",
-    "x": 2200.76,
-    "y": 1394.81,
     "price": 0,
     "district": "Сан-Андреас"
   },

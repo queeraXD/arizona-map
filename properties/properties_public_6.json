@@ -3204,18 +3204,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 267,
-    "server_id": 6,
-    "type": "house",
-    "name": "BTCF",
-    "owner": "Artemiy_Volkodav",
-    "status": "Занято",
-    "x": 1226.88,
-    "y": -1010.94,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 268,
     "server_id": 6,
     "type": "house",
@@ -4232,6 +4220,18 @@
     "status": "Занято",
     "x": 1290.98,
     "y": -896.9199,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 353,
+    "server_id": 6,
+    "type": "house",
+    "name": "leilahimikat",
+    "owner": "Adams_Russel",
+    "status": "Занято",
+    "x": 1283.53,
+    "y": -897.827,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6748,7 +6748,7 @@
     "server_id": 6,
     "type": "house",
     "name": "DEAD EMPIRE",
-    "owner": "Thomas_Escabaro",
+    "owner": "War_Bandits",
     "status": "Занято",
     "x": 263.622,
     "y": 1171.51,
@@ -7004,6 +7004,18 @@
     "status": "Занято",
     "x": -219.5899,
     "y": 2767.46,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 585,
+    "server_id": 6,
+    "type": "house",
+    "name": "$Новогодний притон$",
+    "owner": "Rich_Honson",
+    "status": "Занято",
+    "x": -306.5914,
+    "y": 2739.557,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -7376,18 +7388,6 @@
     "status": "Занято",
     "x": -884.257,
     "y": 1537.61,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 617,
-    "server_id": 6,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Duxa",
-    "status": "Занято",
-    "x": -881.726,
-    "y": 1532.36,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14016,18 +14016,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1170,
-    "server_id": 6,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Yahtifo_Faradancer",
-    "status": "Занято",
-    "x": -2791.8,
-    "y": -94.7817,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1171,
     "server_id": 6,
     "type": "house",
@@ -17428,7 +17416,7 @@
     "server_id": 6,
     "type": "house",
     "name": "Стассс (3)",
-    "owner": "Boris_Polannov",
+    "owner": "Skezz_Becker",
     "status": "Занято",
     "x": -2372.53,
     "y": 632.3839,
@@ -17440,7 +17428,7 @@
     "server_id": 6,
     "type": "house",
     "name": "Стасс (1)",
-    "owner": "Boris_Polannov",
+    "owner": "Rielta_Status",
     "status": "Занято",
     "x": -2372.53,
     "y": 614.1939,
@@ -22440,18 +22428,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1876,
-    "server_id": 6,
-    "type": "house",
-    "name": "anigilyator",
-    "owner": "Melstroy_Glavni",
-    "status": "Занято",
-    "x": -814.556,
-    "y": 2752.74,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1877,
     "server_id": 6,
     "type": "house",
@@ -22960,7 +22936,7 @@
     "server_id": 6,
     "type": "house",
     "name": "Nevermind <3",
-    "owner": "Rufino_Moreno",
+    "owner": "Crimson_Planet",
     "status": "Занято",
     "x": 2440.7,
     "y": 1215.07,
@@ -24480,27 +24456,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 353,
+    "id": 267,
     "server_id": 6,
     "type": "house",
-    "name": "leilahimikat",
-    "owner": "Bleeding_Mistakes",
+    "name": "BTCF",
+    "owner": "Artemiy_Volkodav",
     "status": "Аукцион",
-    "x": 1283.53,
-    "y": -897.827,
-    "price": 550000123,
+    "x": 1226.88,
+    "y": -1010.94,
+    "price": 500000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 585,
+    "id": 617,
     "server_id": 6,
     "type": "house",
-    "name": "farshmak)",
-    "owner": "Iluxa_Farshmak",
+    "name": "Дом",
+    "owner": "Duxa",
     "status": "Аукцион",
-    "x": -306.5914,
-    "y": 2739.557,
-    "price": 10000123,
+    "x": -881.726,
+    "y": 1532.36,
+    "price": 200200200,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1170,
+    "server_id": 6,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Yahtifo_Faradancer",
+    "status": "Аукцион",
+    "x": -2791.8,
+    "y": -94.7817,
+    "price": 1000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24512,7 +24500,7 @@
     "status": "Аукцион",
     "x": -2542.5,
     "y": 942.7369,
-    "price": 500000000,
+    "price": 400000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24525,6 +24513,18 @@
     "x": 2492.12,
     "y": -1399.07,
     "price": 700000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1876,
+    "server_id": 6,
+    "type": "house",
+    "name": "anigilyator",
+    "owner": "Melstroy_Glavni",
+    "status": "Аукцион",
+    "x": -814.556,
+    "y": 2752.74,
+    "price": 2000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -27676,7 +27676,7 @@
     "server_id": 6,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Andy_Hefner",
+    "owner": "Ryan_Terroblade",
     "status": "Занято",
     "x": 1976.18,
     "y": -1980.19,

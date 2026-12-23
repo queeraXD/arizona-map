@@ -108,18 +108,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 9,
-    "server_id": 3,
-    "type": "house",
-    "name": "Ballas Gang Shit",
-    "owner": "Face_Crimes",
-    "status": "Занято",
-    "x": 2036.07,
-    "y": -1059.32,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 10,
     "server_id": 3,
     "type": "house",
@@ -6696,18 +6684,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 558,
-    "server_id": 3,
-    "type": "house",
-    "name": "rodion.food",
-    "owner": "Vanechka_Implored",
-    "status": "Занято",
-    "x": 312.3569,
-    "y": 1068.43,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 559,
     "server_id": 3,
     "type": "house",
@@ -12364,7 +12340,7 @@
     "server_id": 3,
     "type": "house",
     "name": "Дом",
-    "owner": "Josh_Williams",
+    "owner": "Vanechka_Implored",
     "status": "Занято",
     "x": -2358.69,
     "y": 797.2249,
@@ -12512,6 +12488,18 @@
     "status": "Занято",
     "x": -2168.85,
     "y": 743.288,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1044,
+    "server_id": 3,
+    "type": "house",
+    "name": "Yola house SFMC ",
+    "owner": "Yola_Seckodh",
+    "status": "Занято",
+    "x": -2158.98,
+    "y": 753.583,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19251,8 +19239,8 @@
     "id": 1606,
     "server_id": 3,
     "type": "house",
-    "name": "Zloy_Braz | House 2",
-    "owner": "Zloy_Braz",
+    "name": "горем",
+    "owner": "Like_Strike",
     "status": "Занято",
     "x": 2571.53,
     "y": 719.58,
@@ -19412,18 +19400,6 @@
     "status": "Занято",
     "x": 2526.07,
     "y": 750.096,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1620,
-    "server_id": 3,
-    "type": "house",
-    "name": "Хатка бобра!",
-    "owner": "naldon",
-    "status": "Занято",
-    "x": 2073.31,
-    "y": -965.14,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19796,18 +19772,6 @@
     "status": "Занято",
     "x": 2594.5,
     "y": -1237.95,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1652,
-    "server_id": 3,
-    "type": "house",
-    "name": "Kazakhstan-Astana",
-    "owner": "Maloi_Boy",
-    "status": "Занято",
-    "x": 2601.05,
-    "y": -1233.49,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20612,18 +20576,6 @@
     "status": "Занято",
     "x": 1109.03,
     "y": -1557.39,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1720,
-    "server_id": 3,
-    "type": "house",
-    "name": "Лёнька в Токио",
-    "owner": "Alt_Baza",
-    "status": "Занято",
-    "x": 1112.2,
-    "y": -1557.42,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24000,15 +23952,63 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1044,
+    "id": 9,
     "server_id": 3,
     "type": "house",
-    "name": "Astrom^s family",
-    "owner": "Meme_Coin",
+    "name": "Ballas Gang Shit",
+    "owner": "Face_Crimes",
     "status": "Аукцион",
-    "x": -2158.98,
-    "y": 753.583,
-    "price": 1000000,
+    "x": 2036.07,
+    "y": -1059.32,
+    "price": 1300000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 558,
+    "server_id": 3,
+    "type": "house",
+    "name": "rodion.food",
+    "owner": "Vanechka_Implored",
+    "status": "Аукцион",
+    "x": 312.3569,
+    "y": 1068.43,
+    "price": 800123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1620,
+    "server_id": 3,
+    "type": "house",
+    "name": "Хатка бобра!",
+    "owner": "naldon",
+    "status": "Аукцион",
+    "x": 2073.31,
+    "y": -965.14,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1652,
+    "server_id": 3,
+    "type": "house",
+    "name": "Kazakhstan-Astana",
+    "owner": "Maloi_Boy",
+    "status": "Аукцион",
+    "x": 2601.05,
+    "y": -1233.49,
+    "price": 400123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1720,
+    "server_id": 3,
+    "type": "house",
+    "name": "Лёнька в Токио",
+    "owner": "Alt_Baza",
+    "status": "Аукцион",
+    "x": 1112.2,
+    "y": -1557.42,
+    "price": 7000000000,
     "district": "Сан-Андреас"
   },
   {
