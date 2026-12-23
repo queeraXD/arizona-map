@@ -3736,7 +3736,7 @@
     "server_id": 27,
     "type": "house",
     "name": "BOSS",
-    "owner": "Hyper_Marlboro",
+    "owner": "Warrior_Parker",
     "status": "Занято",
     "x": 1939.25,
     "y": -1066.56,
@@ -4244,18 +4244,6 @@
     "status": "Занято",
     "x": 1288.34,
     "y": -873.7819,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 356,
-    "server_id": 27,
-    "type": "house",
-    "name": "Особняк Блогеров-90 Ютуб ТТ ",
-    "owner": "Moses_Fox",
-    "status": "Занято",
-    "x": 1280.86,
-    "y": -874.83,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -8104,7 +8092,7 @@
     "server_id": 27,
     "type": "house",
     "name": "Хата 1",
-    "owner": "James_Cramer",
+    "owner": "Morph_LIng",
     "status": "Занято",
     "x": 956.921,
     "y": 2270.92,
@@ -9992,18 +9980,6 @@
     "status": "Занято",
     "x": -2281.59,
     "y": 873.2329,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 836,
-    "server_id": 27,
-    "type": "house",
-    "name": "bursa4",
-    "owner": "Vincent_Bakken",
-    "status": "Занято",
-    "x": -2284.87,
-    "y": 849.708,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12572,18 +12548,6 @@
     "status": "Занято",
     "x": -1939.33,
     "y": 1227.54,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1051,
-    "server_id": 27,
-    "type": "house",
-    "name": "ферма №2",
-    "owner": "Ruslan_Marmeladoviy",
-    "status": "Занято",
-    "x": -1955.43,
-    "y": 1222.45,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21216,6 +21180,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1772,
+    "server_id": 27,
+    "type": "house",
+    "name": "майнинг фермочка",
+    "owner": "Timoxa_Park",
+    "status": "Занято",
+    "x": -285.7449,
+    "y": 934.9099,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1773,
     "server_id": 27,
     "type": "house",
@@ -24432,6 +24408,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 356,
+    "server_id": 27,
+    "type": "house",
+    "name": "Особняк Блогеров-90 Ютуб ТТ ",
+    "owner": "Moses_Fox",
+    "status": "Аукцион",
+    "x": 1280.86,
+    "y": -874.83,
+    "price": 550000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 470,
     "server_id": 27,
     "type": "house",
@@ -24440,7 +24428,31 @@
     "status": "Аукцион",
     "x": 2396.87,
     "y": 690.4249,
-    "price": 650000000,
+    "price": 550000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 836,
+    "server_id": 27,
+    "type": "house",
+    "name": "bursa4",
+    "owner": "Vincent_Bakken",
+    "status": "Аукцион",
+    "x": -2284.87,
+    "y": 849.708,
+    "price": 450000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1051,
+    "server_id": 27,
+    "type": "house",
+    "name": "ферма №2",
+    "owner": "Warrior_Parker",
+    "status": "Аукцион",
+    "x": -1955.43,
+    "y": 1222.45,
+    "price": 450000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24456,15 +24468,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1772,
+    "id": 175,
     "server_id": 27,
-    "type": "house",
-    "name": "майнинг фермочка",
-    "owner": "Artem_Orlov",
+    "type": "business",
+    "name": "Магазин 24/7",
+    "owner": "Cold_Goodnes",
     "status": "Аукцион",
-    "x": -285.7449,
-    "y": 934.9099,
-    "price": 20123123,
+    "x": 1136.02,
+    "y": -897.176,
+    "price": 800000,
     "district": "Сан-Андреас"
   },
   {
@@ -25268,18 +25280,6 @@
     "status": "Занято",
     "x": 2411.93,
     "y": -1548.68,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 175,
-    "server_id": 27,
-    "type": "business",
-    "name": "Магазин 24/7",
-    "owner": "Cold_Goodnes",
-    "status": "Занято",
-    "x": 1136.02,
-    "y": -897.176,
     "price": 0,
     "district": "Сан-Андреас"
   },

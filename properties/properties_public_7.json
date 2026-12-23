@@ -6159,8 +6159,8 @@
     "id": 513,
     "server_id": 7,
     "type": "house",
-    "name": "--FIRST Empire--",
-    "owner": "Katsu_Schulz",
+    "name": "Порядочное заведение",
+    "owner": "Infy_Makafon",
     "status": "Занято",
     "x": 1548.62,
     "y": 2125.54,
@@ -11392,7 +11392,7 @@
     "server_id": 7,
     "type": "house",
     "name": "Домик N5",
-    "owner": "Zero_Unofficial",
+    "owner": "Brazilian_Phonk",
     "status": "Занято",
     "x": -2239.15,
     "y": 980.637,
@@ -23172,18 +23172,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1932,
-    "server_id": 7,
-    "type": "house",
-    "name": "БИТОК 5",
-    "owner": "Akashi_Nevermore",
-    "status": "Занято",
-    "x": 2541.53,
-    "y": 1231.65,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1933,
     "server_id": 7,
     "type": "house",
@@ -23324,18 +23312,6 @@
     "status": "Занято",
     "x": 1745.35,
     "y": 2770.02,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1945,
-    "server_id": 7,
-    "type": "house",
-    "name": "Домик N2",
-    "owner": "Akashi_Nevermore",
-    "status": "Занято",
-    "x": 1737.12,
-    "y": 2800.8,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23492,6 +23468,18 @@
     "status": "Занято",
     "x": 2492.19,
     "y": -1398.81,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1959,
+    "server_id": 7,
+    "type": "house",
+    "name": "СИНЯК",
+    "owner": "Ivan_Boston",
+    "status": "Занято",
+    "x": 2476.45,
+    "y": -1391.66,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25536,15 +25524,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1959,
+    "id": 1932,
     "server_id": 7,
     "type": "house",
-    "name": "СИНЯК",
-    "owner": "Ivan_Boston",
+    "name": "БИТОК 5",
+    "owner": "Akashi_Nevermore",
     "status": "Аукцион",
-    "x": 2476.45,
-    "y": -1391.66,
-    "price": 2300000000,
+    "x": 2541.53,
+    "y": 1231.65,
+    "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1945,
+    "server_id": 7,
+    "type": "house",
+    "name": "Домик N2",
+    "owner": "Akashi_Nevermore",
+    "status": "Аукцион",
+    "x": 1737.12,
+    "y": 2800.8,
+    "price": 2000000000,
     "district": "Сан-Андреас"
   },
   {
