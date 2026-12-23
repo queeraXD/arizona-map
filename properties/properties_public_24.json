@@ -5628,18 +5628,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 470,
-    "server_id": 24,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Daimler_Brooks",
-    "status": "Занято",
-    "x": 2396.87,
-    "y": 690.4249,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 471,
     "server_id": 24,
     "type": "house",
@@ -6452,18 +6440,6 @@
     "status": "Занято",
     "x": 2056.57,
     "y": 2664.97,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 539,
-    "server_id": 24,
-    "type": "house",
-    "name": "Daimler Home",
-    "owner": "Daimler_Brooks",
-    "status": "Занято",
-    "x": 2037.05,
-    "y": 2663.99,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -7772,18 +7748,6 @@
     "status": "Занято",
     "x": 2448.76,
     "y": 689.794,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 649,
-    "server_id": 24,
-    "type": "house",
-    "name": " 10",
-    "owner": "Daimler_Brooks",
-    "status": "Занято",
-    "x": 2450.27,
-    "y": 662.578,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11784,6 +11748,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 984,
+    "server_id": 24,
+    "type": "house",
+    "name": "Bohdan Oxae",
+    "owner": "Beve_Cardinale",
+    "status": "Занято",
+    "x": -258.97,
+    "y": 1083.44,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 985,
     "server_id": 24,
     "type": "house",
@@ -15368,18 +15344,6 @@
     "status": "Занято",
     "x": -2619.46,
     "y": -153.451,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1284,
-    "server_id": 24,
-    "type": "house",
-    "name": "Дом шахтера Карлоса",
-    "owner": "Deead_Mouse",
-    "status": "Занято",
-    "x": -2620.8,
-    "y": -146.212,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19692,18 +19656,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1644,
-    "server_id": 24,
-    "type": "house",
-    "name": "#PLUGG Village",
-    "owner": "Daimler_Brooks",
-    "status": "Занято",
-    "x": 2473.24,
-    "y": -1383.66,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1645,
     "server_id": 24,
     "type": "house",
@@ -20355,8 +20307,8 @@
     "id": 1700,
     "server_id": 24,
     "type": "house",
-    "name": "Дом",
-    "owner": "Vasya_Pukin",
+    "name": "Армстронг",
+    "owner": "Lui_Armstrong",
     "status": "Занято",
     "x": 2495.46,
     "y": -1366.2,
@@ -20612,6 +20564,18 @@
     "status": "Занято",
     "x": 1730.98,
     "y": 2823.46,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1722,
+    "server_id": 24,
+    "type": "house",
+    "name": "DIAVOLO",
+    "owner": "Gustafplug_Diavolo",
+    "status": "Занято",
+    "x": 1803.48,
+    "y": 2855.58,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22016,31 +21980,67 @@
     "status": "Аукцион",
     "x": 2257.17,
     "y": -1643.95,
-    "price": 1500000000,
+    "price": 1450000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 984,
+    "id": 470,
     "server_id": 24,
     "type": "house",
-    "name": "Bohdan Oxae",
-    "owner": "Государство",
+    "name": "Дом",
+    "owner": "Daimler_Brooks",
     "status": "Аукцион",
-    "x": -258.97,
-    "y": 1083.44,
-    "price": 10000000,
+    "x": 2396.87,
+    "y": 690.4249,
+    "price": 1000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1722,
+    "id": 539,
     "server_id": 24,
     "type": "house",
-    "name": "By Spirit<3",
-    "owner": "Государство",
+    "name": "Daimler Home",
+    "owner": "Daimler_Brooks",
     "status": "Аукцион",
-    "x": 1803.48,
-    "y": 2855.58,
-    "price": 10000000,
+    "x": 2037.05,
+    "y": 2663.99,
+    "price": 1000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 649,
+    "server_id": 24,
+    "type": "house",
+    "name": "daimlers",
+    "owner": "Daimler_Brooks",
+    "status": "Аукцион",
+    "x": 2450.27,
+    "y": 662.578,
+    "price": 1000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1284,
+    "server_id": 24,
+    "type": "house",
+    "name": "Дом шахтера Карлоса",
+    "owner": "Deead_Mouse",
+    "status": "Аукцион",
+    "x": -2620.8,
+    "y": -146.212,
+    "price": 250000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1644,
+    "server_id": 24,
+    "type": "house",
+    "name": "#PLUGG Village",
+    "owner": "Daimler_Brooks",
+    "status": "Аукцион",
+    "x": 2473.24,
+    "y": -1383.66,
+    "price": 1000000,
     "district": "Сан-Андреас"
   },
   {

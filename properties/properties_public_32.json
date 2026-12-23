@@ -1500,18 +1500,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 125,
-    "server_id": 32,
-    "type": "house",
-    "name": "Clemente Sicilian Mafia",
-    "owner": "Alberto_Clemente",
-    "status": "Занято",
-    "x": 1851.87,
-    "y": -2135.13,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 126,
     "server_id": 32,
     "type": "house",
@@ -3016,7 +3004,7 @@
     "server_id": 32,
     "type": "house",
     "name": "New Year",
-    "owner": "Jonny_Bravo",
+    "owner": "Max_Hill",
     "status": "Занято",
     "x": 2480.55,
     "y": 126.995,
@@ -5848,7 +5836,7 @@
     "server_id": 32,
     "type": "house",
     "name": "Дом",
-    "owner": "Valera_Tank",
+    "owner": "Godskin_Apostle",
     "status": "Занято",
     "x": 2094.08,
     "y": 774.7,
@@ -12444,6 +12432,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1042,
+    "server_id": 32,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Christopher_Kennett",
+    "status": "Занято",
+    "x": -1742.51,
+    "y": 1174.37,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1043,
     "server_id": 32,
     "type": "house",
@@ -12824,18 +12824,6 @@
     "status": "Занято",
     "x": -2900.33,
     "y": 1073.81,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1075,
-    "server_id": 32,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Mario_Versetti",
-    "status": "Занято",
-    "x": -2900.45,
-    "y": 1056.92,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -13972,7 +13960,7 @@
     "server_id": 32,
     "type": "house",
     "name": "Дом",
-    "owner": "Valera_Tank",
+    "owner": "html",
     "status": "Занято",
     "x": -970.8699,
     "y": -1877.33,
@@ -14764,7 +14752,7 @@
     "server_id": 32,
     "type": "house",
     "name": "France",
-    "owner": "Alberto_France",
+    "owner": "Andrew_France",
     "status": "Занято",
     "x": -2433.03,
     "y": 1264.16,
@@ -16052,6 +16040,18 @@
     "status": "Занято",
     "x": 1646.47,
     "y": 2569.59,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1344,
+    "server_id": 32,
+    "type": "house",
+    "name": "Oushen",
+    "owner": "Brus_Oushen",
+    "status": "Занято",
+    "x": 1623.48,
+    "y": 2567.34,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18816,6 +18816,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1604,
+    "server_id": 32,
+    "type": "house",
+    "name": "хата для жизни",
+    "owner": "Kenji_Yamasaki",
+    "status": "Занято",
+    "x": 1751.38,
+    "y": 2747.33,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1605,
     "server_id": 32,
     "type": "house",
@@ -19852,7 +19864,7 @@
     "server_id": 32,
     "type": "house",
     "name": "chilld famq",
-    "owner": "Shi_Fa",
+    "owner": "Social_Superiority",
     "status": "Занято",
     "x": 1110.52,
     "y": -1554.05,
@@ -21348,18 +21360,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1816,
-    "server_id": 32,
-    "type": "house",
-    "name": "1816",
-    "owner": "Sam_Kings",
-    "status": "Занято",
-    "x": 2651.65,
-    "y": 1978.84,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1817,
     "server_id": 32,
     "type": "house",
@@ -22476,6 +22476,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 125,
+    "server_id": 32,
+    "type": "house",
+    "name": "MS 13",
+    "owner": "Alberto_Clemente",
+    "status": "Аукцион",
+    "x": 1851.87,
+    "y": -2135.13,
+    "price": 3000000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 834,
     "server_id": 32,
     "type": "house",
@@ -22484,43 +22496,55 @@
     "status": "Аукцион",
     "x": -2233.89,
     "y": 849.1599,
-    "price": 1380555123,
+    "price": 1300123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1042,
+    "id": 1075,
     "server_id": 32,
     "type": "house",
     "name": "Дом",
-    "owner": "Destonium_Laminos",
+    "owner": "Mario_Versetti",
     "status": "Аукцион",
-    "x": -1742.51,
-    "y": 1174.37,
-    "price": 500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1344,
-    "server_id": 32,
-    "type": "house",
-    "name": "123",
-    "owner": "Kirill_Nikolov",
-    "status": "Аукцион",
-    "x": 1623.48,
-    "y": 2567.34,
+    "x": -2900.45,
+    "y": 1056.92,
     "price": 1000000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1604,
+    "id": 1816,
     "server_id": 32,
     "type": "house",
-    "name": "Rockefellers House",
-    "owner": "Carl_Jhonson",
+    "name": "1816",
+    "owner": "Sam_Kings",
     "status": "Аукцион",
-    "x": 1751.38,
-    "y": 2747.33,
-    "price": 1000000000,
+    "x": 2651.65,
+    "y": 1978.84,
+    "price": 600000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 196,
+    "server_id": 32,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Karen_Monolit",
+    "status": "Аукцион",
+    "x": -2681.61,
+    "y": 583.93,
+    "price": 450000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 201,
+    "server_id": 32,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "html",
+    "status": "Аукцион",
+    "x": -104.79,
+    "y": -309.98,
+    "price": 9000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25252,7 +25276,7 @@
     "server_id": 32,
     "type": "business",
     "name": "Отель",
-    "owner": "Logan_Remington",
+    "owner": "Apollo_Solution",
     "status": "Занято",
     "x": -2412.91,
     "y": 350.083,
@@ -25524,18 +25548,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 196,
-    "server_id": 32,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Karen_Monolit",
-    "status": "Занято",
-    "x": -2681.61,
-    "y": 583.93,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 197,
     "server_id": 32,
     "type": "business",
@@ -25580,18 +25592,6 @@
     "status": "Занято",
     "x": -1983.44,
     "y": 127.66,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 201,
-    "server_id": 32,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "html",
-    "status": "Занято",
-    "x": -104.79,
-    "y": -309.98,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -26020,7 +26020,7 @@
     "server_id": 32,
     "type": "business",
     "name": "Нефтевышка",
-    "owner": "Papa_Doma",
+    "owner": "Spoof_Octane",
     "status": "Занято",
     "x": -1084.85,
     "y": -3129.33,
