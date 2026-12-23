@@ -5652,18 +5652,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 472,
-    "server_id": 23,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Sport_Smen",
-    "status": "Занято",
-    "x": 2369.06,
-    "y": 734.939,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 473,
     "server_id": 23,
     "type": "house",
@@ -7252,7 +7240,7 @@
     "server_id": 23,
     "type": "house",
     "name": "притон спайса 2",
-    "owner": "Spice_Gold",
+    "owner": "Nicotine_Dealer",
     "status": "Занято",
     "x": -1577.62,
     "y": 2686.93,
@@ -7824,6 +7812,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 653,
+    "server_id": 23,
+    "type": "house",
+    "name": "boss",
+    "owner": "Sensational_Event",
+    "status": "Занято",
+    "x": 1977.75,
+    "y": 677.4,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 654,
     "server_id": 23,
     "type": "house",
@@ -8036,18 +8036,6 @@
     "status": "Занято",
     "x": 1085.88,
     "y": 2000.85,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 672,
-    "server_id": 23,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Ghost_Skywalker",
-    "status": "Занято",
-    "x": 1084.59,
-    "y": 1976.83,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20452,7 +20440,7 @@
     "server_id": 23,
     "type": "house",
     "name": "Одинокий Дом...",
-    "owner": "Bruno_Hiko",
+    "owner": "Swaga_Self",
     "status": "Занято",
     "x": 793.4169,
     "y": 1991.83,
@@ -21156,15 +21144,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 653,
+    "id": 472,
     "server_id": 23,
     "type": "house",
-    "name": "boss",
-    "owner": "Sensational_Event",
+    "name": "Дом",
+    "owner": "Sport_Smen",
     "status": "Аукцион",
-    "x": 1977.75,
-    "y": 677.4,
-    "price": 200000000,
+    "x": 2369.06,
+    "y": 734.939,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 672,
+    "server_id": 23,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Ghost_Skywalker",
+    "status": "Аукцион",
+    "x": 1084.59,
+    "y": 1976.83,
+    "price": 550000000,
     "district": "Сан-Андреас"
   },
   {
