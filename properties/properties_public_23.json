@@ -5652,6 +5652,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 473,
+    "server_id": 23,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Laptopik_Dragonborn",
+    "status": "Занято",
+    "x": 2368.67,
+    "y": 690.205,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 474,
     "server_id": 23,
     "type": "house",
@@ -5768,6 +5780,18 @@
     "status": "Занято",
     "x": 2177.57,
     "y": 735.885,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 484,
+    "server_id": 23,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Lovec_Domikov",
+    "status": "Занято",
+    "x": 2177.28,
+    "y": 690.3499,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -7788,18 +7812,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 653,
-    "server_id": 23,
-    "type": "house",
-    "name": "boss",
-    "owner": "Sensational_Event",
-    "status": "Занято",
-    "x": 1977.75,
-    "y": 677.4,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 654,
     "server_id": 23,
     "type": "house",
@@ -8372,18 +8384,6 @@
     "status": "Занято",
     "x": 1454.23,
     "y": 2525.59,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 703,
-    "server_id": 23,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Fifty_Mexico",
-    "status": "Занято",
-    "x": 1503.29,
-    "y": 2567.72,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -16248,18 +16248,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1361,
-    "server_id": 23,
-    "type": "house",
-    "name": "[SF] mateyko | dep ysl no garag",
-    "owner": "Sensational_Event",
-    "status": "Занято",
-    "x": -2790.24,
-    "y": -168.25,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1362,
     "server_id": 23,
     "type": "house",
@@ -17692,7 +17680,7 @@
     "server_id": 23,
     "type": "house",
     "name": "$ripper$",
-    "owner": "Pay_PalFrod",
+    "owner": "Cold_Trendsetter",
     "status": "Занято",
     "x": 885.424,
     "y": 2346.05,
@@ -19256,6 +19244,18 @@
     "status": "Занято",
     "x": 2541.52,
     "y": 1215.03,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1612,
+    "server_id": 23,
+    "type": "house",
+    "name": "Romance",
+    "owner": "Rielta_Status",
+    "status": "Занято",
+    "x": 2537.03,
+    "y": 1211.17,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21108,27 +21108,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 473,
+    "id": 653,
     "server_id": 23,
     "type": "house",
-    "name": "Дом",
-    "owner": "Rielta_Status",
+    "name": "boss",
+    "owner": "Sensational_Event",
     "status": "Аукцион",
-    "x": 2368.67,
-    "y": 690.205,
-    "price": 100000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 484,
-    "server_id": 23,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Lovec_Domikov",
-    "status": "Аукцион",
-    "x": 2177.28,
-    "y": 690.3499,
-    "price": 300000000,
+    "x": 1977.75,
+    "y": 677.4,
+    "price": 200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -21144,6 +21132,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 703,
+    "server_id": 23,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Fifty_Mexico",
+    "status": "Аукцион",
+    "x": 1503.29,
+    "y": 2567.72,
+    "price": 300123132,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1267,
     "server_id": 23,
     "type": "house",
@@ -21156,27 +21156,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1612,
+    "id": 1361,
     "server_id": 23,
     "type": "house",
-    "name": "Romance",
-    "owner": "Rielta_Status",
+    "name": "[SF] mateyko | dep ysl no garag",
+    "owner": "Sensational_Event",
     "status": "Аукцион",
-    "x": 2537.03,
-    "y": 1211.17,
-    "price": 50123123,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 88,
-    "server_id": 23,
-    "type": "business",
-    "name": "Бар",
-    "owner": "Desp_Palladin",
-    "status": "Аукцион",
-    "x": -36.098,
-    "y": 2349.65,
-    "price": 10000000000,
+    "x": -2790.24,
+    "y": -168.25,
+    "price": 200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -21440,6 +21428,18 @@
     "status": "Занято",
     "x": -91.2371,
     "y": 1188.43,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 88,
+    "server_id": 23,
+    "type": "business",
+    "name": "Бар",
+    "owner": "Desp_Palladin",
+    "status": "Занято",
+    "x": -36.098,
+    "y": 2349.65,
     "price": 0,
     "district": "Сан-Андреас"
   },

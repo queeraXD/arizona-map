@@ -7012,7 +7012,7 @@
     "server_id": 21,
     "type": "house",
     "name": "Дом",
-    "owner": "Vanek_Ofisnik",
+    "owner": "Moskovskij_Kokain",
     "status": "Занято",
     "x": -219.5899,
     "y": 2767.46,
@@ -7392,6 +7392,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 617,
+    "server_id": 21,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Atlantic_Runner",
+    "status": "Занято",
+    "x": -881.726,
+    "y": 1532.36,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 618,
     "server_id": 21,
     "type": "house",
@@ -7736,18 +7748,6 @@
     "status": "Занято",
     "x": 2450.36,
     "y": 714.341,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 647,
-    "server_id": 21,
-    "type": "house",
-    "name": "Mobile °°°Eduard",
-    "owner": "Moskovskij_Kokain",
-    "status": "Занято",
-    "x": 2450.15,
-    "y": 742.632,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9552,18 +9552,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 798,
-    "server_id": 21,
-    "type": "house",
-    "name": "логово Crimson",
-    "owner": "Kosynoki_Rambery",
-    "status": "Занято",
-    "x": -2368.82,
-    "y": 763.504,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 799,
     "server_id": 21,
     "type": "house",
@@ -10172,6 +10160,18 @@
     "status": "Занято",
     "x": -2158.05,
     "y": 1148.62,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 850,
+    "server_id": 21,
+    "type": "house",
+    "name": "Denastia Monopoly",
+    "owner": "Slava_Tesla",
+    "status": "Занято",
+    "x": -2222.18,
+    "y": 1163.98,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19716,18 +19716,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1647,
-    "server_id": 21,
-    "type": "house",
-    "name": "майнинг 10 lvl",
-    "owner": "Kosynoki_Rambery",
-    "status": "Занято",
-    "x": 2517.04,
-    "y": 1674.07,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1648,
     "server_id": 21,
     "type": "house",
@@ -21908,31 +21896,43 @@
     "status": "Аукцион",
     "x": -604.3229,
     "y": 2716.72,
-    "price": 220000000,
+    "price": 170000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 617,
+    "id": 647,
     "server_id": 21,
     "type": "house",
-    "name": "Дом",
-    "owner": "Atlantic_Runner",
+    "name": "boss",
+    "owner": "Moskovskij_Kokain",
     "status": "Аукцион",
-    "x": -881.726,
-    "y": 1532.36,
-    "price": 100123123,
+    "x": 2450.15,
+    "y": 742.632,
+    "price": 25123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 850,
+    "id": 798,
     "server_id": 21,
     "type": "house",
-    "name": "Denastia Monopoly",
-    "owner": "Slava_Tesla",
+    "name": "логово Crimson",
+    "owner": "Kosynoki_Rambery",
     "status": "Аукцион",
-    "x": -2222.18,
-    "y": 1163.98,
-    "price": 399000000,
+    "x": -2368.82,
+    "y": 763.504,
+    "price": 150000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1647,
+    "server_id": 21,
+    "type": "house",
+    "name": "майнинг 10 lvl",
+    "owner": "Kosynoki_Rambery",
+    "status": "Аукцион",
+    "x": 2517.04,
+    "y": 1674.07,
+    "price": 150000000,
     "district": "Сан-Андреас"
   },
   {
