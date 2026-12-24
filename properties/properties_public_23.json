@@ -4923,7 +4923,7 @@
     "id": 410,
     "server_id": 23,
     "type": "house",
-    "name": "Darkside",
+    "name": "Smirnov",
     "owner": "Diego_Smirnov",
     "status": "Занято",
     "x": 1402.4,
@@ -4976,6 +4976,18 @@
     "status": "Занято",
     "x": 1469.66,
     "y": 351.2609,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 415,
+    "server_id": 23,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Kingdom_Drill",
+    "status": "Занято",
+    "x": 1296.8,
+    "y": 190.1719,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -5532,6 +5544,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 462,
+    "server_id": 23,
+    "type": "house",
+    "name": "Hall FAMILIES",
+    "owner": "Tony_Hall",
+    "status": "Занято",
+    "x": 2178.13,
+    "y": 655.619,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 463,
     "server_id": 23,
     "type": "house",
@@ -5643,35 +5667,11 @@
     "id": 472,
     "server_id": 23,
     "type": "house",
-    "name": "Дом",
+    "name": "Хата 1",
     "owner": "Master_Card",
     "status": "Занято",
     "x": 2369.06,
     "y": 734.939,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 473,
-    "server_id": 23,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Laptopik_Dragonborn",
-    "status": "Занято",
-    "x": 2368.67,
-    "y": 690.205,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 474,
-    "server_id": 23,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Topi_Mira",
-    "status": "Занято",
-    "x": 2346.36,
-    "y": 691.747,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6516,18 +6516,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 545,
-    "server_id": 23,
-    "type": "house",
-    "name": "Lonely",
-    "owner": "Leha_Paws",
-    "status": "Занято",
-    "x": -36.0457,
-    "y": 1115.65,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 546,
     "server_id": 23,
     "type": "house",
@@ -6795,7 +6783,7 @@
     "id": 568,
     "server_id": 23,
     "type": "house",
-    "name": "Moldovan",
+    "name": "VivaHouse",
     "owner": "Vii_Vauser",
     "status": "Занято",
     "x": 386.686,
@@ -7812,6 +7800,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 653,
+    "server_id": 23,
+    "type": "house",
+    "name": "boss",
+    "owner": "Sensational_Event",
+    "status": "Занято",
+    "x": 1977.75,
+    "y": 677.4,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 654,
     "server_id": 23,
     "type": "house",
@@ -8552,18 +8552,6 @@
     "status": "Занято",
     "x": 1627.09,
     "y": 2711.79,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 718,
-    "server_id": 23,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Laptopik_Dragonborn",
-    "status": "Занято",
-    "x": 1599.4,
-    "y": 2757.09,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9528,18 +9516,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 799,
-    "server_id": 23,
-    "type": "house",
-    "name": "Домик Ады",
-    "owner": "Crimson_Planet",
-    "status": "Занято",
-    "x": -2372.53,
-    "y": 784.028,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 800,
     "server_id": 23,
     "type": "house",
@@ -9992,18 +9968,6 @@
     "status": "Занято",
     "x": -2285.11,
     "y": 829.252,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 838,
-    "server_id": 23,
-    "type": "house",
-    "name": "ДОМ ПЕНСИОНЕРА МИШИ",
-    "owner": "Raf_Absolute",
-    "status": "Занято",
-    "x": -2168.28,
-    "y": 1107.37,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12400,7 +12364,7 @@
     "server_id": 23,
     "type": "house",
     "name": "Moskovv",
-    "owner": "[17]Anna_Skywalker",
+    "owner": "Anuta_Skywalker",
     "status": "Занято",
     "x": -1732.18,
     "y": 1114.92,
@@ -15915,8 +15879,8 @@
     "id": 1333,
     "server_id": 23,
     "type": "house",
-    "name": "Майнинг/Депп",
-    "owner": "CoMoB",
+    "name": "40 squad",
+    "owner": "Iceground_Nightmare",
     "status": "Занято",
     "x": 1550.54,
     "y": 2846.08,
@@ -16244,6 +16208,18 @@
     "status": "Занято",
     "x": -2112.52,
     "y": 823.556,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1361,
+    "server_id": 23,
+    "type": "house",
+    "name": "[SF] mateyko | dep ysl no garag",
+    "owner": "Sensational_Event",
+    "status": "Занято",
+    "x": -2790.24,
+    "y": -168.25,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21084,39 +21060,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 415,
+    "id": 473,
     "server_id": 23,
     "type": "house",
     "name": "Дом",
-    "owner": "Kingdom_Drill",
+    "owner": "Laptopik_Dragonborn",
     "status": "Аукцион",
-    "x": 1296.8,
-    "y": 190.1719,
-    "price": 100100100,
+    "x": 2368.67,
+    "y": 690.205,
+    "price": 199000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 462,
+    "id": 474,
     "server_id": 23,
     "type": "house",
-    "name": "Hall FAMILIES",
-    "owner": "Tony_Hall",
+    "name": "Дом",
+    "owner": "Topi_Mira",
     "status": "Аукцион",
-    "x": 2178.13,
-    "y": 655.619,
-    "price": 400000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 653,
-    "server_id": 23,
-    "type": "house",
-    "name": "boss",
-    "owner": "Sensational_Event",
-    "status": "Аукцион",
-    "x": 1977.75,
-    "y": 677.4,
+    "x": 2346.36,
+    "y": 691.747,
     "price": 200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 545,
+    "server_id": 23,
+    "type": "house",
+    "name": "Lonely",
+    "owner": "Leha_Paws",
+    "status": "Аукцион",
+    "x": -36.0457,
+    "y": 1115.65,
+    "price": 740000000,
     "district": "Сан-Андреас"
   },
   {
@@ -21140,7 +21116,43 @@
     "status": "Аукцион",
     "x": 1503.29,
     "y": 2567.72,
-    "price": 300123132,
+    "price": 250123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 718,
+    "server_id": 23,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Laptopik_Dragonborn",
+    "status": "Аукцион",
+    "x": 1599.4,
+    "y": 2757.09,
+    "price": 299000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 799,
+    "server_id": 23,
+    "type": "house",
+    "name": "Домик Ады",
+    "owner": "Crimson_Planet",
+    "status": "Аукцион",
+    "x": -2372.53,
+    "y": 784.028,
+    "price": 1231231,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 838,
+    "server_id": 23,
+    "type": "house",
+    "name": "ДОМ ПЕНСИОНЕРА МИШИ",
+    "owner": "Raf_Absolute",
+    "status": "Аукцион",
+    "x": -2168.28,
+    "y": 1107.37,
+    "price": 50123123,
     "district": "Сан-Андреас"
   },
   {
@@ -21156,15 +21168,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1361,
+    "id": 313,
     "server_id": 23,
-    "type": "house",
-    "name": "[SF] mateyko | dep ysl no garag",
-    "owner": "Sensational_Event",
+    "type": "business",
+    "name": "Body Shop",
+    "owner": "Aurora_Doberman",
     "status": "Аукцион",
-    "x": -2790.24,
-    "y": -168.25,
-    "price": 200000000,
+    "x": 1332.48,
+    "y": -1120.468,
+    "price": 9500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24968,18 +24980,6 @@
     "status": "Занято",
     "x": 641.4393,
     "y": -494.824,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 313,
-    "server_id": 23,
-    "type": "business",
-    "name": "Body Shop",
-    "owner": "Aurora_Doberman",
-    "status": "Занято",
-    "x": 1332.48,
-    "y": -1120.468,
     "price": 0,
     "district": "Сан-Андреас"
   },

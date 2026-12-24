@@ -10116,18 +10116,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 843,
-    "server_id": 2,
-    "type": "house",
-    "name": "турбововчик556",
-    "owner": "Vlladllen_Poplav",
-    "status": "Занято",
-    "x": -2402.26,
-    "y": 829.2269,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 844,
     "server_id": 2,
     "type": "house",
@@ -11259,8 +11247,8 @@
     "id": 939,
     "server_id": 2,
     "type": "house",
-    "name": "Fallison&Proofkin&prok Corp.",
-    "owner": "Sos_Kititsa",
+    "name": "Соляра",
+    "owner": "Mast_Fleur",
     "status": "Занято",
     "x": 2488.13,
     "y": -1135.24,
@@ -12276,6 +12264,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1024,
+    "server_id": 2,
+    "type": "house",
+    "name": "Домик у Моря",
+    "owner": "Jones_Slou",
+    "status": "Занято",
+    "x": -2871.75,
+    "y": 697.921,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1025,
     "server_id": 2,
     "type": "house",
@@ -12824,18 +12824,6 @@
     "status": "Занято",
     "x": -2282.42,
     "y": 1070.3,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1071,
-    "server_id": 2,
-    "type": "house",
-    "name": "боблена",
-    "owner": "Vlladllen_Poplav",
-    "status": "Занято",
-    "x": -2282.31,
-    "y": 1023.17,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15580,7 +15568,7 @@
     "server_id": 2,
     "type": "house",
     "name": "Юкин хаус",
-    "owner": "Misha_Prinson",
+    "owner": "Stable_Diffusion",
     "status": "Занято",
     "x": -2511.71,
     "y": 1045.32,
@@ -16452,18 +16440,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1373,
-    "server_id": 2,
-    "type": "house",
-    "name": "Bop",
-    "owner": "Danya_Corson",
-    "status": "Занято",
-    "x": 2608.15,
-    "y": -1211.64,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1374,
     "server_id": 2,
     "type": "house",
@@ -16604,30 +16580,6 @@
     "status": "Занято",
     "x": 2601.05,
     "y": -1216.28,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1386,
-    "server_id": 2,
-    "type": "house",
-    "name": "Changretta fam",
-    "owner": "Vincente_Changretta",
-    "status": "Занято",
-    "x": 2594.5,
-    "y": -1211.86,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1387,
-    "server_id": 2,
-    "type": "house",
-    "name": "Changretta fam",
-    "owner": "Vincente_Changretta",
-    "status": "Занято",
-    "x": 2601.05,
-    "y": -1203.01,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18968,18 +18920,6 @@
     "status": "Занято",
     "x": -2238.79,
     "y": 998.76,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1583,
-    "server_id": 2,
-    "type": "house",
-    "name": "Продаю сразу 3",
-    "owner": "[05]Wonder_Full",
-    "status": "Занято",
-    "x": -2282.42,
-    "y": 999.3859,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22884,18 +22824,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1913,
-    "server_id": 2,
-    "type": "house",
-    "name": "DamqueHouse",
-    "owner": "Sirius_Cybernetik",
-    "status": "Занято",
-    "x": 2623.65,
-    "y": 2074.78,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1914,
     "server_id": 2,
     "type": "house",
@@ -23952,14 +23880,86 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1024,
+    "id": 843,
     "server_id": 2,
     "type": "house",
-    "name": "Домик у Моря",
+    "name": "турбововчик556",
+    "owner": "Vlladllen_Poplav",
+    "status": "Аукцион",
+    "x": -2402.26,
+    "y": 829.2269,
+    "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1071,
+    "server_id": 2,
+    "type": "house",
+    "name": "боблена",
+    "owner": "Vlladllen_Poplav",
+    "status": "Аукцион",
+    "x": -2282.31,
+    "y": 1023.17,
+    "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1373,
+    "server_id": 2,
+    "type": "house",
+    "name": "Bop",
+    "owner": "Danya_Corson",
+    "status": "Аукцион",
+    "x": 2608.15,
+    "y": -1211.64,
+    "price": 1850000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1386,
+    "server_id": 2,
+    "type": "house",
+    "name": "Changretta fam",
+    "owner": "Vincente_Changretta",
+    "status": "Аукцион",
+    "x": 2594.5,
+    "y": -1211.86,
+    "price": 1900000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1387,
+    "server_id": 2,
+    "type": "house",
+    "name": "Changretta fam",
+    "owner": "Vincente_Changretta",
+    "status": "Аукцион",
+    "x": 2601.05,
+    "y": -1203.01,
+    "price": 1900000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1583,
+    "server_id": 2,
+    "type": "house",
+    "name": "Продаю сразу 3",
+    "owner": "[05]Wonder_Full",
+    "status": "Аукцион",
+    "x": -2282.42,
+    "y": 999.3859,
+    "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1913,
+    "server_id": 2,
+    "type": "house",
+    "name": "DamqueHouse",
     "owner": "Государство",
     "status": "Аукцион",
-    "x": -2871.75,
-    "y": 697.921,
+    "x": 2623.65,
+    "y": 2074.78,
     "price": 10000000,
     "district": "Сан-Андреас"
   },
