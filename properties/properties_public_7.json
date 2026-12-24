@@ -6147,8 +6147,8 @@
     "id": 513,
     "server_id": 7,
     "type": "house",
-    "name": "Порядочное заведение",
-    "owner": "Infy_Makafon",
+    "name": "Firerio",
+    "owner": "Santiego_Firerio",
     "status": "Занято",
     "x": 1548.62,
     "y": 2125.54,
@@ -11372,6 +11372,18 @@
     "status": "Занято",
     "x": -2239.65,
     "y": 998.7919,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 949,
+    "server_id": 7,
+    "type": "house",
+    "name": "Домик N5",
+    "owner": "Brazilian_Phonk",
+    "status": "Занято",
+    "x": -2239.15,
+    "y": 980.637,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21156,18 +21168,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1766,
-    "server_id": 7,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Adam_Leslie",
-    "status": "Занято",
-    "x": 1495.69,
-    "y": 2026.96,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1767,
     "server_id": 7,
     "type": "house",
@@ -21200,6 +21200,18 @@
     "status": "Занято",
     "x": 1495.7,
     "y": 2033.13,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1770,
+    "server_id": 7,
+    "type": "house",
+    "name": "Дом Продается",
+    "owner": "Old_Craster",
+    "status": "Занято",
+    "x": 1495.69,
+    "y": 2033.21,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25508,19 +25520,7 @@
     "status": "Аукцион",
     "x": 2109.6,
     "y": -1081.15,
-    "price": 4500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 949,
-    "server_id": 7,
-    "type": "house",
-    "name": "Домик N5",
-    "owner": "Brazilian_Phonk",
-    "status": "Аукцион",
-    "x": -2239.15,
-    "y": 980.637,
-    "price": 4000000000,
+    "price": 3500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25532,19 +25532,19 @@
     "status": "Аукцион",
     "x": 885.4229,
     "y": 1922.62,
-    "price": 7000000000,
+    "price": 6000000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1770,
+    "id": 1766,
     "server_id": 7,
     "type": "house",
-    "name": "Дом Продается",
-    "owner": "Old_Craster",
+    "name": "Дом",
+    "owner": "Adam_Leslie",
     "status": "Аукцион",
     "x": 1495.69,
-    "y": 2033.21,
-    "price": 1890000000,
+    "y": 2026.96,
+    "price": 1789000000,
     "district": "Сан-Андреас"
   },
   {
@@ -26524,7 +26524,7 @@
     "server_id": 7,
     "type": "business",
     "name": "Магазин одежды",
-    "owner": "Slivki_Lenivki",
+    "owner": "Lut_Ghoul",
     "status": "Занято",
     "x": -2241.75,
     "y": 123.041,
@@ -27472,7 +27472,7 @@
     "server_id": 7,
     "type": "business",
     "name": "Закусочная",
-    "owner": "Slivki_Lenivki",
+    "owner": "Lut_Ghoul",
     "status": "Занято",
     "x": 2397.9,
     "y": -1899.2,

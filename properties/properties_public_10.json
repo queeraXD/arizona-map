@@ -1116,6 +1116,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 93,
+    "server_id": 10,
+    "type": "house",
+    "name": "Perforator FAMILY",
+    "owner": "Maloy_Borzyy",
+    "status": "Занято",
+    "x": 2016.54,
+    "y": -1629.92,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 94,
     "server_id": 10,
     "type": "house",
@@ -3232,7 +3244,7 @@
     "server_id": 10,
     "type": "house",
     "name": "Cullen Group || by Karma.Noire ",
-    "owner": "Sergio_Tohok",
+    "owner": "Meme_Coin",
     "status": "Занято",
     "x": 2628.1,
     "y": -1067.95,
@@ -4148,18 +4160,6 @@
     "status": "Занято",
     "x": 1252.6,
     "y": -901.893,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 347,
-    "server_id": 10,
-    "type": "house",
-    "name": "KladOPG",
-    "owner": "Despair_Empressions",
-    "status": "Занято",
-    "x": 1242.61,
-    "y": -878.179,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6332,18 +6332,6 @@
     "status": "Занято",
     "x": 2018.48,
     "y": 2766.55,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 529,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "LilDrey_Savchenko",
-    "status": "Занято",
-    "x": 1992.58,
-    "y": 2764.63,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10800,18 +10788,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 902,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "LilDrey_Savchenko",
-    "status": "Занято",
-    "x": -2065.95,
-    "y": 1160.62,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 903,
     "server_id": 10,
     "type": "house",
@@ -14995,18 +14971,6 @@
     "owner": "Aomine_Kudo",
     "status": "Занято",
     "x": -2321.76,
-    "y": 656.7349,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1252,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "LilDrey_Savchenko",
-    "status": "Занято",
-    "x": -2340.02,
     "y": 656.7349,
     "price": 0,
     "district": "Сан-Андреас"
@@ -22212,18 +22176,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1853,
-    "server_id": 10,
-    "type": "house",
-    "name": "Listopad Empire",
-    "owner": "martinerose",
-    "status": "Занято",
-    "x": 1794.42,
-    "y": 2863.38,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1854,
     "server_id": 10,
     "type": "house",
@@ -23340,15 +23292,63 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 93,
+    "id": 347,
     "server_id": 10,
     "type": "house",
-    "name": "Perforator FAMILY",
-    "owner": "Maloy_Borzyy",
+    "name": "KladOPG",
+    "owner": "Despair_Empressions",
     "status": "Аукцион",
-    "x": 2016.54,
-    "y": -1629.92,
-    "price": 1300000000,
+    "x": 1242.61,
+    "y": -878.179,
+    "price": 300000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 529,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "LilDrey_Savchenko",
+    "status": "Аукцион",
+    "x": 1992.58,
+    "y": 2764.63,
+    "price": 199999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 902,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "LilDrey_Savchenko",
+    "status": "Аукцион",
+    "x": -2065.95,
+    "y": 1160.62,
+    "price": 199999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1252,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "LilDrey_Savchenko",
+    "status": "Аукцион",
+    "x": -2340.02,
+    "y": 656.7349,
+    "price": 199999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1853,
+    "server_id": 10,
+    "type": "house",
+    "name": "Listopad Empire",
+    "owner": "martinerose",
+    "status": "Аукцион",
+    "x": 1794.42,
+    "y": 2863.38,
+    "price": 10000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23360,7 +23360,19 @@
     "status": "Аукцион",
     "x": 461.259,
     "y": -1500.96,
-    "price": 617600,
+    "price": 614900,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 99,
+    "server_id": 10,
+    "type": "business",
+    "name": "Магазин аксессуаров",
+    "owner": "Vulfi_Karleone",
+    "status": "Аукцион",
+    "x": -2089.11,
+    "y": 84.268,
+    "price": 290123,
     "district": "Сан-Андреас"
   },
   {
@@ -23372,7 +23384,7 @@
     "status": "Аукцион",
     "x": 1288.7,
     "y": 271.232,
-    "price": 988100,
+    "price": 963300,
     "district": "Сан-Андреас"
   },
   {
@@ -25724,18 +25736,6 @@
     "status": "Занято",
     "x": 2016.15,
     "y": 1149.97,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 99,
-    "server_id": 10,
-    "type": "business",
-    "name": "Магазин аксессуаров",
-    "owner": "Vulfi_Karleone",
-    "status": "Занято",
-    "x": -2089.11,
-    "y": 84.268,
     "price": 0,
     "district": "Сан-Андреас"
   },

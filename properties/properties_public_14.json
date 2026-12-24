@@ -3804,18 +3804,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 317,
-    "server_id": 14,
-    "type": "house",
-    "name": "Стрипуха ",
-    "owner": "Solevaya_Altyha",
-    "status": "Занято",
-    "x": 1252.78,
-    "y": -901.866,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 318,
     "server_id": 14,
     "type": "house",
@@ -8868,18 +8856,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 739,
-    "server_id": 14,
-    "type": "house",
-    "name": "Домик",
-    "owner": "Laurik_Deputaty",
-    "status": "Занято",
-    "x": -2845.31,
-    "y": 928.414,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 740,
     "server_id": 14,
     "type": "house",
@@ -10028,18 +10004,6 @@
     "status": "Занято",
     "x": -2284.87,
     "y": 849.708,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 837,
-    "server_id": 14,
-    "type": "house",
-    "name": "Майнинг #1 10lvl",
-    "owner": "Fomikus_Detected",
-    "status": "Занято",
-    "x": -2285.11,
-    "y": 829.252,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20796,18 +20760,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1735,
-    "server_id": 14,
-    "type": "house",
-    "name": "dom Goldana",
-    "owner": "Vanechka_Implored",
-    "status": "Занято",
-    "x": 2601.05,
-    "y": -1200.05,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1736,
     "server_id": 14,
     "type": "house",
@@ -23676,6 +23628,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 317,
+    "server_id": 14,
+    "type": "house",
+    "name": "Стрипуха ",
+    "owner": "Solevaya_Altyha",
+    "status": "Аукцион",
+    "x": 1252.78,
+    "y": -901.866,
+    "price": 999999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 739,
+    "server_id": 14,
+    "type": "house",
+    "name": "Домик",
+    "owner": "Laurik_Deputaty",
+    "status": "Аукцион",
+    "x": -2845.31,
+    "y": 928.414,
+    "price": 1250000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 751,
     "server_id": 14,
     "type": "house",
@@ -23684,7 +23660,19 @@
     "status": "Аукцион",
     "x": -2655.45,
     "y": 985.7849,
-    "price": 4600000000,
+    "price": 3600000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 837,
+    "server_id": 14,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Fomikus_Detected",
+    "status": "Аукцион",
+    "x": -2285.11,
+    "y": 829.252,
+    "price": 200123213,
     "district": "Сан-Андреас"
   },
   {
@@ -23697,6 +23685,18 @@
     "x": -2203.23,
     "y": 1043.21,
     "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1735,
+    "server_id": 14,
+    "type": "house",
+    "name": "dom Goldana",
+    "owner": "Vanechka_Implored",
+    "status": "Аукцион",
+    "x": 2601.05,
+    "y": -1200.05,
+    "price": 123123312,
     "district": "Сан-Андреас"
   },
   {
@@ -26620,7 +26620,7 @@
     "server_id": 14,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Ilyha_Rakuzan",
+    "owner": "Islam_MacAlister",
     "status": "Занято",
     "x": 1123.41,
     "y": -1466.6,
@@ -26632,7 +26632,7 @@
     "server_id": 14,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Ilyha_Rakuzan",
+    "owner": "Islam_MacAlister",
     "status": "Занято",
     "x": 1143.17,
     "y": -1473.83,
@@ -26644,7 +26644,7 @@
     "server_id": 14,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Ilyha_Rakuzan",
+    "owner": "Islam_MacAlister",
     "status": "Занято",
     "x": 1136.97,
     "y": -1456.62,

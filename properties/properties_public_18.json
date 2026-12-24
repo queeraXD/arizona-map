@@ -504,18 +504,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 42,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Andrei_Anisimov",
-    "status": "Занято",
-    "x": 2550.93,
-    "y": -1235.19,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 43,
     "server_id": 18,
     "type": "house",
@@ -4068,18 +4056,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 339,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Andrei_Anisimov",
-    "status": "Занято",
-    "x": -2402.42,
-    "y": 869.166,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 340,
     "server_id": 18,
     "type": "house",
@@ -4916,6 +4892,18 @@
     "status": "Занято",
     "x": 1408.62,
     "y": 345.282,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 410,
+    "server_id": 18,
+    "type": "house",
+    "name": "Blaze",
+    "owner": "Neo_Skrimm",
+    "status": "Занято",
+    "x": 1402.4,
+    "y": 333.4599,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -5780,18 +5768,6 @@
     "status": "Занято",
     "x": 2206.36,
     "y": 691.505,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 483,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Fred_Inchez",
-    "status": "Занято",
-    "x": 2177.57,
-    "y": 735.885,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -7808,18 +7784,6 @@
     "status": "Занято",
     "x": 1939.93,
     "y": 642.882,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 652,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Fred_Inchez",
-    "status": "Занято",
-    "x": 2169.36,
-    "y": 772.255,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10208,18 +10172,6 @@
     "status": "Занято",
     "x": -2189.26,
     "y": 1164.27,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 852,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Andrei_Anisimov",
-    "status": "Занято",
-    "x": -2402.41,
-    "y": 849.2369,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14619,7 +14571,7 @@
     "id": 1220,
     "server_id": 18,
     "type": "house",
-    "name": "дом продает Mattheww_Covalli",
+    "name": "Дом на продаже 5545542",
     "owner": "Matthew_Teller",
     "status": "Занято",
     "x": -2572.91,
@@ -21244,7 +21196,7 @@
     "server_id": 18,
     "type": "house",
     "name": "МАЙНИНГ ФЕРМА 2",
-    "owner": "Sake_Blaze",
+    "owner": "MaLbshkA_Revnyet",
     "status": "Занято",
     "x": 2636.22,
     "y": 2195.56,
@@ -21879,7 +21831,7 @@
     "id": 1826,
     "server_id": 18,
     "type": "house",
-    "name": "+15 к работам",
+    "name": "+15 к работам Парко 408 дешево",
     "owner": "Dima_BigBoss",
     "status": "Занято",
     "x": -77.3988,
@@ -22188,15 +22140,63 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 410,
+    "id": 42,
     "server_id": 18,
     "type": "house",
     "name": "Дом",
-    "owner": "Michael_Shtyh",
+    "owner": "Andrei_Anisimov",
     "status": "Аукцион",
-    "x": 1402.4,
-    "y": 333.4599,
-    "price": 2000000000,
+    "x": 2550.93,
+    "y": -1235.19,
+    "price": 3200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 339,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Andrei_Anisimov",
+    "status": "Аукцион",
+    "x": -2402.42,
+    "y": 869.166,
+    "price": 2500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 483,
+    "server_id": 18,
+    "type": "house",
+    "name": "набор архитектора",
+    "owner": "Fred_Inchez",
+    "status": "Аукцион",
+    "x": 2177.57,
+    "y": 735.885,
+    "price": 4500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 652,
+    "server_id": 18,
+    "type": "house",
+    "name": "набор архитектора",
+    "owner": "Fred_Inchez",
+    "status": "Аукцион",
+    "x": 2169.36,
+    "y": 772.255,
+    "price": 4500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 852,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Andrei_Anisimov",
+    "status": "Аукцион",
+    "x": -2402.41,
+    "y": 849.2369,
+    "price": 2500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23884,7 +23884,7 @@
     "server_id": 18,
     "type": "business",
     "name": "Закусочная",
-    "owner": "Haru_Renessance",
+    "owner": "Kirill_Serikov",
     "status": "Занято",
     "x": 2045.05,
     "y": -1908.03,
