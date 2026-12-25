@@ -360,18 +360,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 30,
-    "server_id": 31,
-    "type": "house",
-    "name": "Gorodskoy",
-    "owner": "Patrick_Gorodskoy",
-    "status": "Занято",
-    "x": 2153.86,
-    "y": -1243.36,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 31,
     "server_id": 31,
     "type": "house",
@@ -2928,18 +2916,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 244,
-    "server_id": 31,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Sos_Krutoy",
-    "status": "Занято",
-    "x": 354.445,
-    "y": -1280.53,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 245,
     "server_id": 31,
     "type": "house",
@@ -4544,6 +4520,18 @@
     "status": "Занято",
     "x": 2285.84,
     "y": 160.977,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 379,
+    "server_id": 31,
+    "type": "house",
+    "name": "Ukraine Cartel | 3",
+    "owner": "Odyssey_Prototype",
+    "status": "Занято",
+    "x": 2269.37,
+    "y": 110.9479,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9428,6 +9416,18 @@
     "status": "Занято",
     "x": -2513.51,
     "y": 885.7399,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 787,
+    "server_id": 31,
+    "type": "house",
+    "name": "НАБОР АРХИТЕКТОРА + ДЕП",
+    "owner": "Porovozik_Bdsm",
+    "status": "Занято",
+    "x": -2543.58,
+    "y": 922.2329,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19548,18 +19548,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1633,
-    "server_id": 31,
-    "type": "house",
-    "name": "1 дом",
-    "owner": "Florence_Escobar",
-    "status": "Занято",
-    "x": 25.5818,
-    "y": 1345.96,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1634,
     "server_id": 31,
     "type": "house",
@@ -22488,18 +22476,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1880,
-    "server_id": 31,
-    "type": "house",
-    "name": "Gorodskoy",
-    "owner": "Patrick_Gorodskoy",
-    "status": "Занято",
-    "x": -2511.74,
-    "y": 1000.87,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1881,
     "server_id": 31,
     "type": "house",
@@ -23340,27 +23316,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 379,
+    "id": 30,
     "server_id": 31,
     "type": "house",
-    "name": "Дом",
-    "owner": "Artistic_Shakur",
-    "status": "Аукцион",
-    "x": 2269.37,
-    "y": 110.9479,
-    "price": 3000000000,
+    "name": "Gorodskoy",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 2153.86,
+    "y": -1243.36,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
-    "id": 787,
+    "id": 1880,
     "server_id": 31,
     "type": "house",
-    "name": "НАБОР АРХИТЕКТОРА + ДЕП",
-    "owner": "Transient_Reverie",
+    "name": "Gorodskoy",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -2511.74,
+    "y": 1000.87,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 244,
+    "server_id": 31,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Sos_Krutoy",
     "status": "Аукцион",
-    "x": -2543.58,
-    "y": 922.2329,
-    "price": 1000000000,
+    "x": 354.445,
+    "y": -1280.53,
+    "price": 5300000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1633,
+    "server_id": 31,
+    "type": "house",
+    "name": "1 дом",
+    "owner": "Florence_Escobar",
+    "status": "Аукцион",
+    "x": 25.5818,
+    "y": 1345.96,
+    "price": 1200000000,
     "district": "Сан-Андреас"
   },
   {

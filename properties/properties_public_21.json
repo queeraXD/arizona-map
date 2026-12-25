@@ -3496,7 +3496,7 @@
     "server_id": 21,
     "type": "house",
     "name": "Empire",
-    "owner": "Logica_Empire",
+    "owner": "Lesya_Lovely",
     "status": "Занято",
     "x": 2498.96,
     "y": -1065.56,
@@ -6828,18 +6828,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 569,
-    "server_id": 21,
-    "type": "house",
-    "name": "Нафтоперевозка Сomp",
-    "owner": "After_Hours",
-    "status": "Занято",
-    "x": 452.07,
-    "y": 1246.99,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 570,
     "server_id": 21,
     "type": "house",
@@ -7404,6 +7392,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 617,
+    "server_id": 21,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Atlantic_Runner",
+    "status": "Занято",
+    "x": -881.726,
+    "y": 1532.36,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 618,
     "server_id": 21,
     "type": "house",
@@ -7743,7 +7743,7 @@
     "id": 647,
     "server_id": 21,
     "type": "house",
-    "name": "boss",
+    "name": "empire family",
     "owner": "Eva_Empire",
     "status": "Занято",
     "x": 2450.15,
@@ -8247,7 +8247,7 @@
     "id": 689,
     "server_id": 21,
     "type": "house",
-    "name": "pes family",
+    "name": "S.Naceri",
     "owner": "Samy_Naceri",
     "status": "Занято",
     "x": 1313.78,
@@ -8288,6 +8288,18 @@
     "status": "Занято",
     "x": 1274.87,
     "y": 2522.6,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 693,
+    "server_id": 21,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Himari_Noihara",
+    "status": "Занято",
+    "x": 1316.23,
+    "y": 2524.48,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10164,18 +10176,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 850,
-    "server_id": 21,
-    "type": "house",
-    "name": "Denastia Monopoly",
-    "owner": "Slava_Tesla",
-    "status": "Занято",
-    "x": -2222.18,
-    "y": 1163.98,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 851,
     "server_id": 21,
     "type": "house",
@@ -11012,18 +11012,6 @@
     "status": "Занято",
     "x": -2282.07,
     "y": 1089.04,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 922,
-    "server_id": 21,
-    "type": "house",
-    "name": "Grimm",
-    "owner": "Slava_Tesla",
-    "status": "Занято",
-    "x": -2280.46,
-    "y": 1130.83,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19716,18 +19704,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1647,
-    "server_id": 21,
-    "type": "house",
-    "name": "майнинг 10 lvl",
-    "owner": "Kosynoki_Rambery",
-    "status": "Занято",
-    "x": 2517.04,
-    "y": 1674.07,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1648,
     "server_id": 21,
     "type": "house",
@@ -21900,15 +21876,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 617,
+    "id": 569,
     "server_id": 21,
     "type": "house",
-    "name": "Дом",
-    "owner": "Atlantic_Runner",
+    "name": "Нафтоперевозка Сomp",
+    "owner": "After_Hours",
     "status": "Аукцион",
-    "x": -881.726,
-    "y": 1532.36,
-    "price": 100123123,
+    "x": 452.07,
+    "y": 1246.99,
+    "price": 625000000,
     "district": "Сан-Андреас"
   },
   {
@@ -21924,15 +21900,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 693,
+    "id": 850,
     "server_id": 21,
     "type": "house",
-    "name": "Дом",
-    "owner": "Vadim_Freedom",
+    "name": "Denastia Monopoly",
+    "owner": "Slava_Tesla",
     "status": "Аукцион",
-    "x": 1316.23,
-    "y": 2524.48,
-    "price": 200000000,
+    "x": -2222.18,
+    "y": 1163.98,
+    "price": 399000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 922,
+    "server_id": 21,
+    "type": "house",
+    "name": "Grimm",
+    "owner": "Slava_Tesla",
+    "status": "Аукцион",
+    "x": -2280.46,
+    "y": 1130.83,
+    "price": 379000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1647,
+    "server_id": 21,
+    "type": "house",
+    "name": "майнинг 10 lvl",
+    "owner": "Kosynoki_Rambery",
+    "status": "Аукцион",
+    "x": 2517.04,
+    "y": 1674.07,
+    "price": 100000000,
     "district": "Сан-Андреас"
   },
   {

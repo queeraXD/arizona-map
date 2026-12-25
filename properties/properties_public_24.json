@@ -2976,6 +2976,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 248,
+    "server_id": 24,
+    "type": "house",
+    "name": "kapfam",
+    "owner": "Paki_Stan",
+    "status": "Занято",
+    "x": 2481.22,
+    "y": 64.3796,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 249,
     "server_id": 24,
     "type": "house",
@@ -3968,18 +3980,6 @@
     "status": "Занято",
     "x": 751.999,
     "y": 375.2529,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 332,
-    "server_id": 24,
-    "type": "house",
-    "name": "Monopoly Outlaw INS",
-    "owner": "Jensen_Huang",
-    "status": "Занято",
-    "x": 758.6879,
-    "y": 375.0509,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -8856,18 +8856,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 739,
-    "server_id": 24,
-    "type": "house",
-    "name": "Вайбик+майнинг мороженки",
-    "owner": "Jensen_Huang",
-    "status": "Занято",
-    "x": -2845.31,
-    "y": 928.414,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 740,
     "server_id": 24,
     "type": "house",
@@ -10496,18 +10484,6 @@
     "status": "Занято",
     "x": -2791.9,
     "y": -134.468,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 877,
-    "server_id": 24,
-    "type": "house",
-    "name": "далбоеб",
-    "owner": "Jensen_Huang",
-    "status": "Занято",
-    "x": -197.4149,
-    "y": 2529.87,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15368,18 +15344,6 @@
     "status": "Занято",
     "x": -2619.46,
     "y": -153.451,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1284,
-    "server_id": 24,
-    "type": "house",
-    "name": "Дом шахтера Карлоса",
-    "owner": "Deead_Mouse",
-    "status": "Занято",
-    "x": -2620.8,
-    "y": -146.212,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21196,7 +21160,7 @@
     "server_id": 24,
     "type": "house",
     "name": "меллстрой",
-    "owner": "Murmur_Qweenjan",
+    "owner": "Atlantic_Runner",
     "status": "Занято",
     "x": 2601.05,
     "y": -1229.27,
@@ -22020,15 +21984,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 248,
+    "id": 332,
     "server_id": 24,
     "type": "house",
-    "name": "kapfam",
-    "owner": "Paki_Stan",
-    "status": "Аукцион",
-    "x": 2481.22,
-    "y": 64.3796,
-    "price": 500123123,
+    "name": "Monopoly Outlaw INS",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 758.6879,
+    "y": 375.0509,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 739,
+    "server_id": 24,
+    "type": "house",
+    "name": "Вайбик+майнинг мороженки",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -2845.31,
+    "y": 928.414,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 877,
+    "server_id": 24,
+    "type": "house",
+    "name": "далбоеб",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -197.4149,
+    "y": 2529.87,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
@@ -22041,6 +22029,18 @@
     "x": -1860.83,
     "y": 1114.77,
     "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1284,
+    "server_id": 24,
+    "type": "house",
+    "name": "Дом шахтера Карлоса",
+    "owner": "Deead_Mouse",
+    "status": "Аукцион",
+    "x": -2620.8,
+    "y": -146.212,
+    "price": 250000000,
     "district": "Сан-Андреас"
   },
   {
