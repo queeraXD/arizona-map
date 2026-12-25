@@ -24,6 +24,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 2,
+    "server_id": 25,
+    "type": "house",
+    "name": "nerealov",
+    "owner": "Nereal_Realov",
+    "status": "Занято",
+    "x": 1921.35,
+    "y": -1115.22,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 3,
     "server_id": 25,
     "type": "house",
@@ -328,7 +340,7 @@
     "server_id": 25,
     "type": "house",
     "name": "Benz",
-    "owner": "Artur_Benz",
+    "owner": "Beit_Lessnoy",
     "status": "Занято",
     "x": 2209.7,
     "y": -1240.25,
@@ -2684,6 +2696,18 @@
     "status": "Занято",
     "x": 898.2739,
     "y": -677.5339,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 225,
+    "server_id": 25,
+    "type": "house",
+    "name": "деп/увел.радиус объект/ул,шкаф",
+    "owner": "Geoffrey_Cross",
+    "status": "Занято",
+    "x": 946.0869,
+    "y": -710.3339,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -5319,7 +5343,7 @@
     "id": 445,
     "server_id": 25,
     "type": "house",
-    "name": "BACKFORD",
+    "name": "UCATOfrvr",
     "owner": "Kanye_Ucato",
     "status": "Занято",
     "x": 2439.9,
@@ -10416,18 +10440,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 871,
-    "server_id": 25,
-    "type": "house",
-    "name": "farma",
-    "owner": "Vova_Cer",
-    "status": "Занято",
-    "x": -302.976,
-    "y": 2552.28,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 872,
     "server_id": 25,
     "type": "house",
@@ -11000,18 +11012,6 @@
     "status": "Занято",
     "x": -2281.41,
     "y": 1046.65,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 920,
-    "server_id": 25,
-    "type": "house",
-    "name": "Xaзилка",
-    "owner": "Sarmat_Carter",
-    "status": "Занято",
-    "x": -2282.39,
-    "y": 1070.59,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12459,7 +12459,7 @@
     "id": 1041,
     "server_id": 25,
     "type": "house",
-    "name": "only love C.C",
+    "name": "Stills Empire",
     "owner": "John_Stills",
     "status": "Занято",
     "x": -1728.11,
@@ -15547,18 +15547,6 @@
     "owner": "Kenny_Gazof",
     "status": "Занято",
     "x": -2524.31,
-    "y": -145.865,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1299,
-    "server_id": 25,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Heeii_Moskovv",
-    "status": "Занято",
-    "x": -2541.46,
     "y": -145.865,
     "price": 0,
     "district": "Сан-Андреас"
@@ -19812,6 +19800,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1654,
+    "server_id": 25,
+    "type": "house",
+    "name": "Benz",
+    "owner": "Sanya_Stomotolog",
+    "status": "Занято",
+    "x": 2594.5,
+    "y": -1224.83,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1655,
     "server_id": 25,
     "type": "house",
@@ -22812,18 +22812,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1907,
-    "server_id": 25,
-    "type": "house",
-    "name": "nerealov",
-    "owner": "Troll_Xivivide",
-    "status": "Занято",
-    "x": 1787.61,
-    "y": 2770.05,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1908,
     "server_id": 25,
     "type": "house",
@@ -23736,39 +23724,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1654,
+    "id": 871,
     "server_id": 25,
     "type": "house",
-    "name": "Benz",
+    "name": "farma",
+    "owner": "Vova_Cer",
+    "status": "Аукцион",
+    "x": -302.976,
+    "y": 2552.28,
+    "price": 111123333,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 920,
+    "server_id": 25,
+    "type": "house",
+    "name": "Xaзилка",
+    "owner": "Sarmat_Carter",
+    "status": "Аукцион",
+    "x": -2282.39,
+    "y": 1070.59,
+    "price": 7500,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1299,
+    "server_id": 25,
+    "type": "house",
+    "name": "Тут Набор Архитектора ",
+    "owner": "Heeii_Moskovv",
+    "status": "Аукцион",
+    "x": -2541.46,
+    "y": -145.865,
+    "price": 1000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1907,
+    "server_id": 25,
+    "type": "house",
+    "name": "nerealov",
     "owner": "Государство",
-    "status": "Свободно",
-    "x": 2594.5,
-    "y": -1224.83,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 2,
-    "server_id": 25,
-    "type": "house",
-    "name": "Склад укропа №1",
-    "owner": "Tonya_Stark",
     "status": "Аукцион",
-    "x": 1921.35,
-    "y": -1115.22,
-    "price": 250000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 225,
-    "server_id": 25,
-    "type": "house",
-    "name": "деп/увел.радиус объект/ул,шкаф",
-    "owner": "Geoffrey_Cross",
-    "status": "Аукцион",
-    "x": 946.0869,
-    "y": -710.3339,
-    "price": 1800000000,
+    "x": 1787.61,
+    "y": 2770.05,
+    "price": 10000000,
     "district": "Сан-Андреас"
   },
   {

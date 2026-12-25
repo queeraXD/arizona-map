@@ -4488,6 +4488,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 374,
+    "server_id": 2,
+    "type": "house",
+    "name": "light",
+    "owner": "Hell_Light",
+    "status": "Занято",
+    "x": 2204.61,
+    "y": 62.2279,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 375,
     "server_id": 2,
     "type": "house",
@@ -7004,6 +7016,18 @@
     "status": "Занято",
     "x": -219.5899,
     "y": 2767.46,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 585,
+    "server_id": 2,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Vova_Alhamdulillah",
+    "status": "Занято",
+    "x": -306.5914,
+    "y": 2739.557,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15804,18 +15828,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1320,
-    "server_id": 2,
-    "type": "house",
-    "name": "Оперштаб DEA",
-    "owner": "Bako_Hassan",
-    "status": "Занято",
-    "x": -2619.75,
-    "y": -127.704,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1321,
     "server_id": 2,
     "type": "house",
@@ -23319,8 +23331,8 @@
     "id": 1953,
     "server_id": 2,
     "type": "house",
-    "name": "DamqueHouse",
-    "owner": "Tonny_Klim",
+    "name": "BOOKS BROTHERS",
+    "owner": "Smoke_Books",
     "status": "Занято",
     "x": 2613.0,
     "y": 2185.54,
@@ -23904,27 +23916,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 374,
+    "id": 1320,
     "server_id": 2,
     "type": "house",
-    "name": "light",
-    "owner": "Hell_Light",
-    "status": "Аукцион",
-    "x": 2204.61,
-    "y": 62.2279,
-    "price": 10000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 585,
-    "server_id": 2,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Vova_Alhamdulillah",
-    "status": "Аукцион",
-    "x": -306.5914,
-    "y": 2739.557,
-    "price": 1499999999,
+    "name": "Оперштаб DEA",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -2619.75,
+    "y": -127.704,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
@@ -23961,18 +23961,6 @@
     "x": 2623.65,
     "y": 2074.78,
     "price": 10000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 295,
-    "server_id": 2,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Vova_Alhamdulillah",
-    "status": "Аукцион",
-    "x": 2392.56,
-    "y": 2042.21,
-    "price": 333333,
     "district": "Сан-Андреас"
   },
   {
@@ -26036,6 +26024,18 @@
     "status": "Занято",
     "x": 2472.77,
     "y": 2034.24,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 295,
+    "server_id": 2,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Vova_Alhamdulillah",
+    "status": "Занято",
+    "x": 2392.56,
+    "y": 2042.21,
     "price": 0,
     "district": "Сан-Андреас"
   },
