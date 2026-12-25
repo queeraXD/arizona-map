@@ -4920,18 +4920,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 410,
-    "server_id": 15,
-    "type": "house",
-    "name": "Берлога харумы 4",
-    "owner": "Laurence_Rousset",
-    "status": "Занято",
-    "x": 1402.4,
-    "y": 333.4599,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 411,
     "server_id": 15,
     "type": "house",
@@ -4948,7 +4936,7 @@
     "server_id": 15,
     "type": "house",
     "name": "Дом",
-    "owner": "SeaOf_Problems",
+    "owner": "ForgeT_Me",
     "status": "Занято",
     "x": 1435.43,
     "y": 334.625,
@@ -9579,8 +9567,8 @@
     "id": 798,
     "server_id": 15,
     "type": "house",
-    "name": "Дом",
-    "owner": "Petyan_McCloud",
+    "name": "Tweaker",
+    "owner": "Robert_Tweaker",
     "status": "Занято",
     "x": -2368.82,
     "y": 763.504,
@@ -10016,6 +10004,18 @@
     "status": "Занято",
     "x": -2233.89,
     "y": 849.1599,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 835,
+    "server_id": 15,
+    "type": "house",
+    "name": "kapfam",
+    "owner": "Moscow_McCloud",
+    "status": "Занято",
+    "x": -2281.59,
+    "y": 873.2329,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11660,18 +11660,6 @@
     "status": "Занято",
     "x": -2478.74,
     "y": 2488.76,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 974,
-    "server_id": 15,
-    "type": "house",
-    "name": "Pozitiv Monopoly",
-    "owner": "Main_Knight",
-    "status": "Занято",
-    "x": -2479.06,
-    "y": 2509.42,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18960,30 +18948,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1582,
-    "server_id": 15,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Laurence_Rousset",
-    "status": "Занято",
-    "x": 2519.03,
-    "y": -1113.07,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1583,
-    "server_id": 15,
-    "type": "house",
-    "name": "салам алейкум",
-    "owner": "nekich_bossov",
-    "status": "Занято",
-    "x": 2572.23,
-    "y": -1091.93,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1584,
     "server_id": 15,
     "type": "house",
@@ -21312,15 +21276,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 835,
+    "id": 410,
     "server_id": 15,
     "type": "house",
-    "name": "kapfam",
-    "owner": "Moscow_McCloud",
+    "name": "Берлога харумы 4",
+    "owner": "Laurence_Rousset",
     "status": "Аукцион",
-    "x": -2281.59,
-    "y": 873.2329,
-    "price": 300000000,
+    "x": 1402.4,
+    "y": 333.4599,
+    "price": 400000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 974,
+    "server_id": 15,
+    "type": "house",
+    "name": "Pozitiv Monopoly",
+    "owner": "Main_Knight",
+    "status": "Аукцион",
+    "x": -2479.06,
+    "y": 2509.42,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1582,
+    "server_id": 15,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Laurence_Rousset",
+    "status": "Аукцион",
+    "x": 2519.03,
+    "y": -1113.07,
+    "price": 700000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1583,
+    "server_id": 15,
+    "type": "house",
+    "name": "салам алейкум",
+    "owner": "Государство",
+    "status": "Аукцион",
+    "x": 2572.23,
+    "y": -1091.93,
+    "price": 10000000,
     "district": "Сан-Андреас"
   },
   {

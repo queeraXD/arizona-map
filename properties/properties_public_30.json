@@ -3252,18 +3252,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 271,
-    "server_id": 30,
-    "type": "house",
-    "name": "the world is yours // FOR SALE",
-    "owner": "Al_Pacino",
-    "status": "Занято",
-    "x": 2627.84,
-    "y": -1085.08,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 272,
     "server_id": 30,
     "type": "house",
@@ -3392,6 +3380,18 @@
     "status": "Занято",
     "x": 2443.38,
     "y": 61.609,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 283,
+    "server_id": 30,
+    "type": "house",
+    "name": "Подселю за копейки",
+    "owner": "Squadrahmal_Syo",
+    "status": "Занято",
+    "x": 2208.54,
+    "y": -1025.8,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9120,6 +9120,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 761,
+    "server_id": 30,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Kizaru_Pepsi",
+    "status": "Занято",
+    "x": -2700.33,
+    "y": 820.8649,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 762,
     "server_id": 30,
     "type": "house",
@@ -14784,18 +14796,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1234,
-    "server_id": 30,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Despair_Empressions",
-    "status": "Занято",
-    "x": -2433.73,
-    "y": 1281.56,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1235,
     "server_id": 30,
     "type": "house",
@@ -15308,18 +15308,6 @@
     "status": "Занято",
     "x": -2689.47,
     "y": 57.0872,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1278,
-    "server_id": 30,
-    "type": "house",
-    "name": "izext hub",
-    "owner": "Lavashik_Dkey",
-    "status": "Занято",
-    "x": -2723.06,
-    "y": 21.9043,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20772,18 +20760,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1737,
-    "server_id": 30,
-    "type": "house",
-    "name": "FERMA 10LVL +1 (Архитектор)",
-    "owner": "Eugen_Wilson",
-    "status": "Занято",
-    "x": 1803.48,
-    "y": 2855.58,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1738,
     "server_id": 30,
     "type": "house",
@@ -22740,27 +22716,63 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 283,
+    "id": 271,
     "server_id": 30,
     "type": "house",
-    "name": "Подселю за копейки",
-    "owner": "Squadrahmal_Syo",
+    "name": "the world is yours // FOR SALE",
+    "owner": "Al_Pacino",
     "status": "Аукцион",
-    "x": 2208.54,
-    "y": -1025.8,
+    "x": 2627.84,
+    "y": -1085.08,
     "price": 800000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 761,
+    "id": 1234,
     "server_id": 30,
     "type": "house",
     "name": "Дом",
-    "owner": "Wiu_Miu",
+    "owner": "Despair_Empressions",
     "status": "Аукцион",
-    "x": -2700.33,
-    "y": 820.8649,
-    "price": 500000000,
+    "x": -2433.73,
+    "y": 1281.56,
+    "price": 800000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1278,
+    "server_id": 30,
+    "type": "house",
+    "name": "izext hub",
+    "owner": "Lavashik_Dkey",
+    "status": "Аукцион",
+    "x": -2723.06,
+    "y": 21.9043,
+    "price": 1300000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1737,
+    "server_id": 30,
+    "type": "house",
+    "name": "FERMA 10LVL +1 (Архитектор)",
+    "owner": "Eugen_Wilson",
+    "status": "Аукцион",
+    "x": 1803.48,
+    "y": 2855.58,
+    "price": 700000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 83,
+    "server_id": 30,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Государство",
+    "status": "Аукцион",
+    "x": 1872.26,
+    "y": 2071.74,
+    "price": 10000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24512,18 +24524,6 @@
     "status": "Занято",
     "x": 1879.19,
     "y": 2339.5,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 83,
-    "server_id": 30,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Walter_Muller",
-    "status": "Занято",
-    "x": 1872.26,
-    "y": 2071.74,
     "price": 0,
     "district": "Сан-Андреас"
   },

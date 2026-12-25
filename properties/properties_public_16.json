@@ -96,18 +96,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 8,
-    "server_id": 16,
-    "type": "house",
-    "name": "oldfezz corp.",
-    "owner": "Kirill_Semyonov",
-    "status": "Занято",
-    "x": 2023.29,
-    "y": -1053.16,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 9,
     "server_id": 16,
     "type": "house",
@@ -236,18 +224,6 @@
     "status": "Занято",
     "x": 2132.25,
     "y": -1280.44,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 20,
-    "server_id": 16,
-    "type": "house",
-    "name": ":uf259: commerce? :uf259:",
-    "owner": "Sergio_Tohok",
-    "status": "Занято",
-    "x": 2150.17,
-    "y": -1286.35,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6300,18 +6276,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 525,
-    "server_id": 16,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Grey_Weeknd",
-    "status": "Занято",
-    "x": 1595.81,
-    "y": 2123.15,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 526,
     "server_id": 16,
     "type": "house",
@@ -9808,7 +9772,7 @@
     "server_id": 16,
     "type": "house",
     "name": "Дом",
-    "owner": "Johnny_Belford",
+    "owner": "Tolya_McQueen",
     "status": "Занято",
     "x": -2621.01,
     "y": -173.2859,
@@ -10940,18 +10904,6 @@
     "status": "Занято",
     "x": -2126.87,
     "y": 1069.24,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 913,
-    "server_id": 16,
-    "type": "house",
-    "name": "хата морти",
-    "owner": "Morty_Smithh",
-    "status": "Занято",
-    "x": -2126.81,
-    "y": 1087.49,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14332,7 +14284,7 @@
     "server_id": 16,
     "type": "house",
     "name": "крутой парень",
-    "owner": "Takeshi_Markelovani",
+    "owner": "[02]Gorila_Frank",
     "status": "Занято",
     "x": -2790.25,
     "y": -82.4664,
@@ -14896,7 +14848,7 @@
     "server_id": 16,
     "type": "house",
     "name": "oldfezz corp.",
-    "owner": "Kirill_Semyonov",
+    "owner": "Platina_Robchik",
     "status": "Занято",
     "x": -2627.93,
     "y": 168.908,
@@ -21336,18 +21288,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1780,
-    "server_id": 16,
-    "type": "house",
-    "name": "oldfezz corp.",
-    "owner": "Kirill_Semyonov",
-    "status": "Занято",
-    "x": 2620.35,
-    "y": 2158.2,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1781,
     "server_id": 16,
     "type": "house",
@@ -21652,7 +21592,7 @@
     "server_id": 16,
     "type": "house",
     "name": "Дом",
-    "owner": "Vanya_Avokadik",
+    "owner": "Andrey_Gaidulyan",
     "status": "Занято",
     "x": 1110.5,
     "y": -1578.45,
@@ -22452,6 +22392,54 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 8,
+    "server_id": 16,
+    "type": "house",
+    "name": "oldfezz corp.",
+    "owner": "Grey_Weeknd",
+    "status": "Аукцион",
+    "x": 2023.29,
+    "y": -1053.16,
+    "price": 200123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 20,
+    "server_id": 16,
+    "type": "house",
+    "name": ":uf259: commerce? :uf259:",
+    "owner": "Sergio_Tohok",
+    "status": "Аукцион",
+    "x": 2150.17,
+    "y": -1286.35,
+    "price": 1000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 525,
+    "server_id": 16,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Grey_Weeknd",
+    "status": "Аукцион",
+    "x": 1595.81,
+    "y": 2123.15,
+    "price": 200123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 913,
+    "server_id": 16,
+    "type": "house",
+    "name": "хата морти",
+    "owner": "Pere_Kup",
+    "status": "Аукцион",
+    "x": -2126.81,
+    "y": 1087.49,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1125,
     "server_id": 16,
     "type": "house",
@@ -22461,6 +22449,18 @@
     "x": 1817.78,
     "y": -1286.82,
     "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1780,
+    "server_id": 16,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Glebaryshnya",
+    "status": "Аукцион",
+    "x": 2620.35,
+    "y": 2158.2,
+    "price": 150000000,
     "district": "Сан-Андреас"
   },
   {

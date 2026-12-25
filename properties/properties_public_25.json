@@ -9036,18 +9036,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 753,
-    "server_id": 25,
-    "type": "house",
-    "name": "BACKFORD",
-    "owner": "Morgan_Muller",
-    "status": "Занято",
-    "x": -2642.31,
-    "y": 728.0339,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 754,
     "server_id": 25,
     "type": "house",
@@ -10252,7 +10240,7 @@
     "server_id": 25,
     "type": "house",
     "name": "ПРОДАЖА",
-    "owner": "Otabek_Jumaliev",
+    "owner": "Raptor_Ford",
     "status": "Занято",
     "x": -2084.36,
     "y": 1161.16,
@@ -10436,6 +10424,18 @@
     "status": "Занято",
     "x": -339.7529,
     "y": 2553.55,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 871,
+    "server_id": 25,
+    "type": "house",
+    "name": "farma",
+    "owner": "Vova_Cer",
+    "status": "Занято",
+    "x": -302.976,
+    "y": 2552.28,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11012,6 +11012,18 @@
     "status": "Занято",
     "x": -2281.41,
     "y": 1046.65,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 920,
+    "server_id": 25,
+    "type": "house",
+    "name": "Xaзилка",
+    "owner": "Sarmat_Carter",
+    "status": "Занято",
+    "x": -2282.39,
+    "y": 1070.59,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23724,27 +23736,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 871,
+    "id": 753,
     "server_id": 25,
     "type": "house",
-    "name": "farma",
-    "owner": "Vova_Cer",
+    "name": "BACKFORD",
+    "owner": "Morgan_Muller",
     "status": "Аукцион",
-    "x": -302.976,
-    "y": 2552.28,
-    "price": 111123333,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 920,
-    "server_id": 25,
-    "type": "house",
-    "name": "Xaзилка",
-    "owner": "Sarmat_Carter",
-    "status": "Аукцион",
-    "x": -2282.39,
-    "y": 1070.59,
-    "price": 7500,
+    "x": -2642.31,
+    "y": 728.0339,
+    "price": 200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23756,7 +23756,7 @@
     "status": "Аукцион",
     "x": -2541.46,
     "y": -145.865,
-    "price": 1000000000,
+    "price": 800000000,
     "district": "Сан-Андреас"
   },
   {

@@ -2640,18 +2640,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 220,
-    "server_id": 17,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Matthew_McDuck",
-    "status": "Занято",
-    "x": 808.908,
-    "y": -759.291,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 221,
     "server_id": 17,
     "type": "house",
@@ -6576,6 +6564,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 548,
+    "server_id": 17,
+    "type": "house",
+    "name": "10LVL-Майнинг возле нефтей",
+    "owner": "Teorema_Vieta",
+    "status": "Занято",
+    "x": 570.7319,
+    "y": 1174.37,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 549,
     "server_id": 17,
     "type": "house",
@@ -9460,7 +9460,7 @@
     "server_id": 17,
     "type": "house",
     "name": "Дом",
-    "owner": "Matyukha_Spiner",
+    "owner": "Afrikanec_Kesha",
     "status": "Занято",
     "x": -2580.91,
     "y": 920.38,
@@ -10364,18 +10364,6 @@
     "status": "Занято",
     "x": -245.722,
     "y": 2501.72,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 865,
-    "server_id": 17,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Andrey_Maslo",
-    "status": "Занято",
-    "x": -269.1889,
-    "y": 2504.93,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11288,6 +11276,18 @@
     "status": "Занято",
     "x": -2029.79,
     "y": 796.554,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 942,
+    "server_id": 17,
+    "type": "house",
+    "name": "www",
+    "owner": "Wild_Hunt",
+    "status": "Занято",
+    "x": -2018.45,
+    "y": 784.7659,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15052,7 +15052,7 @@
     "server_id": 17,
     "type": "house",
     "name": "Дом",
-    "owner": "Matyukha_Spiner",
+    "owner": "Toxic_Lover",
     "status": "Занято",
     "x": -2524.26,
     "y": -145.865,
@@ -20196,6 +20196,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1685,
+    "server_id": 17,
+    "type": "house",
+    "name": "вложение",
+    "owner": "Son_TriVosmerki",
+    "status": "Занято",
+    "x": 1601.67,
+    "y": 2846.3,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1686,
     "server_id": 17,
     "type": "house",
@@ -22440,39 +22452,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 548,
+    "id": 220,
     "server_id": 17,
     "type": "house",
-    "name": "10LVL-Майнинг возле нефтей",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 570.7319,
-    "y": 1174.37,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 942,
-    "server_id": 17,
-    "type": "house",
-    "name": "www",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": -2018.45,
-    "y": 784.7659,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1685,
-    "server_id": 17,
-    "type": "house",
-    "name": "вложение",
-    "owner": "Son_TriVosmerki",
+    "name": "Дом",
+    "owner": "Matthew_McDuck",
     "status": "Аукцион",
-    "x": 1601.67,
-    "y": 2846.3,
+    "x": 808.908,
+    "y": -759.291,
     "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 865,
+    "server_id": 17,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Andrey_Maslo",
+    "status": "Аукцион",
+    "x": -269.1889,
+    "y": 2504.93,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 328,
+    "server_id": 17,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Ruslan_Zvekor",
+    "status": "Аукцион",
+    "x": -2245.69,
+    "y": 2282.04,
+    "price": 6000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25724,18 +25736,6 @@
     "status": "Занято",
     "x": 563.087,
     "y": 864.122,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 328,
-    "server_id": 17,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Ruslan_Zvekor",
-    "status": "Занято",
-    "x": -2245.69,
-    "y": 2282.04,
     "price": 0,
     "district": "Сан-Андреас"
   },
