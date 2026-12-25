@@ -3468,18 +3468,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 289,
-    "server_id": 32,
-    "type": "house",
-    "name": "Rent House 9",
-    "owner": "Kedroviy_Oreh",
-    "status": "Занято",
-    "x": 2534.44,
-    "y": -1063.42,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 290,
     "server_id": 32,
     "type": "house",
@@ -3916,7 +3904,7 @@
     "server_id": 32,
     "type": "house",
     "name": ":u1f4b2:Price Village:u1f4b2:",
-    "owner": "Best_Price",
+    "owner": "Sell_Price",
     "status": "Занято",
     "x": 340.0769,
     "y": 33.6021,
@@ -9564,6 +9552,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 802,
+    "server_id": 32,
+    "type": "house",
+    "name": "kron9",
+    "owner": "Kiron_Black",
+    "status": "Занято",
+    "x": -2321.73,
+    "y": 820.036,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 803,
     "server_id": 32,
     "type": "house",
@@ -10408,7 +10408,7 @@
     "server_id": 32,
     "type": "house",
     "name": "sovhoz 7lvl",
-    "owner": "Ernest_Kovalsky",
+    "owner": "Best_Price",
     "status": "Занято",
     "x": -279.2569,
     "y": 2554.6,
@@ -10884,6 +10884,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 914,
+    "server_id": 32,
+    "type": "house",
+    "name": "Rent House 8",
+    "owner": "Niccolo_Crypto",
+    "status": "Занято",
+    "x": -2159.76,
+    "y": 1066.95,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 915,
     "server_id": 32,
     "type": "house",
@@ -10924,7 +10936,7 @@
     "server_id": 32,
     "type": "house",
     "name": ":u1f4b2: Price House :u1f4b2:",
-    "owner": "Best_Price",
+    "owner": "Sanya_Melonow",
     "status": "Занято",
     "x": -2282.05,
     "y": 1023.01,
@@ -14708,18 +14720,6 @@
     "status": "Занято",
     "x": -2433.73,
     "y": 1281.56,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1235,
-    "server_id": 32,
-    "type": "house",
-    "name": "$ MONOPOLY 3 $",
-    "owner": "Kedroviy_Oreh",
-    "status": "Занято",
-    "x": -2433.99,
-    "y": 1274.1,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19956,18 +19956,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1701,
-    "server_id": 32,
-    "type": "house",
-    "name": "pes family",
-    "owner": "html",
-    "status": "Занято",
-    "x": 2472.85,
-    "y": -1366.2,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1702,
     "server_id": 32,
     "type": "house",
@@ -22464,6 +22452,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 289,
+    "server_id": 32,
+    "type": "house",
+    "name": "Rent House 9",
+    "owner": "Kedroviy_Oreh",
+    "status": "Аукцион",
+    "x": 2534.44,
+    "y": -1063.42,
+    "price": 1200123123,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 560,
     "server_id": 32,
     "type": "house",
@@ -22472,7 +22472,7 @@
     "status": "Аукцион",
     "x": 227.699,
     "y": 1070.82,
-    "price": 2000000000,
+    "price": 1800000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22488,30 +22488,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 802,
-    "server_id": 32,
-    "type": "house",
-    "name": "Дом лучшего Мужика",
-    "owner": "Destonium_Laminos",
-    "status": "Аукцион",
-    "x": -2321.73,
-    "y": 820.036,
-    "price": 500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 914,
-    "server_id": 32,
-    "type": "house",
-    "name": "Rent House 8",
-    "owner": "Kosynoki_Rambery",
-    "status": "Аукцион",
-    "x": -2159.76,
-    "y": 1066.95,
-    "price": 1500000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1170,
     "server_id": 32,
     "type": "house",
@@ -22524,15 +22500,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 346,
+    "id": 1235,
+    "server_id": 32,
+    "type": "house",
+    "name": "$ MONOPOLY 3 $",
+    "owner": "Kedroviy_Oreh",
+    "status": "Аукцион",
+    "x": -2433.99,
+    "y": 1274.1,
+    "price": 1200123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1701,
+    "server_id": 32,
+    "type": "house",
+    "name": "pes family",
+    "owner": "html",
+    "status": "Аукцион",
+    "x": 2472.85,
+    "y": -1366.2,
+    "price": 1500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 85,
     "server_id": 32,
     "type": "business",
-    "name": "Нефтевышка",
-    "owner": "Государство",
+    "name": "Закусочная",
+    "owner": "Soichiro_Nakamura",
     "status": "Аукцион",
-    "x": 353.425,
-    "y": 1314.14,
-    "price": 10000000,
+    "x": -1213.8,
+    "y": 1830.33,
+    "price": 9500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 207,
+    "server_id": 32,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Soichiro_Nakamura",
+    "status": "Аукцион",
+    "x": 196.119,
+    "y": -116.76,
+    "price": 9000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24312,18 +24324,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 85,
-    "server_id": 32,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Soichiro_Nakamura",
-    "status": "Занято",
-    "x": -1213.8,
-    "y": 1830.33,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 106,
     "server_id": 32,
     "type": "business",
@@ -25656,18 +25656,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 207,
-    "server_id": 32,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Soichiro_Nakamura",
-    "status": "Занято",
-    "x": 196.119,
-    "y": -116.76,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 208,
     "server_id": 32,
     "type": "business",
@@ -26669,6 +26657,18 @@
     "type": "business",
     "name": "Нефтевышка",
     "owner": "Soshi_Nakajima",
+    "status": "Занято",
+    "x": 353.425,
+    "y": 1314.14,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 346,
+    "server_id": 32,
+    "type": "business",
+    "name": "Нефтевышка",
+    "owner": "Tommy_Haris",
     "status": "Занято",
     "x": 353.425,
     "y": 1314.14,

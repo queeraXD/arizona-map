@@ -960,18 +960,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 80,
-    "server_id": 24,
-    "type": "house",
-    "name": ":arz:Scott Monopoly:arz:",
-    "owner": "Tomas_Scott",
-    "status": "Занято",
-    "x": 2257.17,
-    "y": -1643.95,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 81,
     "server_id": 24,
     "type": "house",
@@ -10512,6 +10500,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 877,
+    "server_id": 24,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Chio_Flyyfl",
+    "status": "Занято",
+    "x": -197.4149,
+    "y": 2529.87,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 878,
     "server_id": 24,
     "type": "house",
@@ -12452,6 +12452,18 @@
     "status": "Занято",
     "x": -1732.18,
     "y": 1114.92,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1040,
+    "server_id": 24,
+    "type": "house",
+    "name": "Maining Farming",
+    "owner": "Stepan_Nocap",
+    "status": "Занято",
+    "x": -1727.98,
+    "y": 1138.91,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -16064,18 +16076,6 @@
     "status": "Занято",
     "x": 2470.37,
     "y": -1295.48,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1342,
-    "server_id": 24,
-    "type": "house",
-    "name": "kmz sqd",
-    "owner": "Ilya_Grant",
-    "status": "Занято",
-    "x": 1665.6,
-    "y": 2569.42,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20440,7 +20440,7 @@
     "server_id": 24,
     "type": "house",
     "name": "SimBioZiS",
-    "owner": "German_Scholz",
+    "owner": "Paki_Stan",
     "status": "Занято",
     "x": 1749.1,
     "y": 2755.88,
@@ -20684,18 +20684,6 @@
     "status": "Занято",
     "x": 1775.02,
     "y": 2870.94,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1728,
-    "server_id": 24,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Alessandro_Notem",
-    "status": "Занято",
-    "x": 1760.16,
-    "y": 2870.95,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21180,14 +21168,14 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1770,
+    "id": 1769,
     "server_id": 24,
     "type": "house",
-    "name": "меллстрой",
-    "owner": "Atlantic_Runner",
+    "name": "kapfam",
+    "owner": "Leo_Kazakov",
     "status": "Занято",
-    "x": 2601.05,
-    "y": -1229.27,
+    "x": 2594.5,
+    "y": -1229.22,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22008,39 +21996,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 877,
+    "id": 80,
+    "server_id": 24,
+    "type": "house",
+    "name": ":arz:Scott Monopoly:arz:",
+    "owner": "Tomas_Scott",
+    "status": "Аукцион",
+    "x": 2257.17,
+    "y": -1643.95,
+    "price": 1200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1342,
+    "server_id": 24,
+    "type": "house",
+    "name": "kmz sqd",
+    "owner": "Ilya_Grant",
+    "status": "Аукцион",
+    "x": 1665.6,
+    "y": 2569.42,
+    "price": 180000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1728,
     "server_id": 24,
     "type": "house",
     "name": "Дом",
-    "owner": "Straight_Stark",
+    "owner": "Alessandro_Notem",
     "status": "Аукцион",
-    "x": -197.4149,
-    "y": 2529.87,
-    "price": 1000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1040,
-    "server_id": 24,
-    "type": "house",
-    "name": "Maining Farming",
-    "owner": "Stepan_Nocap",
-    "status": "Аукцион",
-    "x": -1727.98,
-    "y": 1138.91,
-    "price": 120000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1769,
-    "server_id": 24,
-    "type": "house",
-    "name": "kapfam",
-    "owner": "Paki_Stan",
-    "status": "Аукцион",
-    "x": 2594.5,
-    "y": -1229.22,
+    "x": 1760.16,
+    "y": 2870.95,
     "price": 50123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1770,
+    "server_id": 24,
+    "type": "house",
+    "name": "меллстрой",
+    "owner": "Atlantic_Runner",
+    "status": "Аукцион",
+    "x": 2601.05,
+    "y": -1229.27,
+    "price": 100123123,
     "district": "Сан-Андреас"
   },
   {
@@ -25732,7 +25732,7 @@
     "server_id": 24,
     "type": "business",
     "name": "Body Shop",
-    "owner": "Kyle_Kess",
+    "owner": "Maksim_Koscheev",
     "status": "Занято",
     "x": -833.1396,
     "y": 1622.985,

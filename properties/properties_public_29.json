@@ -5904,18 +5904,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 492,
-    "server_id": 29,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Emiliano_Damarion",
-    "status": "Занято",
-    "x": 2042.4,
-    "y": 731.6829,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 493,
     "server_id": 29,
     "type": "house",
@@ -8472,18 +8460,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 706,
-    "server_id": 29,
-    "type": "house",
-    "name": "-*Reinhart*-",
-    "owner": "Viktoria_Reinhart",
-    "status": "Занято",
-    "x": 1596.51,
-    "y": 2567.69,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 707,
     "server_id": 29,
     "type": "house",
@@ -8836,7 +8812,7 @@
     "server_id": 29,
     "type": "house",
     "name": "Moon SF",
-    "owner": "Moon_Haze",
+    "owner": "Undying_Haze",
     "status": "Занято",
     "x": -2899.14,
     "y": 1026.71,
@@ -10364,18 +10340,6 @@
     "status": "Занято",
     "x": -236.8439,
     "y": 2491.76,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 864,
-    "server_id": 29,
-    "type": "house",
-    "name": "TaiI",
-    "owner": "Viktoria_Reinhart",
-    "status": "Занято",
-    "x": -245.722,
-    "y": 2501.72,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12928,7 +12892,7 @@
     "server_id": 29,
     "type": "house",
     "name": "Moon SF ",
-    "owner": "Moon_Haze",
+    "owner": "Primal_Roar",
     "status": "Занято",
     "x": -2895.53,
     "y": 1017.01,
@@ -21261,6 +21225,42 @@
     "x": -690.0689,
     "y": 1444.4,
     "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 492,
+    "server_id": 29,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Emiliano_Damarion",
+    "status": "Аукцион",
+    "x": 2042.4,
+    "y": 731.6829,
+    "price": 240000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 706,
+    "server_id": 29,
+    "type": "house",
+    "name": "-*Reinhart*-",
+    "owner": "Viktoria_Reinhart",
+    "status": "Аукцион",
+    "x": 1596.51,
+    "y": 2567.69,
+    "price": 550000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 864,
+    "server_id": 29,
+    "type": "house",
+    "name": "TaiI",
+    "owner": "Viktoria_Reinhart",
+    "status": "Аукцион",
+    "x": -245.722,
+    "y": 2501.72,
+    "price": 300000000,
     "district": "Сан-Андреас"
   },
   {

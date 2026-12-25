@@ -5040,18 +5040,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 421,
-    "server_id": 16,
-    "type": "house",
-    "name": "Ферма для майнинга 2",
-    "owner": "Andrej_Weeknd",
-    "status": "Занято",
-    "x": 1308.05,
-    "y": 152.9629,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 422,
     "server_id": 16,
     "type": "house",
@@ -6348,18 +6336,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 531,
-    "server_id": 16,
-    "type": "house",
-    "name": "Андрюхина берлога 2",
-    "owner": "Andrej_Weeknd",
-    "status": "Занято",
-    "x": 1929.81,
-    "y": 2774.34,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 532,
     "server_id": 16,
     "type": "house",
@@ -7196,6 +7172,18 @@
     "status": "Занято",
     "x": -1512.91,
     "y": 2646.95,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 602,
+    "server_id": 16,
+    "type": "house",
+    "name": "Tedesco Empire",
+    "owner": "Roy_Tedesco",
+    "status": "Занято",
+    "x": -1532.87,
+    "y": 2656.68,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9552,18 +9540,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 799,
-    "server_id": 16,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Shi_Shikai",
-    "status": "Занято",
-    "x": -2372.53,
-    "y": 784.028,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 800,
     "server_id": 16,
     "type": "house",
@@ -9764,18 +9740,6 @@
     "status": "Занято",
     "x": -2688.33,
     "y": -175.0939,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 817,
-    "server_id": 16,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Tolya_McQueen",
-    "status": "Занято",
-    "x": -2621.01,
-    "y": -173.2859,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10112,6 +10076,18 @@
     "status": "Занято",
     "x": -2209.65,
     "y": 1079.99,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 846,
+    "server_id": 16,
+    "type": "house",
+    "name": "сытник бебра",
+    "owner": "Lucky_Bad",
+    "status": "Занято",
+    "x": -2191.59,
+    "y": 1080.32,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14388,6 +14364,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1204,
+    "server_id": 16,
+    "type": "house",
+    "name": "Пристанище ФСБ",
+    "owner": "Thomas_Kamazov",
+    "status": "Занято",
+    "x": -2793.14,
+    "y": 21.4927,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1205,
     "server_id": 16,
     "type": "house",
@@ -14840,6 +14828,18 @@
     "status": "Занято",
     "x": -2639.4,
     "y": 168.662,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1243,
+    "server_id": 16,
+    "type": "house",
+    "name": "farshmak)",
+    "owner": "Marli_Unknown",
+    "status": "Занято",
+    "x": -2627.93,
+    "y": 168.908,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22392,15 +22392,39 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 799,
+    "server_id": 16,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -2372.53,
+    "y": 784.028,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 8,
     "server_id": 16,
     "type": "house",
     "name": "oldfezz corp.",
-    "owner": "Grey_Weeknd",
+    "owner": "Grisha_Lyakhov",
     "status": "Аукцион",
     "x": 2023.29,
     "y": -1053.16,
-    "price": 10123123,
+    "price": 120000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 421,
+    "server_id": 16,
+    "type": "house",
+    "name": "Ферма для майнинга 2",
+    "owner": "Andrej_Weeknd",
+    "status": "Аукцион",
+    "x": 1308.05,
+    "y": 152.9629,
+    "price": 150000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22408,59 +22432,35 @@
     "server_id": 16,
     "type": "house",
     "name": "Дом",
-    "owner": "Grey_Weeknd",
+    "owner": "Grisha_Lyakhov",
     "status": "Аукцион",
     "x": 1595.81,
     "y": 2123.15,
-    "price": 10123123,
+    "price": 120000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 602,
+    "id": 531,
+    "server_id": 16,
+    "type": "house",
+    "name": "Андрюхина берлога 2",
+    "owner": "Andrej_Weeknd",
+    "status": "Аукцион",
+    "x": 1929.81,
+    "y": 2774.34,
+    "price": 190000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 817,
     "server_id": 16,
     "type": "house",
     "name": "Дом",
-    "owner": "Kosynoki_Weeknd",
+    "owner": "Tolya_McQueen",
     "status": "Аукцион",
-    "x": -1532.87,
-    "y": 2656.68,
-    "price": 200000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 846,
-    "server_id": 16,
-    "type": "house",
-    "name": "40 squad",
-    "owner": "Vlad_Weeknd",
-    "status": "Аукцион",
-    "x": -2191.59,
-    "y": 1080.32,
-    "price": 1000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1204,
-    "server_id": 16,
-    "type": "house",
-    "name": "Пристанище ФСБ",
-    "owner": "Thomas_Kamazov",
-    "status": "Аукцион",
-    "x": -2793.14,
-    "y": 21.4927,
-    "price": 200000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1243,
-    "server_id": 16,
-    "type": "house",
-    "name": "farshmak)",
-    "owner": "Platina_Robchik",
-    "status": "Аукцион",
-    "x": -2627.93,
-    "y": 168.908,
-    "price": 150000123,
+    "x": -2621.01,
+    "y": -173.2859,
+    "price": 150000000,
     "district": "Сан-Андреас"
   },
   {

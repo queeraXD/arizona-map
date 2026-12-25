@@ -3268,7 +3268,7 @@
     "server_id": 14,
     "type": "house",
     "name": "Darkness House",
-    "owner": "Millioner_Tufvesson",
+    "owner": "Bubble_Tee",
     "status": "Занято",
     "x": 2626.07,
     "y": -1112.56,
@@ -4316,6 +4316,18 @@
     "status": "Занято",
     "x": 648.853,
     "y": -1489.64,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 361,
+    "server_id": 14,
+    "type": "house",
+    "name": "<3 Sovhoz Corporation <3",
+    "owner": "Kosynoki_Rambery",
+    "status": "Занято",
+    "x": 903.398,
+    "y": -1512.91,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6816,6 +6828,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 570,
+    "server_id": 14,
+    "type": "house",
+    "name": "|| Wendy House №9 ||",
+    "owner": "Woizi_Nintendo",
+    "status": "Занято",
+    "x": 574.051,
+    "y": 1155.94,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 571,
     "server_id": 14,
     "type": "house",
@@ -8868,18 +8892,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 742,
-    "server_id": 14,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Night_Sosiska",
-    "status": "Занято",
-    "x": -2882.27,
-    "y": 779.971,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 743,
     "server_id": 14,
     "type": "house",
@@ -9876,6 +9888,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 826,
+    "server_id": 14,
+    "type": "house",
+    "name": "ШКАФ НОМЕР 3",
+    "owner": "Erjan_Kelly",
+    "status": "Занято",
+    "x": -2688.68,
+    "y": -89.4464,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 827,
     "server_id": 14,
     "type": "house",
@@ -9992,18 +10016,6 @@
     "status": "Занято",
     "x": -2284.87,
     "y": 849.708,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 837,
-    "server_id": 14,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Tro_Pic",
-    "status": "Занято",
-    "x": -2285.11,
-    "y": 829.252,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12656,18 +12668,6 @@
     "status": "Занято",
     "x": -2028.67,
     "y": 1275.96,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1059,
-    "server_id": 14,
-    "type": "house",
-    "name": "Home l D.Dillinger",
-    "owner": "Dimitriy_Darkness",
-    "status": "Занято",
-    "x": -2024.04,
-    "y": 1275.91,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19636,7 +19636,7 @@
     "server_id": 14,
     "type": "house",
     "name": ":zap:Mining 10 LVL:zap:",
-    "owner": "Grigoril_Calder",
+    "owner": "Alexander_Mur",
     "status": "Занято",
     "x": -2203.23,
     "y": 1043.21,
@@ -23660,43 +23660,43 @@
     "status": "Аукцион",
     "x": 2652.88,
     "y": -1989.43,
-    "price": 1000123123,
+    "price": 1000123132,
     "district": "Сан-Андреас"
   },
   {
-    "id": 361,
+    "id": 742,
     "server_id": 14,
     "type": "house",
-    "name": "<3 Sovhoz Corporation <3",
-    "owner": "Kosynoki_Rambery",
+    "name": "Дом",
+    "owner": "Night_Sosiska",
     "status": "Аукцион",
-    "x": 903.398,
-    "y": -1512.91,
-    "price": 5000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 570,
-    "server_id": 14,
-    "type": "house",
-    "name": "|| Wendy House №9 ||",
-    "owner": "Hell_Light",
-    "status": "Аукцион",
-    "x": 574.051,
-    "y": 1155.94,
+    "x": -2882.27,
+    "y": 779.971,
     "price": 300123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 826,
+    "id": 837,
     "server_id": 14,
     "type": "house",
-    "name": "yakuza",
-    "owner": "Passive_Shakur",
+    "name": "Дом",
+    "owner": "Tro_Pic",
     "status": "Аукцион",
-    "x": -2688.68,
-    "y": -89.4464,
-    "price": 10000000,
+    "x": -2285.11,
+    "y": 829.252,
+    "price": 500123000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1059,
+    "server_id": 14,
+    "type": "house",
+    "name": "Home l D.Dillinger",
+    "owner": "Dimitriy_Darkness",
+    "status": "Аукцион",
+    "x": -2024.04,
+    "y": 1275.91,
+    "price": 500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23724,18 +23724,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 48,
-    "server_id": 14,
-    "type": "business",
-    "name": "Магазин 24/7",
-    "owner": "Jin_Tonik",
-    "status": "Аукцион",
-    "x": 1830.46,
-    "y": -1173.59,
-    "price": 10000000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 55,
     "server_id": 14,
     "type": "business",
@@ -23744,6 +23732,18 @@
     "status": "Аукцион",
     "x": 2262.75,
     "y": 2036.09,
+    "price": 8500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 172,
+    "server_id": 14,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Kid_Morales",
+    "status": "Аукцион",
+    "x": 2330.59,
+    "y": 2533.61,
     "price": 9000000000,
     "district": "Сан-Андреас"
   },
@@ -24320,6 +24320,18 @@
     "status": "Занято",
     "x": 822.506,
     "y": -1757.31,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 48,
+    "server_id": 14,
+    "type": "business",
+    "name": "Магазин 24/7",
+    "owner": "Gregor_Nestero",
+    "status": "Занято",
+    "x": 1830.46,
+    "y": -1173.59,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25716,18 +25728,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 172,
-    "server_id": 14,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Kid_Morales",
-    "status": "Занято",
-    "x": 2330.59,
-    "y": 2533.61,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 259,
     "server_id": 14,
     "type": "business",
@@ -26308,7 +26308,7 @@
     "server_id": 14,
     "type": "business",
     "name": "Отель",
-    "owner": "XpaHuTeJlb",
+    "owner": "Islam_MacAlister",
     "status": "Занято",
     "x": 2746.322,
     "y": -1634.34,
