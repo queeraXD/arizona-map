@@ -3387,8 +3387,8 @@
     "id": 283,
     "server_id": 30,
     "type": "house",
-    "name": "Подселю за копейки",
-    "owner": "Ohoe_Onicha",
+    "name": "Valuna house",
+    "owner": "Olga_Valuna",
     "status": "Занято",
     "x": 2208.54,
     "y": -1025.8,
@@ -9064,7 +9064,7 @@
     "server_id": 30,
     "type": "house",
     "name": "Дом1",
-    "owner": "Katalina_Love",
+    "owner": "Raven_Brooks",
     "status": "Занято",
     "x": -2731.47,
     "y": 723.703,
@@ -9116,6 +9116,18 @@
     "status": "Занято",
     "x": -2667.07,
     "y": 820.3189,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 763,
+    "server_id": 30,
+    "type": "house",
+    "name": "Мое",
+    "owner": "Nevada_Lawrence",
+    "status": "Занято",
+    "x": -2652.52,
+    "y": 820.32,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14988,6 +15000,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1255,
+    "server_id": 30,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Jamal_Saidaev",
+    "status": "Занято",
+    "x": -2303.41,
+    "y": 679.963,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1256,
     "server_id": 30,
     "type": "house",
@@ -19368,6 +19392,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1623,
+    "server_id": 30,
+    "type": "house",
+    "name": "Heller Майнинг №2",
+    "owner": "Jason_Heller",
+    "status": "Занято",
+    "x": -2016.35,
+    "y": 897.4979,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1625,
     "server_id": 30,
     "type": "house",
@@ -20340,6 +20376,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1711,
+    "server_id": 30,
+    "type": "house",
+    "name": "BigSmokyMining",
+    "owner": "Walter_Brayen",
+    "status": "Занято",
+    "x": 2794.29,
+    "y": 2229.48,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1712,
     "server_id": 30,
     "type": "house",
@@ -20624,18 +20672,6 @@
     "status": "Занято",
     "x": 1778.53,
     "y": 2736.02,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1736,
-    "server_id": 30,
-    "type": "house",
-    "name": "TRADE",
-    "owner": "Walter_Brayen",
-    "status": "Занято",
-    "x": 1796.74,
-    "y": 2861.53,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22644,18 +22680,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 763,
-    "server_id": 30,
-    "type": "house",
-    "name": "Мое",
-    "owner": "Aleksei_Morozov",
-    "status": "Аукцион",
-    "x": -2652.52,
-    "y": 820.32,
-    "price": 900000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1234,
     "server_id": 30,
     "type": "house",
@@ -22680,18 +22704,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1255,
-    "server_id": 30,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Jamal_Saidaev",
-    "status": "Аукцион",
-    "x": -2303.41,
-    "y": 679.963,
-    "price": 900000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1555,
     "server_id": 30,
     "type": "house",
@@ -22701,18 +22713,6 @@
     "x": 2587.4,
     "y": -1233.44,
     "price": 800000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1623,
-    "server_id": 30,
-    "type": "house",
-    "name": "Heller Майнинг №2",
-    "owner": "Jason_Heller",
-    "status": "Аукцион",
-    "x": -2016.35,
-    "y": 897.4979,
-    "price": 790000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22752,15 +22752,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1711,
+    "id": 1736,
     "server_id": 30,
     "type": "house",
-    "name": "BigSmokyMining",
-    "owner": "Cursed_Dipsize",
+    "name": "TRADE",
+    "owner": "Walter_Brayen",
     "status": "Аукцион",
-    "x": 2794.29,
-    "y": 2229.48,
-    "price": 750123123,
+    "x": 1796.74,
+    "y": 2861.53,
+    "price": 26000,
     "district": "Сан-Андреас"
   },
   {

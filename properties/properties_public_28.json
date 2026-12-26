@@ -10924,7 +10924,7 @@
     "server_id": 28,
     "type": "house",
     "name": "gangster lovit",
-    "owner": "Shawn_Escobar",
+    "owner": "Jack_Chaltsev",
     "status": "Занято",
     "x": -2126.55,
     "y": 1050.82,
@@ -12444,6 +12444,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1038,
+    "server_id": 28,
+    "type": "house",
+    "name": "Дом",
+    "owner": "[25]Lombard_Sf",
+    "status": "Занято",
+    "x": -1776.13,
+    "y": 1115.2,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1039,
     "server_id": 28,
     "type": "house",
@@ -12500,6 +12512,18 @@
     "status": "Занято",
     "x": -1761.0,
     "y": 1174.23,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1044,
+    "server_id": 28,
+    "type": "house",
+    "name": "аксы",
+    "owner": "Kosta_Projekt",
+    "status": "Занято",
+    "x": -1780.35,
+    "y": 1138.77,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19620,18 +19644,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1638,
-    "server_id": 28,
-    "type": "house",
-    "name": "BTC",
-    "owner": "Doctor_Death",
-    "status": "Занято",
-    "x": 2816.49,
-    "y": 2268.64,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1639,
     "server_id": 28,
     "type": "house",
@@ -19652,18 +19664,6 @@
     "status": "Занято",
     "x": 2824.04,
     "y": 2275.07,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1641,
-    "server_id": 28,
-    "type": "house",
-    "name": "btc",
-    "owner": "Doctor_Death",
-    "status": "Занято",
-    "x": 2816.49,
-    "y": 2274.91,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22344,6 +22344,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1638,
+    "server_id": 28,
+    "type": "house",
+    "name": "BTC",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 2816.49,
+    "y": 2268.64,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1641,
+    "server_id": 28,
+    "type": "house",
+    "name": "btc",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 2816.49,
+    "y": 2274.91,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1866,
     "server_id": 28,
     "type": "house",
@@ -22353,30 +22377,6 @@
     "x": 2063.18,
     "y": 2204.3,
     "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1038,
-    "server_id": 28,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Maka_Pon",
-    "status": "Аукцион",
-    "x": -1776.13,
-    "y": 1115.2,
-    "price": 125000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1044,
-    "server_id": 28,
-    "type": "house",
-    "name": "аксы",
-    "owner": "Kosta_Projekt",
-    "status": "Аукцион",
-    "x": -1780.35,
-    "y": 1138.77,
-    "price": 200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24964,7 +24964,7 @@
     "server_id": 28,
     "type": "business",
     "name": "Отель",
-    "owner": "Vlad_Chernomor",
+    "owner": "Travis_Viper",
     "status": "Занято",
     "x": 1142.651,
     "y": -1600.569,

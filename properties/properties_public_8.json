@@ -244,7 +244,7 @@
     "server_id": 8,
     "type": "house",
     "name": "Nosell",
-    "owner": "Galardo_Montanaa",
+    "owner": "Inte_Resno",
     "status": "Занято",
     "x": 2150.17,
     "y": -1286.35,
@@ -316,7 +316,7 @@
     "server_id": 8,
     "type": "house",
     "name": "АНТИМУСОРКА",
-    "owner": "Glad_Walakas",
+    "owner": "Bones_Sodium",
     "status": "Занято",
     "x": 2247.91,
     "y": -1238.57,
@@ -11196,18 +11196,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 934,
-    "server_id": 8,
-    "type": "house",
-    "name": "ПИВНУХА",
-    "owner": "Max_Laber",
-    "status": "Занято",
-    "x": -2112.64,
-    "y": 745.564,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 935,
     "server_id": 8,
     "type": "house",
@@ -13203,11 +13191,23 @@
     "id": 1102,
     "server_id": 8,
     "type": "house",
-    "name": "Тут бомжует Mia Nesquik",
+    "name": "Пупсік",
     "owner": "James_Mclister",
     "status": "Занято",
     "x": 1733.42,
     "y": 2814.62,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1103,
+    "server_id": 8,
+    "type": "house",
+    "name": "Тут бомжует Mia Nesquik",
+    "owner": "Adrenaline_Sauvage",
+    "status": "Занято",
+    "x": 1734.18,
+    "y": 2812.17,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20028,6 +20028,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1672,
+    "server_id": 8,
+    "type": "house",
+    "name": "$ BENZO MAFIA $",
+    "owner": "Benzo_Mafia",
+    "status": "Занято",
+    "x": -1970.49,
+    "y": 1272.98,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1673,
     "server_id": 8,
     "type": "house",
@@ -20840,18 +20852,6 @@
     "status": "Занято",
     "x": 885.4249,
     "y": 2238.86,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1741,
-    "server_id": 8,
-    "type": "house",
-    "name": "$ Benzo s house $",
-    "owner": "Benzo_Mafia",
-    "status": "Занято",
-    "x": 885.424,
-    "y": 2346.05,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23568,6 +23568,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1968,
+    "server_id": 8,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Ryder_Armstrong",
+    "status": "Занято",
+    "x": 2516.33,
+    "y": 1643.58,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1969,
     "server_id": 8,
     "type": "house",
@@ -25740,51 +25752,39 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 934,
+    "server_id": 8,
+    "type": "house",
+    "name": "ПИВНУХА",
+    "owner": "Max_Laber",
+    "status": "Аукцион",
+    "x": -2112.64,
+    "y": 745.564,
+    "price": 420000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1074,
     "server_id": 8,
     "type": "house",
     "name": "жопа",
-    "owner": "Jewelx_Xet",
+    "owner": "Jon_Gambino",
     "status": "Аукцион",
     "x": 1734.02,
     "y": 2812.44,
-    "price": 100000000,
+    "price": 380000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1103,
+    "id": 1741,
     "server_id": 8,
     "type": "house",
-    "name": "Тут бомжует Mia Nesquik",
-    "owner": "Adrenaline_Sauvage",
+    "name": "$ Benzo s house $",
+    "owner": "Benzo_Mafia",
     "status": "Аукцион",
-    "x": 1734.18,
-    "y": 2812.17,
-    "price": 100123123,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1672,
-    "server_id": 8,
-    "type": "house",
-    "name": "VENOM",
-    "owner": "Venom_Inside",
-    "status": "Аукцион",
-    "x": -1970.49,
-    "y": 1272.98,
-    "price": 449000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1968,
-    "server_id": 8,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Ryder_Armstrong",
-    "status": "Аукцион",
-    "x": 2516.33,
-    "y": 1643.58,
-    "price": 150000000,
+    "x": 885.424,
+    "y": 2346.05,
+    "price": 20000000,
     "district": "Сан-Андреас"
   },
   {

@@ -8376,6 +8376,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 700,
+    "server_id": 23,
+    "type": "house",
+    "name": "pes family",
+    "owner": "Roman_Brabus",
+    "status": "Занято",
+    "x": 1441.62,
+    "y": 2567.8,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 701,
     "server_id": 23,
     "type": "house",
@@ -8584,7 +8596,7 @@
     "server_id": 23,
     "type": "house",
     "name": "кузя663",
-    "owner": "Kuzya_Emberhaurt",
+    "owner": "Rielta_Status",
     "status": "Занято",
     "x": 1599.4,
     "y": 2757.09,
@@ -11492,18 +11504,6 @@
     "status": "Занято",
     "x": -2168.74,
     "y": 743.76,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 963,
-    "server_id": 23,
-    "type": "house",
-    "name": "Mining Farm",
-    "owner": "Laptopik_Dragonborn",
-    "status": "Занято",
-    "x": -2187.12,
-    "y": 743.71,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14448,18 +14448,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1209,
-    "server_id": 23,
-    "type": "house",
-    "name": "Склад интересного",
-    "owner": "Laptopik_Dragonborn",
-    "status": "Занято",
-    "x": -2883.57,
-    "y": 736.702,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1210,
     "server_id": 23,
     "type": "house",
@@ -15031,18 +15019,6 @@
     "owner": "Dima_Borzuy",
     "status": "Занято",
     "x": -2321.74,
-    "y": 656.7349,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1258,
-    "server_id": 23,
-    "type": "house",
-    "name": "HeronWater Lover",
-    "owner": "Nysson_Inmayharti",
-    "status": "Занято",
-    "x": -2340.11,
     "y": 656.7349,
     "price": 0,
     "district": "Сан-Андреас"
@@ -16268,18 +16244,6 @@
     "status": "Занято",
     "x": -2112.52,
     "y": 823.556,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1361,
-    "server_id": 23,
-    "type": "house",
-    "name": "SF moore x dep ysl",
-    "owner": "Root_Moore",
-    "status": "Занято",
-    "x": -2790.24,
-    "y": -168.25,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19872,6 +19836,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1663,
+    "server_id": 23,
+    "type": "house",
+    "name": "Moldovan",
+    "owner": "Kosoy_Skywalker",
+    "status": "Занято",
+    "x": 2473.12,
+    "y": -1391.71,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1664,
     "server_id": 23,
     "type": "house",
@@ -21132,18 +21108,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 700,
-    "server_id": 23,
-    "type": "house",
-    "name": "pes family",
-    "owner": "Roman_Brabus",
-    "status": "Аукцион",
-    "x": 1441.62,
-    "y": 2567.8,
-    "price": 299100100,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 765,
     "server_id": 23,
     "type": "house",
@@ -21152,19 +21116,55 @@
     "status": "Аукцион",
     "x": -2660.11,
     "y": 803.0839,
-    "price": 390000000,
+    "price": 360000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1663,
+    "id": 963,
     "server_id": 23,
     "type": "house",
-    "name": "Moldovan",
-    "owner": "Makson_Kapterz",
+    "name": "Mining Farm",
+    "owner": "Laptopik_Dragonborn",
     "status": "Аукцион",
-    "x": 2473.12,
-    "y": -1391.71,
-    "price": 15000000,
+    "x": -2187.12,
+    "y": 743.71,
+    "price": 279000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1209,
+    "server_id": 23,
+    "type": "house",
+    "name": "Склад интересного",
+    "owner": "Laptopik_Dragonborn",
+    "status": "Аукцион",
+    "x": -2883.57,
+    "y": 736.702,
+    "price": 279000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1258,
+    "server_id": 23,
+    "type": "house",
+    "name": "yt nysson",
+    "owner": "Nysson_Inmayharti",
+    "status": "Аукцион",
+    "x": -2340.11,
+    "y": 656.7349,
+    "price": 20123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1361,
+    "server_id": 23,
+    "type": "house",
+    "name": "SF moore x dep ysl",
+    "owner": "Root_Moore",
+    "status": "Аукцион",
+    "x": -2790.24,
+    "y": -168.25,
+    "price": 150000000,
     "district": "Сан-Андреас"
   },
   {
@@ -21177,18 +21177,6 @@
     "x": -20.8111,
     "y": -1548.59,
     "price": 250000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 313,
-    "server_id": 23,
-    "type": "business",
-    "name": "Body Shop",
-    "owner": "Aurora_Doberman",
-    "status": "Аукцион",
-    "x": 1332.48,
-    "y": -1120.468,
-    "price": 9500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24980,6 +24968,18 @@
     "status": "Занято",
     "x": 641.4393,
     "y": -494.824,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 313,
+    "server_id": 23,
+    "type": "business",
+    "name": "Body Shop",
+    "owner": "Aurora_Doberman",
+    "status": "Занято",
+    "x": 1332.48,
+    "y": -1120.468,
     "price": 0,
     "district": "Сан-Андреас"
   },

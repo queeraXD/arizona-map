@@ -8700,18 +8700,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 725,
-    "server_id": 13,
-    "type": "house",
-    "name": "позитивный домик",
-    "owner": "Nachtraeglich_Reue",
-    "status": "Занято",
-    "x": 1703.7,
-    "y": 2689.52,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 726,
     "server_id": 13,
     "type": "house",
@@ -17664,18 +17652,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1475,
-    "server_id": 13,
-    "type": "house",
-    "name": "дождевые черви умирают стоя",
-    "owner": "Artemy_Young",
-    "status": "Занято",
-    "x": 2492.1,
-    "y": -965.841,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1476,
     "server_id": 13,
     "type": "house",
@@ -18260,6 +18236,30 @@
     "status": "Занято",
     "x": 1565.47,
     "y": 2793.51,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1525,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Antonio_Bonta",
+    "status": "Занято",
+    "x": 1564.72,
+    "y": 2776.55,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1526,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Antonio_Bonta",
+    "status": "Занято",
+    "x": 1565.46,
+    "y": 2757.07,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19748,18 +19748,6 @@
     "status": "Занято",
     "x": 2794.0,
     "y": 2260.94,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1651,
-    "server_id": 13,
-    "type": "house",
-    "name": "в шкафу ларцы",
-    "owner": "Saigo_Samurai",
-    "status": "Занято",
-    "x": 2794.17,
-    "y": 2268.49,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21820,7 +21808,7 @@
     "server_id": 13,
     "type": "house",
     "name": "Хижина DYNAMO",
-    "owner": "YuKI_Kaguro",
+    "owner": "Vladimir_Gubdenskiy",
     "status": "Занято",
     "x": 1784.49,
     "y": 2758.73,
@@ -22092,18 +22080,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1848,
-    "server_id": 13,
-    "type": "house",
-    "name": "M-2",
-    "owner": "Saint_Chasergoon",
-    "status": "Занято",
-    "x": 2608.51,
-    "y": 2195.56,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1849,
     "server_id": 13,
     "type": "house",
@@ -22300,7 +22276,7 @@
     "server_id": 13,
     "type": "house",
     "name": "Дом",
-    "owner": "Leon_Heyde",
+    "owner": "Vladimir_Gubdenskiy",
     "status": "Занято",
     "x": 2657.13,
     "y": 2247.25,
@@ -23208,6 +23184,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 725,
+    "server_id": 13,
+    "type": "house",
+    "name": "позитивный домик",
+    "owner": "Nachtraeglich_Reue",
+    "status": "Аукцион",
+    "x": 1703.7,
+    "y": 2689.52,
+    "price": 250123123,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 941,
     "server_id": 13,
     "type": "house",
@@ -23240,31 +23228,31 @@
     "status": "Аукцион",
     "x": -2590.53,
     "y": -95.596,
-    "price": 540123123,
+    "price": 400000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1525,
+    "id": 1475,
     "server_id": 13,
     "type": "house",
-    "name": "Дом",
-    "owner": "Antonio_Bonta",
+    "name": "дождевые черви умирают стоя",
+    "owner": "Artemy_Young",
     "status": "Аукцион",
-    "x": 1564.72,
-    "y": 2776.55,
-    "price": 900123123,
+    "x": 2492.1,
+    "y": -965.841,
+    "price": 250000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1526,
+    "id": 1651,
     "server_id": 13,
     "type": "house",
-    "name": "Дом",
-    "owner": "Antonio_Bonta",
+    "name": "в шкафу ларцы",
+    "owner": "Loving_Tv",
     "status": "Аукцион",
-    "x": 1565.46,
-    "y": 2757.07,
-    "price": 900123123,
+    "x": 2794.17,
+    "y": 2268.49,
+    "price": 150123123,
     "district": "Сан-Андреас"
   },
   {
@@ -23280,6 +23268,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1848,
+    "server_id": 13,
+    "type": "house",
+    "name": "M-2",
+    "owner": "Saint_Chasergoon",
+    "status": "Аукцион",
+    "x": 2608.51,
+    "y": 2195.56,
+    "price": 250000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1859,
     "server_id": 13,
     "type": "house",
@@ -23288,7 +23288,7 @@
     "status": "Аукцион",
     "x": 2639.13,
     "y": 2185.54,
-    "price": 270000000,
+    "price": 250000000,
     "district": "Сан-Андреас"
   },
   {

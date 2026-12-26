@@ -10191,7 +10191,7 @@
     "id": 850,
     "server_id": 4,
     "type": "house",
-    "name": "H.Salo Corporation",
+    "name": "Salo Corporation",
     "owner": "Hunter_Salo",
     "status": "Занято",
     "x": -2192.76,
@@ -11532,6 +11532,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 963,
+    "server_id": 4,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Earl_Long",
+    "status": "Занято",
+    "x": -2281.87,
+    "y": 999.552,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 964,
     "server_id": 4,
     "type": "house",
@@ -11744,6 +11756,18 @@
     "status": "Занято",
     "x": -2126.85,
     "y": 978.4249,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 982,
+    "server_id": 4,
+    "type": "house",
+    "name": "Vamp",
+    "owner": "Nikitka_Vamp",
+    "status": "Занято",
+    "x": -2130.1,
+    "y": 942.5419,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12320,18 +12344,6 @@
     "status": "Занято",
     "x": 1762.67,
     "y": 2871.14,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1031,
-    "server_id": 4,
-    "type": "house",
-    "name": "autohotkey fam",
-    "owner": "Skuff_Gryaznulkin",
-    "status": "Занято",
-    "x": 1760.18,
-    "y": 2870.82,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18392,6 +18404,18 @@
     "status": "Занято",
     "x": 1664.85,
     "y": 2846.08,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1539,
+    "server_id": 4,
+    "type": "house",
+    "name": "defenders crew",
+    "owner": "Skuff_Gryaznulkin",
+    "status": "Занято",
+    "x": 2750.39,
+    "y": -1205.69,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25200,27 +25224,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 963,
+    "id": 1031,
     "server_id": 4,
     "type": "house",
-    "name": "Дом",
-    "owner": "Earl_Long",
+    "name": "autohotkey fam",
+    "owner": "Skuff_Gryaznulkin",
     "status": "Аукцион",
-    "x": -2281.87,
-    "y": 999.552,
-    "price": 400000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 982,
-    "server_id": 4,
-    "type": "house",
-    "name": "Hokage Empire",
-    "owner": "Catalin_Hokage",
-    "status": "Аукцион",
-    "x": -2130.1,
-    "y": 942.5419,
-    "price": 350000000,
+    "x": 1760.18,
+    "y": 2870.82,
+    "price": 300000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25245,30 +25257,6 @@
     "x": -2883.58,
     "y": 736.767,
     "price": 400000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1539,
-    "server_id": 4,
-    "type": "house",
-    "name": "defenders crew",
-    "owner": "Pablo_Immortals",
-    "status": "Аукцион",
-    "x": 2750.39,
-    "y": -1205.69,
-    "price": 200123123,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 358,
-    "server_id": 4,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Ben_Wizard",
-    "status": "Аукцион",
-    "x": -2103.59,
-    "y": -2342.04,
-    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -27368,6 +27356,18 @@
     "status": "Занято",
     "x": 693.619,
     "y": 1967.68,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 358,
+    "server_id": 4,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Ben_Wizard",
+    "status": "Занято",
+    "x": -2103.59,
+    "y": -2342.04,
     "price": 0,
     "district": "Сан-Андреас"
   },
