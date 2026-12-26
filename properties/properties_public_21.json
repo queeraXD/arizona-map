@@ -3396,6 +3396,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 283,
+    "server_id": 21,
+    "type": "house",
+    "name": "Уютненький домик",
+    "owner": "Moskovskij_Kokain",
+    "status": "Занято",
+    "x": 2208.54,
+    "y": -1025.8,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 284,
     "server_id": 21,
     "type": "house",
@@ -5640,18 +5652,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 471,
-    "server_id": 21,
-    "type": "house",
-    "name": "Madoka<3Homura",
-    "owner": "Munuctep_Makapon",
-    "status": "Занято",
-    "x": 2398.27,
-    "y": 736.0989,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 472,
     "server_id": 21,
     "type": "house",
@@ -6816,18 +6816,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 569,
-    "server_id": 21,
-    "type": "house",
-    "name": "Нафтоперевозка Сomp",
-    "owner": "After_Hours",
-    "status": "Занято",
-    "x": 452.07,
-    "y": 1246.99,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 570,
     "server_id": 21,
     "type": "house",
@@ -7388,18 +7376,6 @@
     "status": "Занято",
     "x": -684.244,
     "y": 939.393,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 617,
-    "server_id": 21,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Vadim_Freedom",
-    "status": "Занято",
-    "x": -881.726,
-    "y": 1532.36,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10193,10 +10169,10 @@
     "type": "house",
     "name": "Denastia Monopoly",
     "owner": "Slava_Tesla",
-    "status": "Аукцион",
+    "status": "Занято",
     "x": -2222.18,
     "y": 1163.98,
-    "price": 399000000,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
@@ -11033,10 +11009,10 @@
     "type": "house",
     "name": "Grimm",
     "owner": "Slava_Tesla",
-    "status": "Аукцион",
+    "status": "Занято",
     "x": -2280.46,
     "y": 1130.83,
-    "price": 379000000,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
@@ -21912,15 +21888,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 283,
+    "id": 471,
     "server_id": 21,
     "type": "house",
-    "name": "Уютненький домик",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 2208.54,
-    "y": -1025.8,
-    "price": 0,
+    "name": "Дом",
+    "owner": "Munuctep_Makapon",
+    "status": "Аукцион",
+    "x": 2398.27,
+    "y": 736.0989,
+    "price": 250000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 569,
+    "server_id": 21,
+    "type": "house",
+    "name": "Нафтоперевозка Сomp",
+    "owner": "After_Hours",
+    "status": "Аукцион",
+    "x": 452.07,
+    "y": 1246.99,
+    "price": 550000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 617,
+    "server_id": 21,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Vadim_Freedom",
+    "status": "Аукцион",
+    "x": -881.726,
+    "y": 1532.36,
+    "price": 150000000,
     "district": "Сан-Андреас"
   },
   {

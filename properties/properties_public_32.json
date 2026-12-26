@@ -3904,7 +3904,7 @@
     "server_id": 32,
     "type": "house",
     "name": ":u1f4b2:Price Village:u1f4b2:",
-    "owner": "Sell_Price",
+    "owner": "Best_Price",
     "status": "Занято",
     "x": 340.0769,
     "y": 33.6021,
@@ -5836,7 +5836,7 @@
     "server_id": 32,
     "type": "house",
     "name": "хуета",
-    "owner": "Bomj_Bomj",
+    "owner": "Slavik_Vor",
     "status": "Занято",
     "x": 2094.08,
     "y": 774.7,
@@ -6200,6 +6200,18 @@
     "status": "Занято",
     "x": 1641.34,
     "y": 2044.78,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 518,
+    "server_id": 32,
+    "type": "house",
+    "name": "dream corp.",
+    "owner": "Nekich_Bossov",
+    "status": "Занято",
+    "x": 1595.41,
+    "y": 2070.99,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6692,6 +6704,18 @@
     "status": "Занято",
     "x": 238.8159,
     "y": 1026.24,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 560,
+    "server_id": 32,
+    "type": "house",
+    "name": "Топчик",
+    "owner": "Ernest_Kovalsky",
+    "status": "Занято",
+    "x": 227.699,
+    "y": 1070.82,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9543,8 +9567,8 @@
     "id": 802,
     "server_id": 32,
     "type": "house",
-    "name": "kron9",
-    "owner": "Kiron_Black",
+    "name": "kRoni4",
+    "owner": "Aki_Destroyer",
     "status": "Занято",
     "x": -2321.73,
     "y": 820.036,
@@ -9620,18 +9644,6 @@
     "status": "Занято",
     "x": -2722.88,
     "y": -127.9029,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 809,
-    "server_id": 32,
-    "type": "house",
-    "name": "GAME OVER",
-    "owner": "Blade_Brooks",
-    "status": "Занято",
-    "x": -2720.98,
-    "y": -120.787,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -13940,6 +13952,18 @@
     "status": "Занято",
     "x": -986.9279,
     "y": -1877.55,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1170,
+    "server_id": 32,
+    "type": "house",
+    "name": "pes family",
+    "owner": "html",
+    "status": "Занято",
+    "x": -970.8699,
+    "y": -1877.33,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19248,18 +19272,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1642,
-    "server_id": 32,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Oliver_Farmila",
-    "status": "Занято",
-    "x": 1974.73,
-    "y": -1671.19,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1643,
     "server_id": 32,
     "type": "house",
@@ -22452,39 +22464,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 518,
-    "server_id": 32,
-    "type": "house",
-    "name": "dream corp.",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 1595.41,
-    "y": 2070.99,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 289,
     "server_id": 32,
     "type": "house",
     "name": "Rent House 9",
-    "owner": "Kedroviy_Oreh",
+    "owner": "Maksimka_Kiskader",
     "status": "Аукцион",
     "x": 2534.44,
     "y": -1063.42,
-    "price": 1200123123,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 560,
-    "server_id": 32,
-    "type": "house",
-    "name": "By Spirit<3",
-    "owner": "Spirit_Lovely",
-    "status": "Аукцион",
-    "x": 227.699,
-    "y": 1070.82,
-    "price": 1800000000,
+    "price": 2000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22500,15 +22488,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1170,
+    "id": 809,
     "server_id": 32,
     "type": "house",
-    "name": "pes family",
-    "owner": "html",
+    "name": "GAME OVER",
+    "owner": "Blade_Brooks",
     "status": "Аукцион",
-    "x": -970.8699,
-    "y": -1877.33,
-    "price": 6000000000,
+    "x": -2720.98,
+    "y": -120.787,
+    "price": 999000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1642,
+    "server_id": 32,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Oliver_Farmila",
+    "status": "Аукцион",
+    "x": 1974.73,
+    "y": -1671.19,
+    "price": 2500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22520,7 +22520,7 @@
     "status": "Аукцион",
     "x": -789.703,
     "y": 2747.8,
-    "price": 1200000000,
+    "price": 999000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22545,6 +22545,18 @@
     "x": 196.119,
     "y": -116.76,
     "price": 9000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 253,
+    "server_id": 32,
+    "type": "business",
+    "name": "АЗС/Магазин механики",
+    "owner": "Yarik_Mart",
+    "status": "Аукцион",
+    "x": 441.766,
+    "y": 313.07,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23996,18 +24008,6 @@
     "status": "Занято",
     "x": -2975.86,
     "y": 623.271,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 253,
-    "server_id": 32,
-    "type": "business",
-    "name": "АЗС/Магазин механики",
-    "owner": "Yarik_Mart",
-    "status": "Занято",
-    "x": 441.766,
-    "y": 313.07,
     "price": 0,
     "district": "Сан-Андреас"
   },

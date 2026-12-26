@@ -960,18 +960,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 80,
-    "server_id": 24,
-    "type": "house",
-    "name": ":arz:Scott Monopoly:arz:",
-    "owner": "Tomas_Scott",
-    "status": "Занято",
-    "x": 2257.17,
-    "y": -1643.95,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 81,
     "server_id": 24,
     "type": "house",
@@ -4124,6 +4112,18 @@
     "status": "Занято",
     "x": 719.0629,
     "y": 300.639,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 344,
+    "server_id": 24,
+    "type": "house",
+    "name": "Blacberry",
+    "owner": "Stepan_Nocap",
+    "status": "Занято",
+    "x": 746.4089,
+    "y": 304.946,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -7540,7 +7540,7 @@
     "server_id": 24,
     "type": "house",
     "name": "Дом",
-    "owner": "IolIllogshaI_Ilila",
+    "owner": "Quetruanez_Eloquence",
     "status": "Занято",
     "x": -207.4239,
     "y": 1119.16,
@@ -11103,7 +11103,7 @@
     "id": 927,
     "server_id": 24,
     "type": "house",
-    "name": "mark gang",
+    "name": "питупи",
     "owner": "Dark_Touyt",
     "status": "Занято",
     "x": -1842.22,
@@ -12456,6 +12456,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1040,
+    "server_id": 24,
+    "type": "house",
+    "name": "Maining Farming",
+    "owner": "Timur_Krutoy",
+    "status": "Занято",
+    "x": -1727.98,
+    "y": 1138.91,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1041,
     "server_id": 24,
     "type": "house",
@@ -12716,18 +12728,6 @@
     "status": "Занято",
     "x": 2202.82,
     "y": -1364.18,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1063,
-    "server_id": 24,
-    "type": "house",
-    "name": "дом евы",
-    "owner": "[27]Pretty_Girls",
-    "status": "Занято",
-    "x": 2256.61,
-    "y": -1396.43,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -13132,7 +13132,7 @@
     "server_id": 24,
     "type": "house",
     "name": "Дом",
-    "owner": "Dill_Polor",
+    "owner": "Stepan_Nocap",
     "status": "Занято",
     "x": -2223.62,
     "y": 820.458,
@@ -22020,27 +22020,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 344,
+    "id": 80,
     "server_id": 24,
     "type": "house",
-    "name": "Blacberry",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 746.4089,
-    "y": 304.946,
-    "price": 0,
+    "name": ":arz:Scott Monopoly:arz:",
+    "owner": "Tomas_Scott",
+    "status": "Аукцион",
+    "x": 2257.17,
+    "y": -1643.95,
+    "price": 1200000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1040,
+    "id": 1063,
     "server_id": 24,
     "type": "house",
-    "name": "Maining Farming",
-    "owner": "Stepan_Nocap",
+    "name": "дом евы",
+    "owner": "[27]Pretty_Girls",
     "status": "Аукцион",
-    "x": -1727.98,
-    "y": 1138.91,
-    "price": 120000000,
+    "x": 2256.61,
+    "y": -1396.43,
+    "price": 50123123,
     "district": "Сан-Андреас"
   },
   {

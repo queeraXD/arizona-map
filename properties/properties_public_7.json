@@ -11393,10 +11393,10 @@
     "type": "house",
     "name": "Домик N5",
     "owner": "Brazilian_Phonk",
-    "status": "Аукцион",
+    "status": "Занято",
     "x": -2239.15,
     "y": 980.637,
-    "price": 3600000000,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
@@ -21060,18 +21060,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1755,
-    "server_id": 7,
-    "type": "house",
-    "name": "Дом в лв",
-    "owner": "Evgen_Chelak",
-    "status": "Занято",
-    "x": 1461.28,
-    "y": 2026.99,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1756,
     "server_id": 7,
     "type": "house",
@@ -21188,18 +21176,6 @@
     "status": "Занято",
     "x": 1408.29,
     "y": 1996.36,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1766,
-    "server_id": 7,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Adam_Leslie",
-    "status": "Занято",
-    "x": 1495.69,
-    "y": 2026.96,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22001,10 +21977,10 @@
     "type": "house",
     "name": "Cvlt",
     "owner": "Brazilian_Phonk",
-    "status": "Аукцион",
+    "status": "Занято",
     "x": 2794.28,
     "y": 2268.49,
-    "price": 2500000000,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
@@ -25545,6 +25521,30 @@
     "x": 7.3323,
     "y": 1012.12,
     "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1755,
+    "server_id": 7,
+    "type": "house",
+    "name": "Дом в лв",
+    "owner": "Evgen_Chelak",
+    "status": "Аукцион",
+    "x": 1461.28,
+    "y": 2026.99,
+    "price": 2000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1766,
+    "server_id": 7,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Adam_Leslie",
+    "status": "Аукцион",
+    "x": 1495.69,
+    "y": 2026.96,
+    "price": 1500000000,
     "district": "Сан-Андреас"
   },
   {

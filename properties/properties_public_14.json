@@ -1176,6 +1176,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 98,
+    "server_id": 14,
+    "type": "house",
+    "name": "Аboba",
+    "owner": "Slishu_Forbs",
+    "status": "Занято",
+    "x": 2652.88,
+    "y": -1989.43,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 99,
     "server_id": 14,
     "type": "house",
@@ -4316,18 +4328,6 @@
     "status": "Занято",
     "x": 648.853,
     "y": -1489.64,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 361,
-    "server_id": 14,
-    "type": "house",
-    "name": "<3 Sovhoz Corporation <3",
-    "owner": "Kosynoki_Rambery",
-    "status": "Занято",
-    "x": 903.398,
-    "y": -1512.91,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14412,6 +14412,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1202,
+    "server_id": 14,
+    "type": "house",
+    "name": "AIRAT YULDASHOV",
+    "owner": "Pivo_Zavodskoy",
+    "status": "Занято",
+    "x": -2789.18,
+    "y": 183.727,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1203,
     "server_id": 14,
     "type": "house",
@@ -15523,18 +15535,6 @@
     "owner": "Johny_Brdzhony",
     "status": "Занято",
     "x": -2554.0,
-    "y": 719.031,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1296,
-    "server_id": 14,
-    "type": "house",
-    "name": "ДОм",
-    "owner": "Jackk_Black",
-    "status": "Занято",
-    "x": -2581.42,
     "y": 719.031,
     "price": 0,
     "district": "Сан-Андреас"
@@ -19720,7 +19720,7 @@
     "server_id": 14,
     "type": "house",
     "name": "ARBUZ EMPIRE",
-    "owner": "Mauricio_Nevermore",
+    "owner": "Jose_Higgins",
     "status": "Занято",
     "x": -2182.95,
     "y": 956.6099,
@@ -22644,18 +22644,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1894,
-    "server_id": 14,
-    "type": "house",
-    "name": "BY DEFF",
-    "owner": "Lusya_Nampizdec",
-    "status": "Занято",
-    "x": 2473.16,
-    "y": -1417.44,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1895,
     "server_id": 14,
     "type": "house",
@@ -23676,27 +23664,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 98,
+    "id": 361,
     "server_id": 14,
     "type": "house",
-    "name": "Аboba",
-    "owner": "Slishu_Forbs",
+    "name": "<3 Sovhoz Corporation <3",
+    "owner": "Kosynoki_Rambery",
     "status": "Аукцион",
-    "x": 2652.88,
-    "y": -1989.43,
-    "price": 1000123132,
+    "x": 903.398,
+    "y": -1512.91,
+    "price": 5000000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1202,
+    "id": 1296,
     "server_id": 14,
     "type": "house",
-    "name": "AIRAT YULDASHOV",
-    "owner": "Vladimir_Netanyahu",
+    "name": "ДОм",
+    "owner": "Jackk_Black",
     "status": "Аукцион",
-    "x": -2789.18,
-    "y": 183.727,
-    "price": 277777777,
+    "x": -2581.42,
+    "y": 719.031,
+    "price": 550000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1894,
+    "server_id": 14,
+    "type": "house",
+    "name": "BY DEFF",
+    "owner": "Lusya_Nampizdec",
+    "status": "Аукцион",
+    "x": 2473.16,
+    "y": -1417.44,
+    "price": 200123123,
     "district": "Сан-Андреас"
   },
   {
@@ -23709,6 +23709,42 @@
     "x": 2095.76,
     "y": -1211.73,
     "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 40,
+    "server_id": 14,
+    "type": "business",
+    "name": "Аренда транспорта",
+    "owner": "Jin_Tonik",
+    "status": "Аукцион",
+    "x": 1393.84,
+    "y": 400.944,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 55,
+    "server_id": 14,
+    "type": "business",
+    "name": "Аренда транспорта",
+    "owner": "Mirco_Diamond",
+    "status": "Аукцион",
+    "x": 2262.75,
+    "y": 2036.09,
+    "price": 8200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 314,
+    "server_id": 14,
+    "type": "business",
+    "name": "Body Shop",
+    "owner": "Jin_Tonik",
+    "status": "Аукцион",
+    "x": 1004.554,
+    "y": -1356.182,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25880,18 +25916,6 @@
     "status": "Занято",
     "x": 2200.76,
     "y": 1394.81,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 55,
-    "server_id": 14,
-    "type": "business",
-    "name": "Аренда транспорта",
-    "owner": "Mirco_Diamond",
-    "status": "Занято",
-    "x": 2262.75,
-    "y": 2036.09,
     "price": 0,
     "district": "Сан-Андреас"
   },
