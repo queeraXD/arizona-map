@@ -3396,18 +3396,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 283,
-    "server_id": 21,
-    "type": "house",
-    "name": "Уютненький домик",
-    "owner": "Vadymka_Galante",
-    "status": "Занято",
-    "x": 2208.54,
-    "y": -1025.8,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 284,
     "server_id": 21,
     "type": "house",
@@ -6856,7 +6844,7 @@
     "server_id": 21,
     "type": "house",
     "name": "Дом Эдуарда 3",
-    "owner": "Yatsik_Vishnevsky",
+    "owner": "Philarmonia_Art",
     "status": "Занято",
     "x": 532.2399,
     "y": 1301.69,
@@ -7360,7 +7348,7 @@
     "server_id": 21,
     "type": "house",
     "name": "<3 KuvaldaVillage <3",
-    "owner": "Andrey_Volshebnik",
+    "owner": "Philarmonia_Art",
     "status": "Занято",
     "x": -881.6329,
     "y": 1562.08,
@@ -10200,6 +10188,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 850,
+    "server_id": 21,
+    "type": "house",
+    "name": "Denastia Monopoly",
+    "owner": "Slava_Tesla",
+    "status": "Аукцион",
+    "x": -2222.18,
+    "y": 1163.98,
+    "price": 399000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 851,
     "server_id": 21,
     "type": "house",
@@ -10932,18 +10932,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 913,
-    "server_id": 21,
-    "type": "house",
-    "name": "Snow",
-    "owner": "Red_Rocket",
-    "status": "Занято",
-    "x": -2126.81,
-    "y": 1087.49,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 914,
     "server_id": 21,
     "type": "house",
@@ -11037,6 +11025,18 @@
     "x": -2282.07,
     "y": 1089.04,
     "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 922,
+    "server_id": 21,
+    "type": "house",
+    "name": "Grimm",
+    "owner": "Slava_Tesla",
+    "status": "Аукцион",
+    "x": -2280.46,
+    "y": 1130.83,
+    "price": 379000000,
     "district": "Сан-Андреас"
   },
   {
@@ -21912,27 +21912,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 850,
+    "id": 283,
     "server_id": 21,
     "type": "house",
-    "name": "Denastia Monopoly",
-    "owner": "Slava_Tesla",
-    "status": "Аукцион",
-    "x": -2222.18,
-    "y": 1163.98,
-    "price": 399000000,
+    "name": "Уютненький домик",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 2208.54,
+    "y": -1025.8,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
-    "id": 922,
+    "id": 913,
     "server_id": 21,
     "type": "house",
-    "name": "Grimm",
-    "owner": "Slava_Tesla",
+    "name": "Snow",
+    "owner": "Государство",
     "status": "Аукцион",
-    "x": -2280.46,
-    "y": 1130.83,
-    "price": 379000000,
+    "x": -2126.81,
+    "y": 1087.49,
+    "price": 10000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22000,7 +22000,7 @@
     "server_id": 21,
     "type": "business",
     "name": "Амуниция/Тир",
-    "owner": "Kawai_Donatte",
+    "owner": "Luke_Anderson",
     "status": "Занято",
     "x": -316.162,
     "y": 829.757,

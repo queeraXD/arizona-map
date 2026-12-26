@@ -5172,18 +5172,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 431,
-    "server_id": 20,
-    "type": "house",
-    "name": "BenzoHouse",
-    "owner": "Beauty_School",
-    "status": "Занято",
-    "x": 253.3269,
-    "y": -22.4484,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 432,
     "server_id": 20,
     "type": "house",
@@ -5312,6 +5300,18 @@
     "status": "Занято",
     "x": 2389.24,
     "y": -1037.06,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 443,
+    "server_id": 20,
+    "type": "house",
+    "name": "Abramstone",
+    "owner": "Bitashka_Travmatolog",
+    "status": "Занято",
+    "x": 2370.23,
+    "y": -1034.98,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -7332,18 +7332,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 612,
-    "server_id": 20,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Beauty_School",
-    "status": "Занято",
-    "x": -830.166,
-    "y": 1589.46,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 613,
     "server_id": 20,
     "type": "house",
@@ -8536,7 +8524,7 @@
     "server_id": 20,
     "type": "house",
     "name": "retribution",
-    "owner": "Vladik_Dryn",
+    "owner": "Cherniy_Savchenko",
     "status": "Занято",
     "x": 1573.09,
     "y": 2658.39,
@@ -12088,7 +12076,7 @@
     "server_id": 20,
     "type": "house",
     "name": "retribution",
-    "owner": "Vladik_Dryn",
+    "owner": "Aquatrip_Trouble",
     "status": "Занято",
     "x": -2549.0,
     "y": 1145.65,
@@ -12196,7 +12184,7 @@
     "server_id": 20,
     "type": "house",
     "name": "retribution",
-    "owner": "Vladik_Dryn",
+    "owner": "Aquatrip_Trouble",
     "status": "Занято",
     "x": -2563.4,
     "y": 1148.33,
@@ -20691,7 +20679,7 @@
     "id": 1725,
     "server_id": 20,
     "type": "house",
-    "name": "Martine",
+    "name": "халупа Roberto",
     "owner": "Roberto_Clavali",
     "status": "Занято",
     "x": 2476.57,
@@ -22344,15 +22332,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 443,
+    "id": 431,
     "server_id": 20,
     "type": "house",
-    "name": "Abramstone",
-    "owner": "Valeriy_Lorenso",
-    "status": "Аукцион",
-    "x": 2370.23,
-    "y": -1034.98,
-    "price": 350123123,
+    "name": "BenzoHouse",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 253.3269,
+    "y": -22.4484,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 612,
+    "server_id": 20,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -830.166,
+    "y": 1589.46,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {

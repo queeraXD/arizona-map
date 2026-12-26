@@ -1116,6 +1116,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 93,
+    "server_id": 10,
+    "type": "house",
+    "name": "Perforator FAMILY",
+    "owner": "Maloy_Borzyy",
+    "status": "Занято",
+    "x": 2016.54,
+    "y": -1629.92,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 94,
     "server_id": 10,
     "type": "house",
@@ -4149,6 +4161,18 @@
     "x": 1252.6,
     "y": -901.893,
     "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 347,
+    "server_id": 10,
+    "type": "house",
+    "name": "KladOPG",
+    "owner": "Despair_Empressions",
+    "status": "Аукцион",
+    "x": 1242.61,
+    "y": -878.179,
+    "price": 200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -8288,18 +8312,6 @@
     "status": "Занято",
     "x": 1274.87,
     "y": 2522.6,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 693,
-    "server_id": 10,
-    "type": "house",
-    "name": "ВП House",
-    "owner": "Vlad_Romanenkoo",
-    "status": "Занято",
-    "x": 1316.23,
-    "y": 2524.48,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23328,39 +23340,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 93,
+    "id": 693,
     "server_id": 10,
     "type": "house",
-    "name": "Perforator FAMILY",
-    "owner": "Maloy_Borzyy",
-    "status": "Аукцион",
-    "x": 2016.54,
-    "y": -1629.92,
-    "price": 1000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 347,
-    "server_id": 10,
-    "type": "house",
-    "name": "KladOPG",
-    "owner": "Despair_Empressions",
-    "status": "Аукцион",
-    "x": 1242.61,
-    "y": -878.179,
-    "price": 200000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 99,
-    "server_id": 10,
-    "type": "business",
-    "name": "Магазин аксессуаров",
-    "owner": "Vulfi_Karleone",
-    "status": "Аукцион",
-    "x": -2089.11,
-    "y": 84.268,
-    "price": 290123,
+    "name": "ВП House",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 1316.23,
+    "y": 2524.48,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
@@ -25724,6 +25712,18 @@
     "status": "Занято",
     "x": 2016.15,
     "y": 1149.97,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 99,
+    "server_id": 10,
+    "type": "business",
+    "name": "Магазин аксессуаров",
+    "owner": "Vulfi_Karleone",
+    "status": "Занято",
+    "x": -2089.11,
+    "y": 84.268,
     "price": 0,
     "district": "Сан-Андреас"
   },

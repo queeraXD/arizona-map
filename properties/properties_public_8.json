@@ -819,7 +819,7 @@
     "id": 68,
     "server_id": 8,
     "type": "house",
-    "name": "nasvay",
+    "name": "nasvay/resources",
     "owner": "Nasvay_McTraher",
     "status": "Занято",
     "x": 2393.19,
@@ -18828,18 +18828,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1570,
-    "server_id": 8,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Klema_Negodnicov",
-    "status": "Занято",
-    "x": 662.4379,
-    "y": -1440.36,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1571,
     "server_id": 8,
     "type": "house",
@@ -20283,7 +20271,7 @@
     "id": 1691,
     "server_id": 8,
     "type": "house",
-    "name": "nasvay",
+    "name": "nasvay/guns",
     "owner": "Nasvay_McTraher",
     "status": "Занято",
     "x": 2000.3,
@@ -20876,6 +20864,18 @@
     "status": "Занято",
     "x": 885.4249,
     "y": 2238.86,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1741,
+    "server_id": 8,
+    "type": "house",
+    "name": "$ Benzo s house $",
+    "owner": "Benzo_Mafia",
+    "status": "Занято",
+    "x": 885.424,
+    "y": 2346.05,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23952,6 +23952,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1998,
+    "server_id": 8,
+    "type": "house",
+    "name": "Мууррр",
+    "owner": "Rino_Hokage",
+    "status": "Занято",
+    "x": 2511.58,
+    "y": 1682.87,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1999,
     "server_id": 8,
     "type": "house",
@@ -24684,6 +24696,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 2061,
+    "server_id": 8,
+    "type": "house",
+    "name": "Деп условие",
+    "owner": "Leaner_Player",
+    "status": "Занято",
+    "x": 2615.11,
+    "y": -1233.48,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 2062,
     "server_id": 8,
     "type": "house",
@@ -25059,7 +25083,7 @@
     "id": 2093,
     "server_id": 8,
     "type": "house",
-    "name": "nasvay",
+    "name": "nasvay/box",
     "owner": "Nasvay_McTraher",
     "status": "Занято",
     "x": 2622.0,
@@ -25752,39 +25776,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1741,
+    "id": 1570,
     "server_id": 8,
     "type": "house",
-    "name": "Family Gotti",
-    "owner": "Puw_Puw",
-    "status": "Аукцион",
-    "x": 885.424,
-    "y": 2346.05,
-    "price": 400000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1998,
-    "server_id": 8,
-    "type": "house",
-    "name": "Мууррр",
-    "owner": "Bigg_Bratok",
-    "status": "Аукцион",
-    "x": 2511.58,
-    "y": 1682.87,
-    "price": 150000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 2061,
-    "server_id": 8,
-    "type": "house",
-    "name": "Деп условие",
-    "owner": "Leaner_Player",
-    "status": "Аукцион",
-    "x": 2615.11,
-    "y": -1233.48,
-    "price": 300000000,
+    "name": "Дом",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 662.4379,
+    "y": -1440.36,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {

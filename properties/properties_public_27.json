@@ -8832,6 +8832,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 737,
+    "server_id": 27,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Ruslan_Marmeladoviy",
+    "status": "Занято",
+    "x": -2881.09,
+    "y": 989.736,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 738,
     "server_id": 27,
     "type": "house",
@@ -9412,7 +9424,7 @@
     "server_id": 27,
     "type": "house",
     "name": "Моя любимая хатка",
-    "owner": "Sakoru_Tremagucci",
+    "owner": "Iflexick_Doc",
     "status": "Занято",
     "x": -2513.51,
     "y": 885.7399,
@@ -10168,7 +10180,7 @@
     "server_id": 27,
     "type": "house",
     "name": "Дом",
-    "owner": "Kenake_Sparkquz",
+    "owner": "kenshin_montana",
     "status": "Занято",
     "x": -2158.05,
     "y": 1148.62,
@@ -12508,7 +12520,7 @@
     "server_id": 27,
     "type": "house",
     "name": "Дом",
-    "owner": "Kenake_Sparkquz",
+    "owner": "Seldom_Waymp",
     "status": "Занято",
     "x": -1780.35,
     "y": 1138.77,
@@ -12908,6 +12920,18 @@
     "status": "Занято",
     "x": -2895.53,
     "y": 1017.01,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1078,
+    "server_id": 27,
+    "type": "house",
+    "name": "depressed",
+    "owner": "Blood_Depressed",
+    "status": "Занято",
+    "x": -2887.9,
+    "y": 1002.04,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15840,18 +15864,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1323,
-    "server_id": 27,
-    "type": "house",
-    "name": "Challenger??",
-    "owner": "Dante_Doc",
-    "status": "Занято",
-    "x": 1465.76,
-    "y": 364.191,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1324,
     "server_id": 27,
     "type": "house",
@@ -16256,6 +16268,18 @@
     "status": "Занято",
     "x": -688.2239,
     "y": 1242.87,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1358,
+    "server_id": 27,
+    "type": "house",
+    "name": "ONYXFLARE | x26",
+    "owner": "Pretty_Girls",
+    "status": "Занято",
+    "x": 2043.3,
+    "y": 776.101,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -17648,18 +17672,6 @@
     "status": "Занято",
     "x": 500.842,
     "y": 1116.31,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1475,
-    "server_id": 27,
-    "type": "house",
-    "name": "Challenger ??",
-    "owner": "Dante_Doc",
-    "status": "Занято",
-    "x": 475.7369,
-    "y": 1394.56,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22600,7 +22612,7 @@
     "server_id": 27,
     "type": "house",
     "name": "bop",
-    "owner": "Kenake_Sparkquz",
+    "owner": "Seldom_Waymp",
     "status": "Занято",
     "x": -2240.51,
     "y": 786.098,
@@ -22700,18 +22712,6 @@
     "status": "Занято",
     "x": -2620.89,
     "y": 120.813,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1896,
-    "server_id": 27,
-    "type": "house",
-    "name": "домик",
-    "owner": "Nabor_Bykv",
-    "status": "Занято",
-    "x": -2623.46,
-    "y": 131.613,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24420,14 +24420,38 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1358,
+    "id": 1323,
     "server_id": 27,
     "type": "house",
-    "name": "ONYXFLARE | x26",
+    "name": "Challenger??",
     "owner": "Государство",
     "status": "Свободно",
-    "x": 2043.3,
-    "y": 776.101,
+    "x": 1465.76,
+    "y": 364.191,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1475,
+    "server_id": 27,
+    "type": "house",
+    "name": "Challenger ??",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 475.7369,
+    "y": 1394.56,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1896,
+    "server_id": 27,
+    "type": "house",
+    "name": "домик",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -2623.46,
+    "y": 131.613,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24441,30 +24465,6 @@
     "x": 1280.86,
     "y": -874.83,
     "price": 350000123,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 737,
-    "server_id": 27,
-    "type": "house",
-    "name": "Mining 10 LVL",
-    "owner": "Pere_Motka",
-    "status": "Аукцион",
-    "x": -2881.09,
-    "y": 989.736,
-    "price": 1000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1078,
-    "server_id": 27,
-    "type": "house",
-    "name": "DOC",
-    "owner": "Pere_Motka",
-    "status": "Аукцион",
-    "x": -2887.9,
-    "y": 1002.04,
-    "price": 1000000,
     "district": "Сан-Андреас"
   },
   {

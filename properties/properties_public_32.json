@@ -6204,18 +6204,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 518,
-    "server_id": 32,
-    "type": "house",
-    "name": "dream corp.",
-    "owner": "Incredible_Dream",
-    "status": "Занято",
-    "x": 1595.41,
-    "y": 2070.99,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 519,
     "server_id": 32,
     "type": "house",
@@ -10407,7 +10395,7 @@
     "id": 874,
     "server_id": 32,
     "type": "house",
-    "name": "sovhoz 7lvl",
+    "name": ":u1f4b2: Price Village :u1f4b2:",
     "owner": "Best_Price",
     "status": "Занято",
     "x": -279.2569,
@@ -14720,6 +14708,18 @@
     "status": "Занято",
     "x": -2433.73,
     "y": 1281.56,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1235,
+    "server_id": 32,
+    "type": "house",
+    "name": "France x Roxy",
+    "owner": "Andrew_France",
+    "status": "Занято",
+    "x": -2433.99,
+    "y": 1274.1,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19251,7 +19251,7 @@
     "id": 1642,
     "server_id": 32,
     "type": "house",
-    "name": "\\\"Brooks\\\" HOUSE",
+    "name": "Дом",
     "owner": "Oliver_Farmila",
     "status": "Занято",
     "x": 1974.73,
@@ -19956,6 +19956,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1701,
+    "server_id": 32,
+    "type": "house",
+    "name": "pes family",
+    "owner": "html",
+    "status": "Занято",
+    "x": 2472.85,
+    "y": -1366.2,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1702,
     "server_id": 32,
     "type": "house",
@@ -20440,7 +20452,7 @@
     "server_id": 32,
     "type": "house",
     "name": "Brooks home",
-    "owner": "Blade_Brooks",
+    "owner": "Neo_Loore",
     "status": "Занято",
     "x": -851.525,
     "y": 2761.52,
@@ -20540,18 +20552,6 @@
     "status": "Занято",
     "x": -789.7039,
     "y": 2747.78,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1751,
-    "server_id": 32,
-    "type": "house",
-    "name": "Brooks house",
-    "owner": "Blade_Brooks",
-    "status": "Занято",
-    "x": -789.703,
-    "y": 2747.8,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21783,7 +21783,7 @@
     "id": 1854,
     "server_id": 32,
     "type": "house",
-    "name": "BLD House",
+    "name": "$Майнинг$",
     "owner": "Buldozer_Benzopilov",
     "status": "Занято",
     "x": 2645.28,
@@ -22452,6 +22452,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 518,
+    "server_id": 32,
+    "type": "house",
+    "name": "dream corp.",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 1595.41,
+    "y": 2070.99,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 289,
     "server_id": 32,
     "type": "house",
@@ -22500,39 +22512,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1235,
+    "id": 1751,
     "server_id": 32,
     "type": "house",
-    "name": "$ MONOPOLY 3 $",
-    "owner": "Kedroviy_Oreh",
+    "name": "Brooks house",
+    "owner": "Blade_Brooks",
     "status": "Аукцион",
-    "x": -2433.99,
-    "y": 1274.1,
-    "price": 1200123123,
+    "x": -789.703,
+    "y": 2747.8,
+    "price": 1200000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1701,
-    "server_id": 32,
-    "type": "house",
-    "name": "pes family",
-    "owner": "html",
-    "status": "Аукцион",
-    "x": 2472.85,
-    "y": -1366.2,
-    "price": 1500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 85,
+    "id": 188,
     "server_id": 32,
     "type": "business",
-    "name": "Закусочная",
-    "owner": "Soichiro_Nakamura",
+    "name": "Ларек с уличной едой",
+    "owner": "Pay_Price",
     "status": "Аукцион",
-    "x": -1213.8,
-    "y": 1830.33,
-    "price": 9500000000,
+    "x": -88.37,
+    "y": 101.05,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24324,6 +24324,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 85,
+    "server_id": 32,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Andrei_Drummer",
+    "status": "Занято",
+    "x": -1213.8,
+    "y": 1830.33,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 106,
     "server_id": 32,
     "type": "business",
@@ -25424,18 +25436,6 @@
     "status": "Занято",
     "x": 158.63,
     "y": -1812.59,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 188,
-    "server_id": 32,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Pay_Price",
-    "status": "Занято",
-    "x": -88.37,
-    "y": 101.05,
     "price": 0,
     "district": "Сан-Андреас"
   },

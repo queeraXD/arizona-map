@@ -5595,7 +5595,7 @@
     "id": 466,
     "server_id": 6,
     "type": "house",
-    "name": "монополия \\\"ендерр\\\"",
+    "name": "Дом",
     "owner": "Andriy_Shakura",
     "status": "Занято",
     "x": 2317.92,
@@ -7016,6 +7016,18 @@
     "status": "Занято",
     "x": -219.5899,
     "y": 2767.46,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 585,
+    "server_id": 6,
+    "type": "house",
+    "name": "$Новогодний притон$",
+    "owner": "Rich_Honson",
+    "status": "Занято",
+    "x": -306.5914,
+    "y": 2739.557,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14088,18 +14100,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1175,
-    "server_id": 6,
-    "type": "house",
-    "name": "Продаю // ЗВОНИТЕ!",
-    "owner": "Hard_Rockstar",
-    "status": "Занято",
-    "x": -2791.84,
-    "y": -24.398,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1176,
     "server_id": 6,
     "type": "house",
@@ -15188,6 +15188,18 @@
     "status": "Занято",
     "x": -2406.94,
     "y": 1135.86,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1267,
+    "server_id": 6,
+    "type": "house",
+    "name": "Divinity House",
+    "owner": "Essential_Divinity",
+    "status": "Занято",
+    "x": -2423.95,
+    "y": 1139.43,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24504,27 +24516,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 585,
+    "id": 1175,
     "server_id": 6,
     "type": "house",
-    "name": "$Новогодний притон$",
-    "owner": "Rich_Honson",
-    "status": "Аукцион",
-    "x": -306.5914,
-    "y": 2739.557,
-    "price": 250000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1267,
-    "server_id": 6,
-    "type": "house",
-    "name": "Деп.условия + Подвал + Гараж",
-    "owner": "Mustafa_Mansfield",
-    "status": "Аукцион",
-    "x": -2423.95,
-    "y": 1139.43,
-    "price": 230000000,
+    "name": "Продаю // ЗВОНИТЕ!",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -2791.84,
+    "y": -24.398,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
