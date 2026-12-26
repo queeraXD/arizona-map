@@ -1408,7 +1408,7 @@
     "server_id": 17,
     "type": "house",
     "name": "Дом",
-    "owner": "Vlad_Samurai",
+    "owner": "Jackson_Sparks",
     "status": "Занято",
     "x": -2402.41,
     "y": 886.161,
@@ -10332,18 +10332,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 863,
-    "server_id": 17,
-    "type": "house",
-    "name": "Автогонки",
-    "owner": "Jackson_Sparks",
-    "status": "Занято",
-    "x": -236.8439,
-    "y": 2491.76,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 864,
     "server_id": 17,
     "type": "house",
@@ -10508,30 +10496,6 @@
     "status": "Занято",
     "x": -197.4149,
     "y": 2529.87,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 878,
-    "server_id": 17,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Viper_Darkness",
-    "status": "Занято",
-    "x": -192.645,
-    "y": 2552.0,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 879,
-    "server_id": 17,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Luminisent_London",
-    "status": "Занято",
-    "x": -186.8869,
-    "y": 2539.08,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12452,18 +12416,6 @@
     "status": "Занято",
     "x": -1732.18,
     "y": 1114.92,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1040,
-    "server_id": 17,
-    "type": "house",
-    "name": "Автогонки",
-    "owner": "Raf_Absolute",
-    "status": "Занято",
-    "x": -1727.98,
-    "y": 1138.91,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19300,7 +19252,7 @@
     "server_id": 17,
     "type": "house",
     "name": "Дом",
-    "owner": "Dmitry_Belarus",
+    "owner": "Jackson_Sparks",
     "status": "Занято",
     "x": 2357.04,
     "y": 1031.28,
@@ -22452,6 +22404,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 863,
+    "server_id": 17,
+    "type": "house",
+    "name": "Автогонки",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -236.8439,
+    "y": 2491.76,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 154,
     "server_id": 17,
     "type": "house",
@@ -22472,19 +22436,43 @@
     "status": "Аукцион",
     "x": 1034.62,
     "y": -812.7239,
-    "price": 2750000000,
+    "price": 2300000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 73,
+    "id": 878,
     "server_id": 17,
-    "type": "business",
-    "name": "Магазин 24/7",
-    "owner": "Alex_Belarus",
+    "type": "house",
+    "name": "Дом",
+    "owner": "Viper_Darkness",
     "status": "Аукцион",
-    "x": 1657.04,
-    "y": 1741.65,
-    "price": 10000000000,
+    "x": -192.645,
+    "y": 2552.0,
+    "price": 50123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 879,
+    "server_id": 17,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Luminisent_London",
+    "status": "Аукцион",
+    "x": -186.8869,
+    "y": 2539.08,
+    "price": 100123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1040,
+    "server_id": 17,
+    "type": "house",
+    "name": "Автогонки",
+    "owner": "Raf_Absolute",
+    "status": "Аукцион",
+    "x": -1727.98,
+    "y": 1138.91,
+    "price": 150123123,
     "district": "Сан-Андреас"
   },
   {
@@ -23132,6 +23120,18 @@
     "status": "Занято",
     "x": 1998.29,
     "y": 2302.91,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 73,
+    "server_id": 17,
+    "type": "business",
+    "name": "Магазин 24/7",
+    "owner": "Lord_Moretti",
+    "status": "Занято",
+    "x": 1657.04,
+    "y": 1741.65,
     "price": 0,
     "district": "Сан-Андреас"
   },
