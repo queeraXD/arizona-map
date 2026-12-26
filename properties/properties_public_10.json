@@ -6600,6 +6600,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 551,
+    "server_id": 10,
+    "type": "house",
+    "name": "Владения Булавки",
+    "owner": "Wonder_Ful",
+    "status": "Занято",
+    "x": 536.656,
+    "y": 1138.79,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 552,
     "server_id": 10,
     "type": "house",
@@ -7012,7 +7024,7 @@
     "server_id": 10,
     "type": "house",
     "name": "Melancholy House",
-    "owner": "Viper_Darkness",
+    "owner": "Joshua_Gold",
     "status": "Занято",
     "x": -582.4019,
     "y": 2712.93,
@@ -7840,7 +7852,7 @@
     "server_id": 10,
     "type": "house",
     "name": "Свои",
-    "owner": "Pak_Reva",
+    "owner": "Vlad_Lovec",
     "status": "Занято",
     "x": 2013.32,
     "y": 730.669,
@@ -10788,18 +10800,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 902,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "LilDrey_Savchenko",
-    "status": "Занято",
-    "x": -2065.95,
-    "y": 1160.62,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 903,
     "server_id": 10,
     "type": "house",
@@ -11420,18 +11420,6 @@
     "status": "Занято",
     "x": -2159.76,
     "y": 965.578,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 955,
-    "server_id": 10,
-    "type": "house",
-    "name": "Hololive EN",
-    "owner": "Jenskaya_Pizdenka",
-    "status": "Занято",
-    "x": -2159.6,
-    "y": 946.984,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12668,18 +12656,6 @@
     "status": "Занято",
     "x": -2028.67,
     "y": 1275.96,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1059,
-    "server_id": 10,
-    "type": "house",
-    "name": "притон",
-    "owner": "Explosive_Box",
-    "status": "Занято",
-    "x": -2024.04,
-    "y": 1275.91,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14988,18 +14964,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1252,
-    "server_id": 10,
-    "type": "house",
-    "name": "Дом",
-    "owner": "LilDrey_Savchenko",
-    "status": "Занято",
-    "x": -2340.02,
-    "y": 656.7349,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1253,
     "server_id": 10,
     "type": "house",
@@ -15568,7 +15532,7 @@
     "server_id": 10,
     "type": "house",
     "name": "Cullen Group || by Karma.Noire ",
-    "owner": "Pak_Reva",
+    "owner": "Ubil_Cheloveka",
     "status": "Занято",
     "x": -2541.46,
     "y": -198.798,
@@ -16960,7 +16924,7 @@
     "server_id": 10,
     "type": "house",
     "name": "Lazzarelli Empire",
-    "owner": "Lovec_Napariji",
+    "owner": "Manda_Rini",
     "status": "Занято",
     "x": 1513.3,
     "y": 2565.43,
@@ -18963,8 +18927,8 @@
     "id": 1583,
     "server_id": 10,
     "type": "house",
-    "name": "Частный дом [Family Devilsbane]",
-    "owner": "Ubil_Cheloveka",
+    "name": "Blackhard Dynasty",
+    "owner": "Miragest_Maestrow",
     "status": "Занято",
     "x": 976.6079,
     "y": -1070.66,
@@ -22132,7 +22096,7 @@
     "server_id": 10,
     "type": "house",
     "name": "Дом",
-    "owner": "Lovec_Napariji",
+    "owner": "Manda_Rini",
     "status": "Занято",
     "x": 1787.5,
     "y": 2770.07,
@@ -23340,15 +23304,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 551,
+    "id": 902,
     "server_id": 10,
     "type": "house",
-    "name": "Владения Булавки",
-    "owner": "Wonder_Ful",
+    "name": "Дом",
+    "owner": "LilDrey_Savchenko",
     "status": "Аукцион",
-    "x": 536.656,
-    "y": 1138.79,
-    "price": 200000000,
+    "x": -2065.95,
+    "y": 1160.62,
+    "price": 199999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 955,
+    "server_id": 10,
+    "type": "house",
+    "name": "Hololive EN",
+    "owner": "Jenskaya_Pizdenka",
+    "status": "Аукцион",
+    "x": -2159.6,
+    "y": 946.984,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1059,
+    "server_id": 10,
+    "type": "house",
+    "name": "притон",
+    "owner": "Explosive_Box",
+    "status": "Аукцион",
+    "x": -2024.04,
+    "y": 1275.91,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1252,
+    "server_id": 10,
+    "type": "house",
+    "name": "Дом",
+    "owner": "LilDrey_Savchenko",
+    "status": "Аукцион",
+    "x": -2340.02,
+    "y": 656.7349,
+    "price": 199999999,
     "district": "Сан-Андреас"
   },
   {
@@ -23360,7 +23360,7 @@
     "status": "Аукцион",
     "x": -2089.11,
     "y": 84.268,
-    "price": 10000000000,
+    "price": 285123,
     "district": "Сан-Андреас"
   },
   {

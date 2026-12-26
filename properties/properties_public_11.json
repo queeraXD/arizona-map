@@ -9240,18 +9240,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 771,
-    "server_id": 11,
-    "type": "house",
-    "name": "Мой домик",
-    "owner": "Mysterious_Game",
-    "status": "Занято",
-    "x": -2622.52,
-    "y": 749.754,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 772,
     "server_id": 11,
     "type": "house",
@@ -11124,18 +11112,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 929,
-    "server_id": 11,
-    "type": "house",
-    "name": "Wintermeier Family",
-    "owner": "Elleonorrs_Moonlight",
-    "status": "Занято",
-    "x": -2017.64,
-    "y": 1017.06,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 930,
     "server_id": 11,
     "type": "house",
@@ -12644,18 +12620,6 @@
     "status": "Занято",
     "x": -1901.0,
     "y": 1203.07,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1056,
-    "server_id": 11,
-    "type": "house",
-    "name": "LOWKEYN2UGGIN",
-    "owner": "Mysterious_Game",
-    "status": "Занято",
-    "x": -1927.71,
-    "y": 1252.78,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -17631,8 +17595,8 @@
     "id": 1482,
     "server_id": 11,
     "type": "house",
-    "name": "Берлога Каймана",
-    "owner": "Cayman_Monopoly",
+    "name": "ДОМИК 1",
+    "owner": "Vasiaa_Monopoly",
     "status": "Занято",
     "x": 1980.37,
     "y": -1718.93,
@@ -19016,18 +18980,6 @@
     "status": "Занято",
     "x": -1529.77,
     "y": 2686.13,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1598,
-    "server_id": 11,
-    "type": "house",
-    "name": "Brozovic",
-    "owner": "Mysterious_Game",
-    "status": "Занято",
-    "x": -1511.96,
-    "y": 2695.88,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21771,7 +21723,7 @@
     "id": 1827,
     "server_id": 11,
     "type": "house",
-    "name": "desolate",
+    "name": "хз просто",
     "owner": "Oscar_Morgan",
     "status": "Занято",
     "x": 2513.49,
@@ -23376,18 +23328,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1961,
-    "server_id": 11,
-    "type": "house",
-    "name": "AMIGO <3",
-    "owner": "Mysterious_Game",
-    "status": "Занято",
-    "x": 1730.96,
-    "y": 2823.45,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1962,
     "server_id": 11,
     "type": "house",
@@ -23540,18 +23480,6 @@
     "status": "Занято",
     "x": 1752.2,
     "y": 2744.56,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1975,
-    "server_id": 11,
-    "type": "house",
-    "name": "wasted.",
-    "owner": "Hiroto_Prescott",
-    "status": "Занято",
-    "x": 1745.45,
-    "y": 2770.05,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24645,6 +24573,78 @@
     "x": -1532.87,
     "y": 2656.68,
     "price": 400000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 771,
+    "server_id": 11,
+    "type": "house",
+    "name": "Мой домик",
+    "owner": "Mysterious_Game",
+    "status": "Аукцион",
+    "x": -2622.52,
+    "y": 749.754,
+    "price": 100000123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 929,
+    "server_id": 11,
+    "type": "house",
+    "name": "Wintermeier Family",
+    "owner": "Elleonorrs_Moonlight",
+    "status": "Аукцион",
+    "x": -2017.64,
+    "y": 1017.06,
+    "price": 200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1056,
+    "server_id": 11,
+    "type": "house",
+    "name": "LOWKEYN2UGGIN",
+    "owner": "Mysterious_Game",
+    "status": "Аукцион",
+    "x": -1927.71,
+    "y": 1252.78,
+    "price": 100000123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1598,
+    "server_id": 11,
+    "type": "house",
+    "name": "Brozovic",
+    "owner": "Mysterious_Game",
+    "status": "Аукцион",
+    "x": -1511.96,
+    "y": 2695.88,
+    "price": 100000123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1961,
+    "server_id": 11,
+    "type": "house",
+    "name": "AMIGO <3",
+    "owner": "Mysterious_Game",
+    "status": "Аукцион",
+    "x": 1730.96,
+    "y": 2823.45,
+    "price": 100000123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1975,
+    "server_id": 11,
+    "type": "house",
+    "name": "wasted.",
+    "owner": "Hiroto_Prescott",
+    "status": "Аукцион",
+    "x": 1745.45,
+    "y": 2770.05,
+    "price": 50000000,
     "district": "Сан-Андреас"
   },
   {
@@ -26596,7 +26596,7 @@
     "server_id": 11,
     "type": "business",
     "name": "Закусочная",
-    "owner": "Chiryliya_Markovskiy",
+    "owner": "Kyky_Bobo",
     "status": "Занято",
     "x": 2331.81,
     "y": 75.087,
@@ -28552,7 +28552,7 @@
     "server_id": 11,
     "type": "business",
     "name": "Рыболовный магазин",
-    "owner": "Chiryliya_Markovskiy",
+    "owner": "Kyky_Bobo",
     "status": "Занято",
     "x": -2057.44,
     "y": -2464.48,

@@ -7296,18 +7296,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 608,
-    "server_id": 12,
-    "type": "house",
-    "name": "валлстрит яйца",
-    "owner": "Waldemar_Hearts",
-    "status": "Занято",
-    "x": -766.3779,
-    "y": 1614.21,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 609,
     "server_id": 12,
     "type": "house",
@@ -7575,8 +7563,8 @@
     "id": 631,
     "server_id": 12,
     "type": "house",
-    "name": "BeerLoga",
-    "owner": "Bender_Caffrey",
+    "name": "frdbr",
+    "owner": "Freddy_Rain",
     "status": "Занято",
     "x": -260.5419,
     "y": 1120.06,
@@ -15564,6 +15552,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1297,
+    "server_id": 12,
+    "type": "house",
+    "name": "Всё моё родное",
+    "owner": "Hanako_Anderson",
+    "status": "Занято",
+    "x": -2510.87,
+    "y": -109.466,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1298,
     "server_id": 12,
     "type": "house",
@@ -17196,18 +17196,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1434,
-    "server_id": 12,
-    "type": "house",
-    "name": "Есть деп условие ",
-    "owner": "Dylan_Broker",
-    "status": "Занято",
-    "x": 263.9309,
-    "y": -1765.46,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1435,
     "server_id": 12,
     "type": "house",
@@ -17216,18 +17204,6 @@
     "status": "Занято",
     "x": 251.225,
     "y": -1765.46,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1436,
-    "server_id": 12,
-    "type": "house",
-    "name": "Broker Forewer",
-    "owner": "Dylan_Broker",
-    "status": "Занято",
-    "x": 229.6159,
-    "y": -1766.3,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -17660,18 +17636,6 @@
     "status": "Занято",
     "x": 2438.64,
     "y": -1105.79,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1473,
-    "server_id": 12,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Atlantic_Runner",
-    "status": "Занято",
-    "x": 2407.72,
-    "y": -1106.97,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23808,63 +23772,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1297,
+    "id": 608,
     "server_id": 12,
     "type": "house",
-    "name": "Всё моё родное",
-    "owner": "Государство",
+    "name": "валлстрит яйца",
+    "owner": "Waldemar_Hearts",
     "status": "Аукцион",
-    "x": -2510.87,
-    "y": -109.466,
-    "price": 10000000,
+    "x": -766.3779,
+    "y": 1614.21,
+    "price": 130123231,
     "district": "Сан-Андреас"
   },
   {
-    "id": 193,
+    "id": 1434,
     "server_id": 12,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Artyomich_Perez",
+    "type": "house",
+    "name": "Есть деп условие ",
+    "owner": "Dylan_Broker",
     "status": "Аукцион",
-    "x": 2405.02,
-    "y": -1933.97,
-    "price": 9800000000,
+    "x": 263.9309,
+    "y": -1765.46,
+    "price": 99500,
     "district": "Сан-Андреас"
   },
   {
-    "id": 200,
+    "id": 1436,
     "server_id": 12,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Artyomich_Perez",
+    "type": "house",
+    "name": "Broker Forewer",
+    "owner": "Dylan_Broker",
     "status": "Аукцион",
-    "x": -1983.44,
-    "y": 127.66,
-    "price": 9800000000,
+    "x": 229.6159,
+    "y": -1766.3,
+    "price": 99500,
     "district": "Сан-Андреас"
   },
   {
-    "id": 219,
+    "id": 1473,
     "server_id": 12,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Aden_Aden",
+    "type": "house",
+    "name": "Дом",
+    "owner": "Atlantic_Runner",
     "status": "Аукцион",
-    "x": 2824.77,
-    "y": 1290.68,
-    "price": 7000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 267,
-    "server_id": 12,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Artyomich_Perez",
-    "status": "Аукцион",
-    "x": 1460.33,
-    "y": 2784.8,
-    "price": 9800000000,
+    "x": 2407.72,
+    "y": -1106.97,
+    "price": 200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24976,7 +24928,7 @@
     "server_id": 12,
     "type": "business",
     "name": "Рекламное агентство ЛВ",
-    "owner": "[14]Www_Www",
+    "owner": "Lovlya_Vip",
     "status": "Занято",
     "x": 2006.82,
     "y": 1227.3,
@@ -26820,6 +26772,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 193,
+    "server_id": 12,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Artyomich_Perez",
+    "status": "Занято",
+    "x": 2405.02,
+    "y": -1933.97,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 194,
     "server_id": 12,
     "type": "business",
@@ -26888,6 +26852,18 @@
     "status": "Занято",
     "x": 1771.74,
     "y": -1903.27,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 200,
+    "server_id": 12,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Artyomich_Perez",
+    "status": "Занято",
+    "x": -1983.44,
+    "y": 127.66,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -27036,6 +27012,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 219,
+    "server_id": 12,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Pavel_Vasilkov",
+    "status": "Занято",
+    "x": 2824.77,
+    "y": 1290.68,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 266,
     "server_id": 12,
     "type": "business",
@@ -27044,6 +27032,18 @@
     "status": "Занято",
     "x": 947.921,
     "y": 1719.16,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 267,
+    "server_id": 12,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Artyomich_Perez",
+    "status": "Занято",
+    "x": 1460.33,
+    "y": 2784.8,
     "price": 0,
     "district": "Сан-Андреас"
   },
