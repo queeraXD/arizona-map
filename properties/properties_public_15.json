@@ -3468,18 +3468,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 289,
-    "server_id": 15,
-    "type": "house",
-    "name": "444",
-    "owner": "Abasnuy_ZaNelegal",
-    "status": "Занято",
-    "x": 2534.44,
-    "y": -1063.42,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 290,
     "server_id": 15,
     "type": "house",
@@ -6243,7 +6231,7 @@
     "id": 520,
     "server_id": 15,
     "type": "house",
-    "name": "Чой та",
+    "name": "МАЙНИНГ-2",
     "owner": "Ettore_Grant",
     "status": "Занято",
     "x": 1596.87,
@@ -7968,18 +7956,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 664,
-    "server_id": 15,
-    "type": "house",
-    "name": "деп условия йооооооооо",
-    "owner": "Konstantin_McCloud",
-    "status": "Занято",
-    "x": 984.2709,
-    "y": 1978.33,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 665,
     "server_id": 15,
     "type": "house",
@@ -8096,18 +8072,6 @@
     "status": "Занято",
     "x": 928.6199,
     "y": 2006.45,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 675,
-    "server_id": 15,
-    "type": "house",
-    "name": "деп условия йоооооооо",
-    "owner": "Konstantin_McCloud",
-    "status": "Занято",
-    "x": 930.306,
-    "y": 2027.86,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -16872,18 +16836,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1407,
-    "server_id": 15,
-    "type": "house",
-    "name": "Bodyak house",
-    "owner": "Pharaoh_McCloud",
-    "status": "Занято",
-    "x": 885.424,
-    "y": 2346.05,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1408,
     "server_id": 15,
     "type": "house",
@@ -19860,18 +19812,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1656,
-    "server_id": 15,
-    "type": "house",
-    "name": "ГУБКИ МАКСИМА",
-    "owner": "Moscow_McCloud",
-    "status": "Занято",
-    "x": 2476.38,
-    "y": -1399.09,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1657,
     "server_id": 15,
     "type": "house",
@@ -20059,18 +19999,6 @@
     "owner": "Scrudge_McDuck",
     "status": "Занято",
     "x": 2487.31,
-    "y": -1410.08,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1673,
-    "server_id": 15,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Moscow_McCloud",
-    "status": "Занято",
-    "x": 2492.04,
     "y": -1410.08,
     "price": 0,
     "district": "Сан-Андреас"
@@ -21321,6 +21249,78 @@
     "x": 7.3323,
     "y": 1012.12,
     "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 289,
+    "server_id": 15,
+    "type": "house",
+    "name": "444",
+    "owner": "Abasnuy_ZaNelegal",
+    "status": "Аукцион",
+    "x": 2534.44,
+    "y": -1063.42,
+    "price": 500123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 664,
+    "server_id": 15,
+    "type": "house",
+    "name": "деп условия йооооооооо",
+    "owner": "Konstantin_McCloud",
+    "status": "Аукцион",
+    "x": 984.2709,
+    "y": 1978.33,
+    "price": 500123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 675,
+    "server_id": 15,
+    "type": "house",
+    "name": "деп условия йоооооооо",
+    "owner": "Konstantin_McCloud",
+    "status": "Аукцион",
+    "x": 930.306,
+    "y": 2027.86,
+    "price": 500123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1407,
+    "server_id": 15,
+    "type": "house",
+    "name": "Bodyak house",
+    "owner": "Pharaoh_McCloud",
+    "status": "Аукцион",
+    "x": 885.424,
+    "y": 2346.05,
+    "price": 650000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1656,
+    "server_id": 15,
+    "type": "house",
+    "name": "ГУБКИ МАКСИМА",
+    "owner": "Moscow_McCloud",
+    "status": "Аукцион",
+    "x": 2476.38,
+    "y": -1399.09,
+    "price": 250123122,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1673,
+    "server_id": 15,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Moscow_McCloud",
+    "status": "Аукцион",
+    "x": 2492.04,
+    "y": -1410.08,
+    "price": 250123122,
     "district": "Сан-Андреас"
   },
   {

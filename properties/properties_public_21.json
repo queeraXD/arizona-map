@@ -3399,8 +3399,8 @@
     "id": 283,
     "server_id": 21,
     "type": "house",
-    "name": "Уютненький домик",
-    "owner": "Moskovskij_Kokain",
+    "name": "BOSS",
+    "owner": "Tundra_Vinnikov",
     "status": "Занято",
     "x": 2208.54,
     "y": -1025.8,
@@ -5652,18 +5652,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 471,
-    "server_id": 21,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Munuctep_Makapon",
-    "status": "Занято",
-    "x": 2398.27,
-    "y": 736.0989,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 472,
     "server_id": 21,
     "type": "house",
@@ -7356,18 +7344,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 613,
-    "server_id": 21,
-    "type": "house",
-    "name": "<3 KuvaldaVillage <3",
-    "owner": "Vadim_Freedom",
-    "status": "Занято",
-    "x": -881.6329,
-    "y": 1562.08,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 614,
     "server_id": 21,
     "type": "house",
@@ -7908,23 +7884,11 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 659,
-    "server_id": 21,
-    "type": "house",
-    "name": "Персик",
-    "owner": "Comehelpglo_When",
-    "status": "Занято",
-    "x": 1029.68,
-    "y": 1876.28,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 660,
     "server_id": 21,
     "type": "house",
     "name": "Fara squad",
-    "owner": "Naldon_Legenda",
+    "owner": "Vadim_Freedom",
     "status": "Занято",
     "x": 1030.21,
     "y": 1848.1,
@@ -10940,6 +10904,18 @@
     "status": "Занято",
     "x": -2126.87,
     "y": 1069.24,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 913,
+    "server_id": 21,
+    "type": "house",
+    "name": "uralskie",
+    "owner": "Adam_Freedom",
+    "status": "Занято",
+    "x": -2126.81,
+    "y": 1087.49,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14464,7 +14440,7 @@
     "server_id": 21,
     "type": "house",
     "name": "CHINA MINING",
-    "owner": "Kefas_Star",
+    "owner": "Egi_Pet",
     "status": "Занято",
     "x": -2872.46,
     "y": 697.502,
@@ -21924,14 +21900,38 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 913,
+    "id": 471,
     "server_id": 21,
     "type": "house",
-    "name": "Snow",
+    "name": "Дом",
+    "owner": "Munuctep_Makapon",
+    "status": "Аукцион",
+    "x": 2398.27,
+    "y": 736.0989,
+    "price": 200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 613,
+    "server_id": 21,
+    "type": "house",
+    "name": "<3 KuvaldaVillage <3",
+    "owner": "Vadim_Freedom",
+    "status": "Аукцион",
+    "x": -881.6329,
+    "y": 1562.08,
+    "price": 150000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 659,
+    "server_id": 21,
+    "type": "house",
+    "name": "Персик",
     "owner": "Государство",
     "status": "Аукцион",
-    "x": -2126.81,
-    "y": 1087.49,
+    "x": 1029.68,
+    "y": 1876.28,
     "price": 10000000,
     "district": "Сан-Андреас"
   },

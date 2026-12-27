@@ -6060,18 +6060,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 505,
-    "server_id": 13,
-    "type": "house",
-    "name": "хуй",
-    "owner": "Kemma_Wkeed",
-    "status": "Занято",
-    "x": 1364.25,
-    "y": 1969.15,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 506,
     "server_id": 13,
     "type": "house",
@@ -11016,18 +11004,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 918,
-    "server_id": 13,
-    "type": "house",
-    "name": "ОМАГАД",
-    "owner": "Denis_Frolov",
-    "status": "Занято",
-    "x": -2282.05,
-    "y": 1023.01,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 919,
     "server_id": 13,
     "type": "house",
@@ -11288,18 +11264,6 @@
     "status": "Занято",
     "x": -2048.26,
     "y": 796.4689,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 941,
-    "server_id": 13,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Munuctep_Kingman",
-    "status": "Занято",
-    "x": -2029.79,
-    "y": 796.554,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11780,18 +11744,6 @@
     "status": "Занято",
     "x": -2278.81,
     "y": 787.749,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 982,
-    "server_id": 13,
-    "type": "house",
-    "name": "PUBLICK HOUSE",
-    "owner": "Charlie_Tesnow",
-    "status": "Занято",
-    "x": -2286.53,
-    "y": 796.7609,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15564,6 +15516,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1297,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Nikitos_Tyt",
+    "status": "Занято",
+    "x": -2590.53,
+    "y": -95.596,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1298,
     "server_id": 13,
     "type": "house",
@@ -18284,30 +18248,6 @@
     "status": "Занято",
     "x": 1565.47,
     "y": 2793.51,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1525,
-    "server_id": 13,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Antonio_Bonta",
-    "status": "Занято",
-    "x": 1564.72,
-    "y": 2776.55,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1526,
-    "server_id": 13,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Antonio_Bonta",
-    "status": "Занято",
-    "x": 1565.46,
-    "y": 2757.07,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21936,18 +21876,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1830,
-    "server_id": 13,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Anonymni_Kazah",
-    "status": "Занято",
-    "x": 1802.66,
-    "y": 2826.28,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1831,
     "server_id": 13,
     "type": "house",
@@ -23268,15 +23196,87 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1297,
+    "id": 505,
+    "server_id": 13,
+    "type": "house",
+    "name": "хуй",
+    "owner": "Kemma_Wkeed",
+    "status": "Аукцион",
+    "x": 1364.25,
+    "y": 1969.15,
+    "price": 420000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 918,
+    "server_id": 13,
+    "type": "house",
+    "name": "ОМАГАД",
+    "owner": "Denis_Frolov",
+    "status": "Аукцион",
+    "x": -2282.05,
+    "y": 1023.01,
+    "price": 400123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 941,
     "server_id": 13,
     "type": "house",
     "name": "Дом",
-    "owner": "Nikitos_Tyt",
+    "owner": "Munuctep_Kingman",
     "status": "Аукцион",
-    "x": -2590.53,
-    "y": -95.596,
-    "price": 400000000,
+    "x": -2029.79,
+    "y": 796.554,
+    "price": 250000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 982,
+    "server_id": 13,
+    "type": "house",
+    "name": "PUBLICK HOUSE",
+    "owner": "Charlie_Tesnow",
+    "status": "Аукцион",
+    "x": -2286.53,
+    "y": 796.7609,
+    "price": 200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1525,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Antonio_Bonta",
+    "status": "Аукцион",
+    "x": 1564.72,
+    "y": 2776.55,
+    "price": 900123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1526,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Antonio_Bonta",
+    "status": "Аукцион",
+    "x": 1565.46,
+    "y": 2757.07,
+    "price": 900123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1830,
+    "server_id": 13,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Anonymni_Kazah",
+    "status": "Аукцион",
+    "x": 1802.66,
+    "y": 2826.28,
+    "price": 333333333,
     "district": "Сан-Андреас"
   },
   {
@@ -23288,7 +23288,7 @@
     "status": "Аукцион",
     "x": 2639.13,
     "y": 2185.54,
-    "price": 250000000,
+    "price": 260000000,
     "district": "Сан-Андреас"
   },
   {

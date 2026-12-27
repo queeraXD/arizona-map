@@ -3744,6 +3744,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 312,
+    "server_id": 12,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Andrey_Magorka",
+    "status": "Занято",
+    "x": 1934.05,
+    "y": -1071.5,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 313,
     "server_id": 12,
     "type": "house",
@@ -9764,6 +9776,18 @@
     "status": "Занято",
     "x": -2723.1,
     "y": -178.8459,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 815,
+    "server_id": 12,
+    "type": "house",
+    "name": "rich TT",
+    "owner": "Panic_Obscurow",
+    "status": "Занято",
+    "x": -2724.34,
+    "y": -191.276,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19476,18 +19500,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1625,
-    "server_id": 12,
-    "type": "house",
-    "name": "E.May",
-    "owner": "Neverever_Feel",
-    "status": "Занято",
-    "x": 885.9019,
-    "y": 2211.72,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1626,
     "server_id": 12,
     "type": "house",
@@ -23796,27 +23808,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 312,
+    "id": 1625,
     "server_id": 12,
     "type": "house",
-    "name": "Дом",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 1934.05,
-    "y": -1071.5,
-    "price": 0,
+    "name": "E.May",
+    "owner": "Neverever_Feel",
+    "status": "Аукцион",
+    "x": 885.9019,
+    "y": 2211.72,
+    "price": 400000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 815,
+    "id": 193,
     "server_id": 12,
-    "type": "house",
-    "name": "rich TT",
-    "owner": "Panic_Obscurow",
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Artyomich_Perez",
     "status": "Аукцион",
-    "x": -2724.34,
-    "y": -191.276,
-    "price": 300000000,
+    "x": 2405.02,
+    "y": -1933.97,
+    "price": 9500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 200,
+    "server_id": 12,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Artyomich_Perez",
+    "status": "Аукцион",
+    "x": -1983.44,
+    "y": 127.66,
+    "price": 9500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 267,
+    "server_id": 12,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Artyomich_Perez",
+    "status": "Аукцион",
+    "x": 1460.33,
+    "y": 2784.8,
+    "price": 9500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -26772,18 +26808,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 193,
-    "server_id": 12,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Artyomich_Perez",
-    "status": "Занято",
-    "x": 2405.02,
-    "y": -1933.97,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 194,
     "server_id": 12,
     "type": "business",
@@ -26852,18 +26876,6 @@
     "status": "Занято",
     "x": 1771.74,
     "y": -1903.27,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 200,
-    "server_id": 12,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Artyomich_Perez",
-    "status": "Занято",
-    "x": -1983.44,
-    "y": 127.66,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -27032,18 +27044,6 @@
     "status": "Занято",
     "x": 947.921,
     "y": 1719.16,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 267,
-    "server_id": 12,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Artyomich_Perez",
-    "status": "Занято",
-    "x": 1460.33,
-    "y": 2784.8,
     "price": 0,
     "district": "Сан-Андреас"
   },
