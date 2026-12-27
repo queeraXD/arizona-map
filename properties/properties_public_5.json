@@ -1092,30 +1092,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 91,
-    "server_id": 5,
-    "type": "house",
-    "name": "ТёмкинДом",
-    "owner": "Artos_Mens",
-    "status": "Занято",
-    "x": 2013.22,
-    "y": -1656.43,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 92,
-    "server_id": 5,
-    "type": "house",
-    "name": "ТемкинДом2.0",
-    "owner": "Artos_Mens",
-    "status": "Занято",
-    "x": 2016.09,
-    "y": -1641.6,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 93,
     "server_id": 5,
     "type": "house",
@@ -2064,18 +2040,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 172,
-    "server_id": 5,
-    "type": "house",
-    "name": ":uf226:гнездо лабуды:uf226:",
-    "owner": "Labubu_Deputy",
-    "status": "Занято",
-    "x": 797.6589,
-    "y": -1729.31,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 173,
     "server_id": 5,
     "type": "house",
@@ -2280,18 +2244,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 190,
-    "server_id": 5,
-    "type": "house",
-    "name": ":uf226:гнездо лабуды:uf226:",
-    "owner": "Labubu_Deputy",
-    "status": "Занято",
-    "x": 768.973,
-    "y": -1745.95,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 191,
     "server_id": 5,
     "type": "house",
@@ -2439,7 +2391,7 @@
     "id": 203,
     "server_id": 5,
     "type": "house",
-    "name": "фпльщхпхчф",
+    "name": "Damnedz",
     "owner": "Paracetamol_Damnedz",
     "status": "Занято",
     "x": 1534.75,
@@ -3447,8 +3399,8 @@
     "id": 287,
     "server_id": 5,
     "type": "house",
-    "name": "Берлога Айса!!!",
-    "owner": "Andrei_Ice",
+    "name": "майнинг Нео",
+    "owner": "Neo_Novikov",
     "status": "Занято",
     "x": 2491.35,
     "y": -1012.34,
@@ -13308,18 +13260,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1109,
-    "server_id": 5,
-    "type": "house",
-    "name": "KRABS",
-    "owner": "Meme_Coin",
-    "status": "Занято",
-    "x": 1763.12,
-    "y": 2871.18,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1110,
     "server_id": 5,
     "type": "house",
@@ -15652,7 +15592,7 @@
     "server_id": 5,
     "type": "house",
     "name": "boss expensive",
-    "owner": "Serega_Gattuso",
+    "owner": "Techno_Music",
     "status": "Занято",
     "x": -2402.42,
     "y": 930.6099,
@@ -24076,7 +24016,7 @@
     "server_id": 5,
     "type": "house",
     "name": "Майнинг №1",
-    "owner": "Ayanokouji_Kiyotaka",
+    "owner": "Morin_Mur",
     "status": "Занято",
     "x": 2613.63,
     "y": 2070.14,
@@ -25113,6 +25053,66 @@
     "x": 7.3323,
     "y": 1012.12,
     "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 91,
+    "server_id": 5,
+    "type": "house",
+    "name": "ТёмкинДом",
+    "owner": "Artos_Mens",
+    "status": "Аукцион",
+    "x": 2013.22,
+    "y": -1656.43,
+    "price": 15000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 92,
+    "server_id": 5,
+    "type": "house",
+    "name": "ТемкинДом2.0",
+    "owner": "Artos_Mens",
+    "status": "Аукцион",
+    "x": 2016.09,
+    "y": -1641.6,
+    "price": 15000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 172,
+    "server_id": 5,
+    "type": "house",
+    "name": ":uf226:гнездо лабуды:uf226:",
+    "owner": "Labubu_Deputy",
+    "status": "Аукцион",
+    "x": 797.6589,
+    "y": -1729.31,
+    "price": 4000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 190,
+    "server_id": 5,
+    "type": "house",
+    "name": ":uf226:гнездо лабуды:uf226:",
+    "owner": "Labubu_Deputy",
+    "status": "Аукцион",
+    "x": 768.973,
+    "y": -1745.95,
+    "price": 4000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1109,
+    "server_id": 5,
+    "type": "house",
+    "name": "KRABS",
+    "owner": "Meme_Coin",
+    "status": "Аукцион",
+    "x": 1763.12,
+    "y": 2871.18,
+    "price": 1500000000,
     "district": "Сан-Андреас"
   },
   {

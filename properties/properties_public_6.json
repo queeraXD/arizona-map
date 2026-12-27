@@ -9612,6 +9612,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 801,
+    "server_id": 6,
+    "type": "house",
+    "name": "ALEKS VOR",
+    "owner": "Apple_Gray",
+    "status": "Занято",
+    "x": -2340.03,
+    "y": 820.0209,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 802,
     "server_id": 6,
     "type": "house",
@@ -12496,7 +12508,7 @@
     "server_id": 6,
     "type": "house",
     "name": "Домик 7 <3",
-    "owner": "Incident_Caballero",
+    "owner": "Acer_Blaze",
     "status": "Занято",
     "x": -1901.06,
     "y": 1203.2,
@@ -14772,18 +14784,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1232,
-    "server_id": 6,
-    "type": "house",
-    "name": "HOTEL MOSCOW BALALAIKA s HOUSE",
-    "owner": "Hideo_Nakamura",
-    "status": "Занято",
-    "x": -2621.04,
-    "y": 96.6492,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1233,
     "server_id": 6,
     "type": "house",
@@ -15332,18 +15332,6 @@
     "status": "Занято",
     "x": -2510.92,
     "y": 1054.07,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1279,
-    "server_id": 6,
-    "type": "house",
-    "name": "Моя берлога",
-    "owner": "Artemiy_Volkodav",
-    "status": "Занято",
-    "x": -2511.71,
-    "y": 1045.42,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -17456,6 +17444,18 @@
     "status": "Занято",
     "x": -2372.53,
     "y": 632.3839,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1456,
+    "server_id": 6,
+    "type": "house",
+    "name": "Домик",
+    "owner": "Neonix_Iny",
+    "status": "Занято",
+    "x": -2372.53,
+    "y": 614.1939,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21228,18 +21228,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1771,
-    "server_id": 6,
-    "type": "house",
-    "name": "Хандон",
-    "owner": "Maria_Borowa",
-    "status": "Занято",
-    "x": 1414.59,
-    "y": 2003.91,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1772,
     "server_id": 6,
     "type": "house",
@@ -22004,18 +21992,6 @@
     "status": "Занято",
     "x": 2390.86,
     "y": 1682.83,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1836,
-    "server_id": 6,
-    "type": "house",
-    "name": "майнинг",
-    "owner": "Taiwan_Syndrome",
-    "status": "Занято",
-    "x": 2386.47,
-    "y": 1682.88,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23184,18 +23160,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1936,
-    "server_id": 6,
-    "type": "house",
-    "name": "Моя берлога",
-    "owner": "OneWay_Ticket",
-    "status": "Занято",
-    "x": 2615.33,
-    "y": -1207.79,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1937,
     "server_id": 6,
     "type": "house",
@@ -23443,18 +23407,6 @@
     "owner": "Underground_Parking",
     "status": "Занято",
     "x": 2608.5,
-    "y": 2195.56,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1958,
-    "server_id": 6,
-    "type": "house",
-    "name": "Моя берлога",
-    "owner": "OneWay_Ticket",
-    "status": "Занято",
-    "x": 2608.32,
     "y": 2195.56,
     "price": 0,
     "district": "Сан-Андреас"
@@ -23744,18 +23696,6 @@
     "status": "Занято",
     "x": 2601.64,
     "y": 2194.48,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1983,
-    "server_id": 6,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Taiwan_Syndrome",
-    "status": "Занято",
-    "x": 2601.53,
-    "y": 2183.52,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24504,27 +24444,87 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 801,
+    "id": 1232,
     "server_id": 6,
     "type": "house",
-    "name": "ALEKS VOR",
+    "name": "HOTEL MOSCOW BALALAIKA s HOUSE",
+    "owner": "Hideo_Nakamura",
+    "status": "Аукцион",
+    "x": -2621.04,
+    "y": 96.6492,
+    "price": 200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1279,
+    "server_id": 6,
+    "type": "house",
+    "name": "Моя берлога",
+    "owner": "Artemiy_Volkodav",
+    "status": "Аукцион",
+    "x": -2511.71,
+    "y": 1045.42,
+    "price": 400000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1771,
+    "server_id": 6,
+    "type": "house",
+    "name": "Хандон",
+    "owner": "Maria_Borowa",
+    "status": "Аукцион",
+    "x": 1414.59,
+    "y": 2003.91,
+    "price": 20000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1836,
+    "server_id": 6,
+    "type": "house",
+    "name": "майнинг",
+    "owner": "Taiwan_Syndrome",
+    "status": "Аукцион",
+    "x": 2386.47,
+    "y": 1682.88,
+    "price": 400000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1936,
+    "server_id": 6,
+    "type": "house",
+    "name": "Моя берлога",
     "owner": "Государство",
     "status": "Аукцион",
-    "x": -2340.03,
-    "y": 820.0209,
+    "x": 2615.33,
+    "y": -1207.79,
     "price": 10000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1456,
+    "id": 1958,
     "server_id": 6,
     "type": "house",
-    "name": "Стасс (1)",
-    "owner": "Rielta_Status",
+    "name": "Моя берлога",
+    "owner": "Государство",
     "status": "Аукцион",
-    "x": -2372.53,
-    "y": 614.1939,
+    "x": 2608.32,
+    "y": 2195.56,
     "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1983,
+    "server_id": 6,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Taiwan_Syndrome",
+    "status": "Аукцион",
+    "x": 2601.53,
+    "y": 2183.52,
+    "price": 400000000,
     "district": "Сан-Андреас"
   },
   {

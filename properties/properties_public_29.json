@@ -3552,18 +3552,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 296,
-    "server_id": 29,
-    "type": "house",
-    "name": "Thugger -1",
-    "owner": "Parano_Ya",
-    "status": "Занято",
-    "x": 2082.69,
-    "y": -1040.57,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 297,
     "server_id": 29,
     "type": "house",
@@ -3636,14 +3624,14 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 304,
+    "id": 303,
     "server_id": 29,
     "type": "house",
-    "name": "<3 Residence of Monopoly <3",
-    "owner": "Hell_Light",
+    "name": "гос сила",
+    "owner": "Artemiy_Ganja",
     "status": "Занято",
-    "x": 2074.85,
-    "y": -1083.23,
+    "x": 2081.98,
+    "y": -1086.5,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -3740,18 +3728,6 @@
     "status": "Занято",
     "x": 1934.05,
     "y": -1071.5,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 313,
-    "server_id": 29,
-    "type": "house",
-    "name": "Первый",
-    "owner": "Tvoy_Kuper",
-    "status": "Занято",
-    "x": 1939.25,
-    "y": -1066.56,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9744,18 +9720,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 813,
-    "server_id": 29,
-    "type": "house",
-    "name": "Akito & Akina Djuz",
-    "owner": "Tvoy_Kuper",
-    "status": "Занято",
-    "x": -2723.28,
-    "y": -166.408,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 814,
     "server_id": 29,
     "type": "house",
@@ -10956,18 +10920,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 914,
-    "server_id": 29,
-    "type": "house",
-    "name": "Kuroda Residence",
-    "owner": "Hell_Light",
-    "status": "Занято",
-    "x": -2159.76,
-    "y": 1066.95,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 915,
     "server_id": 29,
     "type": "house",
@@ -11860,7 +11812,7 @@
     "server_id": 29,
     "type": "house",
     "name": "...::Western in company::...",
-    "owner": "Genry_Rampage",
+    "owner": "Primal_Roar",
     "status": "Занято",
     "x": 2548.61,
     "y": 25.0862,
@@ -13136,18 +13088,6 @@
     "status": "Занято",
     "x": -2224.84,
     "y": 902.7009,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1096,
-    "server_id": 29,
-    "type": "house",
-    "name": "My House",
-    "owner": "Tvoy_Kuper",
-    "status": "Занято",
-    "x": -2234.33,
-    "y": 830.867,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15104,18 +15044,6 @@
     "status": "Занято",
     "x": -2372.53,
     "y": 643.8189,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1261,
-    "server_id": 29,
-    "type": "house",
-    "name": "Carlyle House",
-    "owner": "Hell_Light",
-    "status": "Занято",
-    "x": -2372.53,
-    "y": 632.4099,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21252,15 +21180,87 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 303,
+    "id": 296,
     "server_id": 29,
     "type": "house",
-    "name": "гос сила",
-    "owner": "Artemiy_Ganja",
+    "name": "kapfam",
+    "owner": "Parano_Ya",
     "status": "Аукцион",
-    "x": 2081.98,
-    "y": -1086.5,
-    "price": 600123132,
+    "x": 2082.69,
+    "y": -1040.57,
+    "price": 150123132,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 304,
+    "server_id": 29,
+    "type": "house",
+    "name": "<3 Residence of Monopoly <3",
+    "owner": "Hell_Light",
+    "status": "Аукцион",
+    "x": 2074.85,
+    "y": -1083.23,
+    "price": 250123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 313,
+    "server_id": 29,
+    "type": "house",
+    "name": "Первый",
+    "owner": "Tvoy_Kuper",
+    "status": "Аукцион",
+    "x": 1939.25,
+    "y": -1066.56,
+    "price": 200123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 813,
+    "server_id": 29,
+    "type": "house",
+    "name": "Akito & Akina Djuz",
+    "owner": "Tvoy_Kuper",
+    "status": "Аукцион",
+    "x": -2723.28,
+    "y": -166.408,
+    "price": 200123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 914,
+    "server_id": 29,
+    "type": "house",
+    "name": "Kuroda Residence",
+    "owner": "Hell_Light",
+    "status": "Аукцион",
+    "x": -2159.76,
+    "y": 1066.95,
+    "price": 250123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1096,
+    "server_id": 29,
+    "type": "house",
+    "name": "My House",
+    "owner": "Tvoy_Kuper",
+    "status": "Аукцион",
+    "x": -2234.33,
+    "y": 830.867,
+    "price": 200123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1261,
+    "server_id": 29,
+    "type": "house",
+    "name": "Carlyle House",
+    "owner": "Hell_Light",
+    "status": "Аукцион",
+    "x": -2372.53,
+    "y": 632.4099,
+    "price": 250123213,
     "district": "Сан-Андреас"
   },
   {

@@ -5200,7 +5200,7 @@
     "server_id": 9,
     "type": "house",
     "name": "Камперка",
-    "owner": "Waldemor_Mason",
+    "owner": "Otoma_Akira",
     "status": "Занято",
     "x": 2284.16,
     "y": -1046.07,
@@ -9243,8 +9243,8 @@
     "id": 770,
     "server_id": 9,
     "type": "house",
-    "name": "Spirits",
-    "owner": "War_Bandits",
+    "name": "Candy house SF",
+    "owner": "Candy_Flip",
     "status": "Занято",
     "x": -2594.19,
     "y": 785.1649,
@@ -9256,7 +9256,7 @@
     "server_id": 9,
     "type": "house",
     "name": "Marlboro",
-    "owner": "Filipp_Marlboro",
+    "owner": "Darius_Griffin",
     "status": "Занято",
     "x": -2622.52,
     "y": 749.754,
@@ -17355,7 +17355,7 @@
     "id": 1447,
     "server_id": 9,
     "type": "house",
-    "name": "DzenMaining",
+    "name": "Спасибо за оплату налогов",
     "owner": "Dzen_Mirage",
     "status": "Занято",
     "x": 1646.35,
@@ -21004,7 +21004,7 @@
     "server_id": 9,
     "type": "house",
     "name": "Майнг+Аритекроп",
-    "owner": "Waldemar_Morenno",
+    "owner": "War_Bandits",
     "status": "Занято",
     "x": 471.8059,
     "y": 1414.51,
@@ -23928,6 +23928,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 196,
+    "server_id": 9,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Lana_Taha",
+    "status": "Аукцион",
+    "x": -2681.61,
+    "y": 583.93,
+    "price": 325000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 292,
     "server_id": 9,
     "type": "business",
@@ -23937,18 +23949,6 @@
     "x": -243.623,
     "y": -1364.43,
     "price": 10000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 300,
-    "server_id": 9,
-    "type": "business",
-    "name": "Отель",
-    "owner": "Filip_Alvarez",
-    "status": "Аукцион",
-    "x": 1858.639,
-    "y": 2159.243,
-    "price": 800000,
     "district": "Сан-Андреас"
   },
   {
@@ -26652,6 +26652,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 300,
+    "server_id": 9,
+    "type": "business",
+    "name": "Отель",
+    "owner": "Filip_Alvarez",
+    "status": "Занято",
+    "x": 1858.639,
+    "y": 2159.243,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 321,
     "server_id": 9,
     "type": "business",
@@ -26924,18 +26936,6 @@
     "status": "Занято",
     "x": -1548.81,
     "y": 673.91,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 196,
-    "server_id": 9,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Lana_Taha",
-    "status": "Занято",
-    "x": -2681.61,
-    "y": 583.93,
     "price": 0,
     "district": "Сан-Андреас"
   },
