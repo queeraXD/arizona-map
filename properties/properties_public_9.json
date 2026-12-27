@@ -1659,8 +1659,8 @@
     "id": 138,
     "server_id": 9,
     "type": "house",
-    "name": "Дом",
-    "owner": "Takumi_Watanabe",
+    "name": "Owned by Sextezze",
+    "owner": "Yoshihiro_Sextezze",
     "status": "Занято",
     "x": 1695.52,
     "y": -2125.65,
@@ -19372,7 +19372,7 @@
     "server_id": 9,
     "type": "house",
     "name": "where",
-    "owner": "Interneta_Nety",
+    "owner": "Where_Where",
     "status": "Занято",
     "x": -1997.53,
     "y": 1190.55,
@@ -23952,18 +23952,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 300,
-    "server_id": 9,
-    "type": "business",
-    "name": "Отель",
-    "owner": "Filip_Alvarez",
-    "status": "Аукцион",
-    "x": 1858.639,
-    "y": 2159.243,
-    "price": 1000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 0,
     "server_id": 9,
     "type": "business",
@@ -26648,6 +26636,18 @@
     "status": "Занято",
     "x": 2097.389,
     "y": 2170.27,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 300,
+    "server_id": 9,
+    "type": "business",
+    "name": "Отель",
+    "owner": "Filip_Alvarez",
+    "status": "Занято",
+    "x": 1858.639,
+    "y": 2159.243,
     "price": 0,
     "district": "Сан-Андреас"
   },

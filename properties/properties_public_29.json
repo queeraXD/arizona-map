@@ -3744,6 +3744,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 313,
+    "server_id": 29,
+    "type": "house",
+    "name": "Первый",
+    "owner": "Tvoy_Kuper",
+    "status": "Занято",
+    "x": 1939.25,
+    "y": -1066.56,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 314,
     "server_id": 29,
     "type": "house",
@@ -5168,18 +5180,6 @@
     "status": "Занято",
     "x": 2279.2,
     "y": -1076.63,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 433,
-    "server_id": 29,
-    "type": "house",
-    "name": "дом эЛ-Ди",
-    "owner": "James_Bostens",
-    "status": "Занято",
-    "x": 2284.16,
-    "y": -1046.07,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9736,7 +9736,7 @@
     "server_id": 29,
     "type": "house",
     "name": "Akito & Akina Djuz",
-    "owner": "Akito_Djuz",
+    "owner": "Tvoy_Kuper",
     "status": "Занято",
     "x": -2723.28,
     "y": -166.408,
@@ -13132,7 +13132,7 @@
     "server_id": 29,
     "type": "house",
     "name": "My House",
-    "owner": "Kapa_Melns",
+    "owner": "Tvoy_Kuper",
     "status": "Занято",
     "x": -2234.33,
     "y": 830.867,
@@ -21240,18 +21240,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 313,
-    "server_id": 29,
-    "type": "house",
-    "name": "Первый",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 1939.25,
-    "y": -1066.56,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 303,
     "server_id": 29,
     "type": "house",
@@ -21264,27 +21252,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 190,
+    "id": 433,
     "server_id": 29,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Sweet_Tea",
+    "type": "house",
+    "name": "дом эЛ-Ди",
+    "owner": "James_Bostens",
     "status": "Аукцион",
-    "x": 1123.41,
-    "y": -1466.6,
-    "price": 500000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 192,
-    "server_id": 29,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Sweet_Tea",
-    "status": "Аукцион",
-    "x": 1136.97,
-    "y": -1456.62,
-    "price": 500000,
+    "x": 2284.16,
+    "y": -1046.07,
+    "price": 350000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24204,6 +24180,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 190,
+    "server_id": 29,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Sweet_Tea",
+    "status": "Занято",
+    "x": 1123.41,
+    "y": -1466.6,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 191,
     "server_id": 29,
     "type": "business",
@@ -24212,6 +24200,18 @@
     "status": "Занято",
     "x": 1143.17,
     "y": -1473.83,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 192,
+    "server_id": 29,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Sweet_Tea",
+    "status": "Занято",
+    "x": 1136.97,
+    "y": -1456.62,
     "price": 0,
     "district": "Сан-Андреас"
   },
