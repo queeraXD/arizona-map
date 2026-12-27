@@ -12192,18 +12192,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1017,
-    "server_id": 20,
-    "type": "house",
-    "name": "retribution",
-    "owner": "Aquatrip_Trouble",
-    "status": "Занято",
-    "x": -2563.4,
-    "y": 1148.33,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1018,
     "server_id": 20,
     "type": "house",
@@ -21420,6 +21408,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1786,
+    "server_id": 20,
+    "type": "house",
+    "name": "Дынина монополия",
+    "owner": "Charlies_Oliveira",
+    "status": "Занято",
+    "x": 2623.65,
+    "y": 2039.58,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1787,
     "server_id": 20,
     "type": "house",
@@ -22336,71 +22336,35 @@
     "server_id": 20,
     "type": "house",
     "name": "retribution",
-    "owner": "Cherniy_Savchenko",
-    "status": "Аукцион",
+    "owner": "Государство",
+    "status": "Свободно",
     "x": 1573.09,
     "y": 2658.39,
-    "price": 1000123123,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1786,
+    "id": 1017,
     "server_id": 20,
     "type": "house",
-    "name": "Дынина монополия",
-    "owner": "Ne_Light",
+    "name": "retribution",
+    "owner": "Aquatrip_Trouble",
     "status": "Аукцион",
-    "x": 2623.65,
-    "y": 2039.58,
-    "price": 200123123,
+    "x": -2563.4,
+    "y": 1148.33,
+    "price": 400000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 38,
+    "id": 179,
     "server_id": 20,
     "type": "business",
-    "name": "Закусочная",
-    "owner": "Yaroslav_Cartel",
+    "name": "Ларек с уличной едой",
+    "owner": "Yasuni_Tokarev",
     "status": "Аукцион",
-    "x": 1567.98,
-    "y": -1897.55,
-    "price": 840000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 42,
-    "server_id": 20,
-    "type": "business",
-    "name": "Аренда транспорта",
-    "owner": "Yaroslav_Cartel",
-    "status": "Аукцион",
-    "x": 1957.1,
-    "y": -2183.62,
-    "price": 1000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 76,
-    "server_id": 20,
-    "type": "business",
-    "name": "Магазин 24/7",
-    "owner": "Yaroslav_Cartel",
-    "status": "Аукцион",
-    "x": -179.189,
-    "y": 1133.15,
-    "price": 1200000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 323,
-    "server_id": 20,
-    "type": "business",
-    "name": "Стриптиз Клуб",
-    "owner": "Yaroslav_Cartel",
-    "status": "Аукцион",
-    "x": 2489.24,
-    "y": 2123.59,
-    "price": 2800000,
+    "x": 1521.99,
+    "y": -1025.07,
+    "price": 9000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23072,6 +23036,18 @@
     "status": "Занято",
     "x": 2556.26,
     "y": 1872.19,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 76,
+    "server_id": 20,
+    "type": "business",
+    "name": "Магазин 24/7",
+    "owner": "Yaroslav_Cartel",
+    "status": "Занято",
+    "x": -179.189,
+    "y": 1133.15,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24048,6 +24024,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 38,
+    "server_id": 20,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Yaroslav_Cartel",
+    "status": "Занято",
+    "x": 1567.98,
+    "y": -1897.55,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 49,
     "server_id": 20,
     "type": "business",
@@ -24524,6 +24512,18 @@
     "status": "Занято",
     "x": 2469.02,
     "y": -1513.98,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 42,
+    "server_id": 20,
+    "type": "business",
+    "name": "Аренда транспорта",
+    "owner": "Yaroslav_Cartel",
+    "status": "Занято",
+    "x": 1957.1,
+    "y": -2183.62,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25148,18 +25148,6 @@
     "status": "Занято",
     "x": -172.597,
     "y": 1106.0,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 179,
-    "server_id": 20,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Yasuni_Tokarev",
-    "status": "Занято",
-    "x": 1521.99,
-    "y": -1025.07,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -26240,6 +26228,18 @@
     "status": "Занято",
     "x": -320.311,
     "y": 2676.67,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 323,
+    "server_id": 20,
+    "type": "business",
+    "name": "Стриптиз Клуб",
+    "owner": "Yaroslav_Cartel",
+    "status": "Занято",
+    "x": 2489.24,
+    "y": 2123.59,
     "price": 0,
     "district": "Сан-Андреас"
   },

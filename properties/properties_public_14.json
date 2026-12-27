@@ -3387,7 +3387,7 @@
     "id": 283,
     "server_id": 14,
     "type": "house",
-    "name": "Домик Джейдона",
+    "name": "Домик Евелона",
     "owner": "Evelone_Rose",
     "status": "Занято",
     "x": 2208.54,
@@ -4320,18 +4320,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 361,
-    "server_id": 14,
-    "type": "house",
-    "name": "<3 Sovhoz Corporation <3",
-    "owner": "Kosynoki_Rambery",
-    "status": "Занято",
-    "x": 903.398,
-    "y": -1512.91,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 362,
     "server_id": 14,
     "type": "house",
@@ -5187,7 +5175,7 @@
     "id": 433,
     "server_id": 14,
     "type": "house",
-    "name": "Тут живет Евелончик",
+    "name": "Домик Евелона",
     "owner": "Evelone_Rose",
     "status": "Занято",
     "x": 2284.16,
@@ -9516,18 +9504,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 794,
-    "server_id": 14,
-    "type": "house",
-    "name": "mining 7",
-    "owner": "Nik_Mortan",
-    "status": "Занято",
-    "x": -2538.73,
-    "y": 830.064,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 795,
     "server_id": 14,
     "type": "house",
@@ -9728,18 +9704,6 @@
     "status": "Занято",
     "x": -2721.11,
     "y": -146.664,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 812,
-    "server_id": 14,
-    "type": "house",
-    "name": "fedor krytoy",
-    "owner": "XpaHuTeJlb",
-    "status": "Занято",
-    "x": -2723.62,
-    "y": -162.701,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14763,7 +14727,7 @@
     "id": 1232,
     "server_id": 14,
     "type": "house",
-    "name": "есть улутшение деп. условия",
+    "name": "Домик Евелона",
     "owner": "Evelone_Rose",
     "status": "Занято",
     "x": -2433.73,
@@ -17144,18 +17108,6 @@
     "status": "Занято",
     "x": 928.616,
     "y": 2372.89,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1431,
-    "server_id": 14,
-    "type": "house",
-    "name": "Maksim",
-    "owner": "Roblox_Bald",
-    "status": "Занято",
-    "x": 927.994,
-    "y": 2414.26,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20715,7 +20667,7 @@
     "id": 1728,
     "server_id": 14,
     "type": "house",
-    "name": "Деп условия есть ",
+    "name": "Домик Евелона",
     "owner": "Evelone_Rose",
     "status": "Занято",
     "x": 2506.26,
@@ -20780,6 +20732,18 @@
     "status": "Занято",
     "x": 2481.43,
     "y": 1682.87,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1735,
+    "server_id": 14,
+    "type": "house",
+    "name": "dom Goldana",
+    "owner": "Solevaya_Altyha",
+    "status": "Занято",
+    "x": 2601.05,
+    "y": -1200.05,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23664,6 +23628,42 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 361,
+    "server_id": 14,
+    "type": "house",
+    "name": "<3 Sovhoz Corporation <3",
+    "owner": "Kosynoki_Rambery",
+    "status": "Аукцион",
+    "x": 903.398,
+    "y": -1512.91,
+    "price": 4000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 794,
+    "server_id": 14,
+    "type": "house",
+    "name": "mining 7",
+    "owner": "Nik_Mortan",
+    "status": "Аукцион",
+    "x": -2538.73,
+    "y": 830.064,
+    "price": 400000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 812,
+    "server_id": 14,
+    "type": "house",
+    "name": "fedor krytoy",
+    "owner": "Государство",
+    "status": "Аукцион",
+    "x": -2723.62,
+    "y": -162.701,
+    "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 946,
     "server_id": 14,
     "type": "house",
@@ -23672,7 +23672,19 @@
     "status": "Аукцион",
     "x": -2282.42,
     "y": 999.619,
-    "price": 400000000,
+    "price": 350000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1431,
+    "server_id": 14,
+    "type": "house",
+    "name": "Maksim",
+    "owner": "Roblox_Bald",
+    "status": "Аукцион",
+    "x": 927.994,
+    "y": 2414.26,
+    "price": 350000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23684,19 +23696,7 @@
     "status": "Аукцион",
     "x": 2471.36,
     "y": 1682.87,
-    "price": 400000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1735,
-    "server_id": 14,
-    "type": "house",
-    "name": "dom Goldana",
-    "owner": "Solevaya_Altyha",
-    "status": "Аукцион",
-    "x": 2601.05,
-    "y": -1200.05,
-    "price": 444444444,
+    "price": 390000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23708,6 +23708,18 @@
     "status": "Аукцион",
     "x": 1393.84,
     "y": 400.944,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 200,
+    "server_id": 14,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Brave_Bear",
+    "status": "Аукцион",
+    "x": -1983.44,
+    "y": 127.66,
     "price": 10000000000,
     "district": "Сан-Андреас"
   },
@@ -26744,18 +26756,6 @@
     "status": "Занято",
     "x": 1771.74,
     "y": -1903.27,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 200,
-    "server_id": 14,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Brave_Bear",
-    "status": "Занято",
-    "x": -1983.44,
-    "y": 127.66,
     "price": 0,
     "district": "Сан-Андреас"
   },

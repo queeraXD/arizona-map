@@ -3399,7 +3399,7 @@
     "id": 283,
     "server_id": 21,
     "type": "house",
-    "name": "BOSS",
+    "name": "verminhouse",
     "owner": "Mereana_Mordagard",
     "status": "Занято",
     "x": 2208.54,
@@ -5652,6 +5652,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 471,
+    "server_id": 21,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Alex_Borgia",
+    "status": "Занято",
+    "x": 2398.27,
+    "y": 736.0989,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 472,
     "server_id": 21,
     "type": "house",
@@ -7344,6 +7356,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 614,
+    "server_id": 21,
+    "type": "house",
+    "name": "Treepside house",
+    "owner": "Xana_Mozart",
+    "status": "Занято",
+    "x": -884.163,
+    "y": 1553.25,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 615,
     "server_id": 21,
     "type": "house",
@@ -8668,7 +8692,7 @@
     "server_id": 21,
     "type": "house",
     "name": "*opium",
-    "owner": "kirill_Iponen",
+    "owner": "Kirill_Iponenn",
     "status": "Занято",
     "x": 1735.65,
     "y": 2691.22,
@@ -11308,7 +11332,7 @@
     "server_id": 21,
     "type": "house",
     "name": "продам",
-    "owner": "Rodrigo_McShadow",
+    "owner": "Kosynoki_Rambery",
     "status": "Занято",
     "x": -2239.15,
     "y": 943.854,
@@ -11476,7 +11500,7 @@
     "server_id": 21,
     "type": "house",
     "name": "твикс империя",
-    "owner": "Midnight_Creepa",
+    "owner": "Eugene_Macedonsky",
     "status": "Занято",
     "x": -2158.17,
     "y": 753.703,
@@ -11488,7 +11512,7 @@
     "server_id": 21,
     "type": "house",
     "name": "твикс империя",
-    "owner": "Midnight_Creepa",
+    "owner": "Vadim_Freedom",
     "status": "Занято",
     "x": -2168.74,
     "y": 743.76,
@@ -19932,18 +19956,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1666,
-    "server_id": 21,
-    "type": "house",
-    "name": "Freedom <3",
-    "owner": "Sergio_Tohok",
-    "status": "Занято",
-    "x": 2486.53,
-    "y": 1682.87,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1667,
     "server_id": 21,
     "type": "house",
@@ -20008,7 +20020,7 @@
     "server_id": 21,
     "type": "house",
     "name": "Дом",
-    "owner": "Inmatra_Young",
+    "owner": "Vova_Taliban",
     "status": "Занято",
     "x": 2516.2,
     "y": 1682.87,
@@ -20768,6 +20780,18 @@
     "status": "Занято",
     "x": 2476.26,
     "y": -1417.63,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1736,
+    "server_id": 21,
+    "type": "house",
+    "name": "Seller",
+    "owner": "Philarmonia_Art",
+    "status": "Занято",
+    "x": 2487.24,
+    "y": -1424.58,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21876,18 +21900,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 471,
-    "server_id": 21,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Alex_Borgia",
-    "status": "Аукцион",
-    "x": 2398.27,
-    "y": 736.0989,
-    "price": 250123123,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 613,
     "server_id": 21,
     "type": "house",
@@ -21896,19 +21908,7 @@
     "status": "Аукцион",
     "x": -881.6329,
     "y": 1562.08,
-    "price": 100000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 614,
-    "server_id": 21,
-    "type": "house",
-    "name": "Treepside house",
-    "owner": "Xana_Mozart",
-    "status": "Аукцион",
-    "x": -884.163,
-    "y": 1553.25,
-    "price": 400000000,
+    "price": 120000000,
     "district": "Сан-Андреас"
   },
   {
@@ -21924,15 +21924,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1736,
+    "id": 1666,
     "server_id": 21,
     "type": "house",
-    "name": "Seller",
-    "owner": "Philarmonia_Art",
+    "name": "Freedom <3",
+    "owner": "Sergio_Tohok",
     "status": "Аукцион",
-    "x": 2487.24,
-    "y": -1424.58,
-    "price": 200000000,
+    "x": 2486.53,
+    "y": 1682.87,
+    "price": 1000000,
     "district": "Сан-Андреас"
   },
   {

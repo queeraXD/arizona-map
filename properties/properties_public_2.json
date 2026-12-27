@@ -300,18 +300,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 25,
-    "server_id": 2,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Elton_Nagiyev",
-    "status": "Занято",
-    "x": 2250.11,
-    "y": -1280.4,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 26,
     "server_id": 2,
     "type": "house",
@@ -2499,7 +2487,7 @@
     "id": 208,
     "server_id": 2,
     "type": "house",
-    "name": "$ Winch Family $",
+    "name": "Дом",
     "owner": "Vovchik_Winch",
     "status": "Занято",
     "x": 1298.77,
@@ -10044,18 +10032,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 837,
-    "server_id": 2,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Vova_Alhamdulillah",
-    "status": "Занято",
-    "x": -2401.57,
-    "y": 886.0449,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 838,
     "server_id": 2,
     "type": "house",
@@ -15584,18 +15560,6 @@
     "status": "Занято",
     "x": -2510.92,
     "y": 1029.08,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1300,
-    "server_id": 2,
-    "type": "house",
-    "name": "Юкин хаус",
-    "owner": "Nate_Warren",
-    "status": "Занято",
-    "x": -2511.71,
-    "y": 1045.32,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23964,27 +23928,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 81,
+    "id": 25,
     "server_id": 2,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Martin_Revazz",
+    "type": "house",
+    "name": "Дом",
+    "owner": "Государство",
     "status": "Аукцион",
-    "x": 2101.89,
-    "y": 2228.81,
-    "price": 415000,
+    "x": 2250.11,
+    "y": -1280.4,
+    "price": 10000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 350,
+    "id": 837,
     "server_id": 2,
-    "type": "business",
-    "name": "Магазин одежды",
-    "owner": "Martin_Revazz",
+    "type": "house",
+    "name": "Дом",
+    "owner": "Vova_Alhamdulillah",
     "status": "Аукцион",
-    "x": -2373.8,
-    "y": 910.117,
-    "price": 415000,
+    "x": -2401.57,
+    "y": 886.0449,
+    "price": 1999999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1300,
+    "server_id": 2,
+    "type": "house",
+    "name": "Юкин хаус",
+    "owner": "Nate_Warren",
+    "status": "Аукцион",
+    "x": -2511.71,
+    "y": 1045.32,
+    "price": 1999999999,
     "district": "Сан-Андреас"
   },
   {
@@ -25008,6 +24984,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 350,
+    "server_id": 2,
+    "type": "business",
+    "name": "Магазин одежды",
+    "owner": "Martin_Revazz",
+    "status": "Занято",
+    "x": -2373.8,
+    "y": 910.117,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 438,
     "server_id": 2,
     "type": "business",
@@ -25700,6 +25688,18 @@
     "status": "Занято",
     "x": 2638.3,
     "y": 1671.86,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 81,
+    "server_id": 2,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Martin_Revazz",
+    "status": "Занято",
+    "x": 2101.89,
+    "y": 2228.81,
     "price": 0,
     "district": "Сан-Андреас"
   },

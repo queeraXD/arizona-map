@@ -8016,18 +8016,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 668,
-    "server_id": 1,
-    "type": "house",
-    "name": "ivankasqad house",
-    "owner": "Kezyki_Opulence",
-    "status": "Занято",
-    "x": 1028.83,
-    "y": 2005.54,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 669,
     "server_id": 1,
     "type": "house",
@@ -9368,6 +9356,18 @@
     "status": "Занято",
     "x": -2541.29,
     "y": 733.153,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 781,
+    "server_id": 1,
+    "type": "house",
+    "name": "Топ Хаус",
+    "owner": "Viktor_Tatarius",
+    "status": "Занято",
+    "x": -2541.25,
+    "y": 750.9169,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24108,14 +24108,14 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 781,
+    "id": 668,
     "server_id": 1,
     "type": "house",
-    "name": "Топ Хаус",
-    "owner": "Viktor_Tatarius",
+    "name": "ivankasqad house",
+    "owner": "Kezyki_Opulence",
     "status": "Аукцион",
-    "x": -2541.25,
-    "y": 750.9169,
+    "x": 1028.83,
+    "y": 2005.54,
     "price": 2500000000,
     "district": "Сан-Андреас"
   },
@@ -24165,18 +24165,6 @@
     "x": -2233.82,
     "y": 870.525,
     "price": 3000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 112,
-    "server_id": 1,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Matvey_Manhattan",
-    "status": "Аукцион",
-    "x": -2672.26,
-    "y": 258.431,
-    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24388,7 +24376,7 @@
     "server_id": 1,
     "type": "business",
     "name": "Бар",
-    "owner": "Arsen_Bosso",
+    "owner": "Matvey_Bosso",
     "status": "Занято",
     "x": 2421.52,
     "y": -1219.25,
@@ -26048,6 +26036,18 @@
     "status": "Занято",
     "x": -2767.51,
     "y": 788.72,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 112,
+    "server_id": 1,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Fred_Gelouz",
+    "status": "Занято",
+    "x": -2672.26,
+    "y": 258.431,
     "price": 0,
     "district": "Сан-Андреас"
   },
