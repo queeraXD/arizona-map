@@ -13080,18 +13080,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1091,
-    "server_id": 25,
-    "type": "house",
-    "name": "KAWAII 7 лвл ферма",
-    "owner": "John_Backford",
-    "status": "Занято",
-    "x": -2129.67,
-    "y": 894.8569,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1092,
     "server_id": 25,
     "type": "house",
@@ -19296,18 +19284,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1609,
-    "server_id": 25,
-    "type": "house",
-    "name": "не обставлен",
-    "owner": "John_Backford",
-    "status": "Занято",
-    "x": 2579.08,
-    "y": 719.52,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1610,
     "server_id": 25,
     "type": "house",
@@ -19567,18 +19543,6 @@
     "owner": "Denis_Sakai",
     "status": "Занято",
     "x": 78.1929,
-    "y": 1161.96,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1632,
-    "server_id": 25,
-    "type": "house",
-    "name": "BACKFORD",
-    "owner": "John_Backford",
-    "status": "Занято",
-    "x": 76.7341,
     "y": 1161.96,
     "price": 0,
     "district": "Сан-Андреас"
@@ -20156,18 +20120,6 @@
     "status": "Занято",
     "x": 2417.76,
     "y": 1015.64,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1682,
-    "server_id": 25,
-    "type": "house",
-    "name": "BACKFORD",
-    "owner": "John_Backford",
-    "status": "Занято",
-    "x": 2417.74,
-    "y": 994.94,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22512,18 +22464,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1881,
-    "server_id": 25,
-    "type": "house",
-    "name": "OPG PENIS",
-    "owner": "Atlantic_Runner",
-    "status": "Занято",
-    "x": 2487.43,
-    "y": -1366.2,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1882,
     "server_id": 25,
     "type": "house",
@@ -23748,6 +23688,42 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1091,
+    "server_id": 25,
+    "type": "house",
+    "name": "KAWAII 7 лвл ферма",
+    "owner": "John_Backford",
+    "status": "Аукцион",
+    "x": -2129.67,
+    "y": 894.8569,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1609,
+    "server_id": 25,
+    "type": "house",
+    "name": "не обставлен",
+    "owner": "John_Backford",
+    "status": "Аукцион",
+    "x": 2579.08,
+    "y": 719.52,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1632,
+    "server_id": 25,
+    "type": "house",
+    "name": "BACKFORD",
+    "owner": "John_Backford",
+    "status": "Аукцион",
+    "x": 76.7341,
+    "y": 1161.96,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1663,
     "server_id": 25,
     "type": "house",
@@ -23757,6 +23733,18 @@
     "x": 2601.05,
     "y": -1207.56,
     "price": 150000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1682,
+    "server_id": 25,
+    "type": "house",
+    "name": "BACKFORD",
+    "owner": "John_Backford",
+    "status": "Аукцион",
+    "x": 2417.74,
+    "y": 994.94,
+    "price": 100000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23772,27 +23760,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 39,
+    "id": 1881,
     "server_id": 25,
-    "type": "business",
-    "name": "Аренда транспорта",
-    "owner": "Lovec_Pisunov",
+    "type": "house",
+    "name": "OPG PENIS",
+    "owner": "Государство",
     "status": "Аукцион",
-    "x": 559.489,
-    "y": -1293.21,
-    "price": 7000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 44,
-    "server_id": 25,
-    "type": "business",
-    "name": "Магазин 24/7",
-    "owner": "Gyd_Ropouse",
-    "status": "Аукцион",
-    "x": 1224.56,
-    "y": 249.852,
-    "price": 10000000000,
+    "x": 2487.43,
+    "y": -1366.2,
+    "price": 10000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24320,6 +24296,18 @@
     "status": "Занято",
     "x": 2273.62,
     "y": 82.047,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 44,
+    "server_id": 25,
+    "type": "business",
+    "name": "Магазин 24/7",
+    "owner": "Gyd_Ropouse",
+    "status": "Занято",
+    "x": 1224.56,
+    "y": 249.852,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25896,6 +25884,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 39,
+    "server_id": 25,
+    "type": "business",
+    "name": "Аренда транспорта",
+    "owner": "Lovec_Pisunov",
+    "status": "Занято",
+    "x": 559.489,
+    "y": -1293.21,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 40,
     "server_id": 25,
     "type": "business",
@@ -26752,7 +26752,7 @@
     "server_id": 25,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Arthur_Moroz",
+    "owner": "Robert_Paulson",
     "status": "Занято",
     "x": -1548.81,
     "y": 673.91,

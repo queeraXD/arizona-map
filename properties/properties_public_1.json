@@ -6348,18 +6348,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 529,
-    "server_id": 1,
-    "type": "house",
-    "name": ":LS::LH::LE::LI::LK::LH:",
-    "owner": "Sasavot_Savchenko",
-    "status": "Занято",
-    "x": 1992.58,
-    "y": 2764.63,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 530,
     "server_id": 1,
     "type": "house",
@@ -9356,18 +9344,6 @@
     "status": "Занято",
     "x": -2541.29,
     "y": 733.153,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 781,
-    "server_id": 1,
-    "type": "house",
-    "name": "Топ Хаус",
-    "owner": "Viktor_Tatarius",
-    "status": "Занято",
-    "x": -2541.25,
-    "y": 750.9169,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12464,6 +12440,18 @@
     "status": "Занято",
     "x": -2904.24,
     "y": 1100.98,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1042,
+    "server_id": 1,
+    "type": "house",
+    "name": "pes family",
+    "owner": "LordOf_TheMysteries",
+    "status": "Занято",
+    "x": -2900.26,
+    "y": 1081.0,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24108,6 +24096,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 529,
+    "server_id": 1,
+    "type": "house",
+    "name": ":LS::LH::LE::LI::LK::LH:",
+    "owner": "Sasavot_Savchenko",
+    "status": "Аукцион",
+    "x": 1992.58,
+    "y": 2764.63,
+    "price": 2500123123,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 668,
     "server_id": 1,
     "type": "house",
@@ -24120,6 +24120,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 781,
+    "server_id": 1,
+    "type": "house",
+    "name": "Топ Хаус",
+    "owner": "Viktor_Tatarius",
+    "status": "Аукцион",
+    "x": -2541.25,
+    "y": 750.9169,
+    "price": 2100000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1017,
     "server_id": 1,
     "type": "house",
@@ -24129,18 +24141,6 @@
     "x": -1982.59,
     "y": 1190.36,
     "price": 3000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1042,
-    "server_id": 1,
-    "type": "house",
-    "name": "pes family",
-    "owner": "LordOf_TheMysteries",
-    "status": "Аукцион",
-    "x": -2900.26,
-    "y": 1081.0,
-    "price": 1999000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24165,18 +24165,6 @@
     "x": -2233.82,
     "y": 870.525,
     "price": 3000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 152,
-    "server_id": 1,
-    "type": "business",
-    "name": "Отель",
-    "owner": "Michael_Colombo",
-    "status": "Аукцион",
-    "x": 1142.651,
-    "y": -1600.569,
-    "price": 9500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24376,7 +24364,7 @@
     "server_id": 1,
     "type": "business",
     "name": "Бар",
-    "owner": "Matvey_Bosso",
+    "owner": "Arsen_Bosso",
     "status": "Занято",
     "x": 2421.52,
     "y": -1219.25,
@@ -26756,6 +26744,18 @@
     "status": "Занято",
     "x": 2620.445,
     "y": 2342.491,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 152,
+    "server_id": 1,
+    "type": "business",
+    "name": "Отель",
+    "owner": "Max_Richman",
+    "status": "Занято",
+    "x": 1142.651,
+    "y": -1600.569,
     "price": 0,
     "district": "Сан-Андреас"
   },

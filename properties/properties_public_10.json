@@ -1056,18 +1056,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 88,
-    "server_id": 10,
-    "type": "house",
-    "name": "КДС",
-    "owner": "Leonardo_Namikaze",
-    "status": "Занято",
-    "x": 2014.91,
-    "y": -1732.61,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 89,
     "server_id": 10,
     "type": "house",
@@ -1113,6 +1101,18 @@
     "x": 2015.37,
     "y": -1641.7,
     "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 93,
+    "server_id": 10,
+    "type": "house",
+    "name": "Perforator FAMILY",
+    "owner": "Maloy_Borzyy",
+    "status": "Аукцион",
+    "x": 2016.54,
+    "y": -1629.92,
+    "price": 1000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -1881,6 +1881,30 @@
     "x": 1127.97,
     "y": -1022.01,
     "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 158,
+    "server_id": 10,
+    "type": "house",
+    "name": "трэп хата Бенсона",
+    "owner": "Chukwudubem_Okonkwo",
+    "status": "Аукцион",
+    "x": 1189.28,
+    "y": -1017.91,
+    "price": 200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 159,
+    "server_id": 10,
+    "type": "house",
+    "name": "трэп хата Бенсона",
+    "owner": "Chukwudubem_Okonkwo",
+    "status": "Аукцион",
+    "x": 1196.02,
+    "y": -1017.04,
+    "price": 200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -4125,6 +4149,18 @@
     "x": 1252.6,
     "y": -901.893,
     "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 347,
+    "server_id": 10,
+    "type": "house",
+    "name": "KladOPG",
+    "owner": "Devid_Benson",
+    "status": "Аукцион",
+    "x": 1242.61,
+    "y": -878.179,
+    "price": 200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -16695,7 +16731,7 @@
     "id": 1396,
     "server_id": 10,
     "type": "house",
-    "name": "Дом",
+    "name": "Алкопритон",
     "owner": "Juzo_DiModica",
     "status": "Занято",
     "x": 1601.82,
@@ -18812,6 +18848,18 @@
     "status": "Занято",
     "x": 608.09,
     "y": -1187.05,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1573,
+    "server_id": 10,
+    "type": "house",
+    "name": "Killing Loneliness",
+    "owner": "Explosive_Box",
+    "status": "Занято",
+    "x": 652.6649,
+    "y": -1693.89,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22168,7 +22216,7 @@
     "server_id": 10,
     "type": "house",
     "name": "Listopad Empire",
-    "owner": "martinerose",
+    "owner": "Meme_Coin",
     "status": "Занято",
     "x": 1794.42,
     "y": 2863.38,
@@ -23292,75 +23340,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 93,
+    "id": 88,
     "server_id": 10,
     "type": "house",
-    "name": "Perforator FAMILY",
-    "owner": "Maloy_Borzyy",
+    "name": "КДС",
+    "owner": "Leonardo_Namikaze",
     "status": "Аукцион",
-    "x": 2016.54,
-    "y": -1629.92,
-    "price": 1000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 158,
-    "server_id": 10,
-    "type": "house",
-    "name": "трэп хата Бенсона",
-    "owner": "Chukwudubem_Okonkwo",
-    "status": "Аукцион",
-    "x": 1189.28,
-    "y": -1017.91,
-    "price": 200000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 159,
-    "server_id": 10,
-    "type": "house",
-    "name": "трэп хата Бенсона",
-    "owner": "Chukwudubem_Okonkwo",
-    "status": "Аукцион",
-    "x": 1196.02,
-    "y": -1017.04,
-    "price": 200000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 347,
-    "server_id": 10,
-    "type": "house",
-    "name": "KladOPG",
-    "owner": "Devid_Benson",
-    "status": "Аукцион",
-    "x": 1242.61,
-    "y": -878.179,
-    "price": 200000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1573,
-    "server_id": 10,
-    "type": "house",
-    "name": "Killing Loneliness",
-    "owner": "Explosive_Box",
-    "status": "Аукцион",
-    "x": 652.6649,
-    "y": -1693.89,
-    "price": 500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 216,
-    "server_id": 10,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Chukwudubem_Okonkwo",
-    "status": "Аукцион",
-    "x": 2327.86,
-    "y": 2421.25,
-    "price": 165000,
+    "x": 2014.91,
+    "y": -1732.61,
+    "price": 10000000,
     "district": "Сан-Андреас"
   },
   {

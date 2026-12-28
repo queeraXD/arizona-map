@@ -12540,18 +12540,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1050,
-    "server_id": 5,
-    "type": "house",
-    "name": "Майнинг SF",
-    "owner": "Slesh_Poel",
-    "status": "Занято",
-    "x": -2789.17,
-    "y": -181.2189,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1051,
     "server_id": 5,
     "type": "house",
@@ -13245,6 +13233,18 @@
     "x": 1760.47,
     "y": 2870.73,
     "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1109,
+    "server_id": 5,
+    "type": "house",
+    "name": "KRABS",
+    "owner": "Meme_Coin",
+    "status": "Аукцион",
+    "x": 1763.12,
+    "y": 2871.18,
+    "price": 10000000,
     "district": "Сан-Андреас"
   },
   {
@@ -21639,7 +21639,7 @@
     "id": 1811,
     "server_id": 5,
     "type": "house",
-    "name": "Bidenko и Чушпан",
+    "name": "Bidenko неMonopoly",
     "owner": "Stormillio_Bidenko",
     "status": "Занято",
     "x": 2818.53,
@@ -23388,18 +23388,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1957,
-    "server_id": 5,
-    "type": "house",
-    "name": "HYPERLORDOZnik притон",
-    "owner": "Edward_Morris",
-    "status": "Занято",
-    "x": 2492.21,
-    "y": -1366.2,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1958,
     "server_id": 5,
     "type": "house",
@@ -25068,15 +25056,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1109,
+    "id": 1050,
     "server_id": 5,
     "type": "house",
-    "name": "KRABS",
-    "owner": "Meme_Coin",
+    "name": "Майнинг SF",
+    "owner": "Slesh_Poel",
     "status": "Аукцион",
-    "x": 1763.12,
-    "y": 2871.18,
-    "price": 10000000,
+    "x": -2789.17,
+    "y": -181.2189,
+    "price": 500123123,
     "district": "Сан-Андреас"
   },
   {
@@ -25104,6 +25092,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1957,
+    "server_id": 5,
+    "type": "house",
+    "name": "HYPERLORDOZnik притон",
+    "owner": "Edward_Morris",
+    "status": "Аукцион",
+    "x": 2492.21,
+    "y": -1366.2,
+    "price": 750000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 2005,
     "server_id": 5,
     "type": "house",
@@ -25113,30 +25113,6 @@
     "x": 2613.64,
     "y": 2070.19,
     "price": 1200000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 216,
-    "server_id": 5,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Labubu_Deputy",
-    "status": "Аукцион",
-    "x": 2327.86,
-    "y": 2421.25,
-    "price": 9000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 250,
-    "server_id": 5,
-    "type": "business",
-    "name": "АЗС/Магазин механики",
-    "owner": "Labubu_Deputy",
-    "status": "Аукцион",
-    "x": 2170.48,
-    "y": 542.934,
-    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -26552,6 +26528,18 @@
     "status": "Занято",
     "x": 111.076,
     "y": -1782.68,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 250,
+    "server_id": 5,
+    "type": "business",
+    "name": "АЗС/Магазин механики",
+    "owner": "Labubu_Deputy",
+    "status": "Занято",
+    "x": 2170.48,
+    "y": 542.934,
     "price": 0,
     "district": "Сан-Андреас"
   },

@@ -3648,6 +3648,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 305,
+    "server_id": 32,
+    "type": "house",
+    "name": "pes family",
+    "owner": "html",
+    "status": "Занято",
+    "x": 2060.47,
+    "y": -1076.7,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 306,
     "server_id": 32,
     "type": "house",
@@ -6924,6 +6936,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 581,
+    "server_id": 32,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Blade_Brooks",
+    "status": "Занято",
+    "x": -287.4519,
+    "y": 2758.14,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 583,
     "server_id": 32,
     "type": "house",
@@ -7876,7 +7900,7 @@
     "server_id": 32,
     "type": "house",
     "name": "Дом",
-    "owner": "Albert_Babetape",
+    "owner": "Aba_Dep",
     "status": "Занято",
     "x": 984.2709,
     "y": 1978.33,
@@ -8940,18 +8964,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 754,
-    "server_id": 32,
-    "type": "house",
-    "name": "BoilerBolero",
-    "owner": "Waldemar_Geek",
-    "status": "Занято",
-    "x": -2678.18,
-    "y": 722.1619,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 755,
     "server_id": 32,
     "type": "house",
@@ -9140,18 +9152,6 @@
     "status": "Занято",
     "x": -2594.19,
     "y": 785.1649,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 771,
-    "server_id": 32,
-    "type": "house",
-    "name": "Убежище Бвина",
-    "owner": "Denis_Krutoi",
-    "status": "Занято",
-    "x": -2622.52,
-    "y": 749.754,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11307,8 +11307,8 @@
     "id": 954,
     "server_id": 32,
     "type": "house",
-    "name": "RP?",
-    "owner": "NonRP_Player",
+    "name": "BanK Teams",
+    "owner": "Ozon_BanK",
     "status": "Занято",
     "x": -2159.76,
     "y": 965.578,
@@ -19896,6 +19896,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1701,
+    "server_id": 32,
+    "type": "house",
+    "name": "Dracul | Empire ",
+    "owner": "Bruno_Dracul",
+    "status": "Занято",
+    "x": 2472.85,
+    "y": -1366.2,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1702,
     "server_id": 32,
     "type": "house",
@@ -21712,7 +21724,7 @@
     "server_id": 32,
     "type": "house",
     "name": "Майнинг ферма #1",
-    "owner": "Emberheart",
+    "owner": "Flippy_Page",
     "status": "Занято",
     "x": 2626.59,
     "y": 1968.83,
@@ -22404,18 +22416,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 305,
-    "server_id": 32,
-    "type": "house",
-    "name": "pes family",
-    "owner": "html",
-    "status": "Аукцион",
-    "x": 2060.47,
-    "y": -1076.7,
-    "price": 1600000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 508,
     "server_id": 32,
     "type": "house",
@@ -22440,18 +22440,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 581,
-    "server_id": 32,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Disaster_Benzopilov",
-    "status": "Аукцион",
-    "x": -287.4519,
-    "y": 2758.14,
-    "price": 1050000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 582,
     "server_id": 32,
     "type": "house",
@@ -22461,6 +22449,30 @@
     "x": -275.376,
     "y": 2736.23,
     "price": 1119999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 754,
+    "server_id": 32,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Waldemar_Geek",
+    "status": "Аукцион",
+    "x": -2678.18,
+    "y": 722.1619,
+    "price": 1999999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 771,
+    "server_id": 32,
+    "type": "house",
+    "name": "Убежище Бвина",
+    "owner": "Denis_Krutoi",
+    "status": "Аукцион",
+    "x": -2622.52,
+    "y": 749.754,
+    "price": 1300000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22512,30 +22524,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1701,
-    "server_id": 32,
-    "type": "house",
-    "name": "pes family",
-    "owner": "html",
-    "status": "Аукцион",
-    "x": 2472.85,
-    "y": -1366.2,
-    "price": 1400000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 72,
-    "server_id": 32,
-    "type": "business",
-    "name": "Магазин 24/7",
-    "owner": "Rush_Boom",
-    "status": "Аукцион",
-    "x": 1998.29,
-    "y": 2302.91,
-    "price": 10000000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 188,
     "server_id": 32,
     "type": "business",
@@ -22544,7 +22532,7 @@
     "status": "Аукцион",
     "x": -88.37,
     "y": 101.05,
-    "price": 10000000000,
+    "price": 9900000000,
     "district": "Сан-Андреас"
   },
   {
