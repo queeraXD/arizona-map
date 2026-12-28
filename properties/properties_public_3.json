@@ -5307,7 +5307,7 @@
     "id": 442,
     "server_id": 3,
     "type": "house",
-    "name": "Ara",
+    "name": "Home sweet home",
     "owner": "Leonardo_Phoenix",
     "status": "Занято",
     "x": 2389.24,
@@ -5319,7 +5319,7 @@
     "id": 443,
     "server_id": 3,
     "type": "house",
-    "name": "Sosik",
+    "name": "Home sweet home",
     "owner": "Leonardo_Phoenix",
     "status": "Занято",
     "x": 2370.23,
@@ -10732,7 +10732,7 @@
     "server_id": 3,
     "type": "house",
     "name": "Marquez",
-    "owner": "Sanchez_Outlaw",
+    "owner": "Ara_Margiela",
     "status": "Занято",
     "x": -2053.29,
     "y": -2544.17,
@@ -15636,18 +15636,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1304,
-    "server_id": 3,
-    "type": "house",
-    "name": "абаюнда",
-    "owner": "Gvatema_La",
-    "status": "Занято",
-    "x": -2524.38,
-    "y": -145.865,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1305,
     "server_id": 3,
     "type": "house",
@@ -16388,18 +16376,6 @@
     "status": "Занято",
     "x": 99.2854,
     "y": 1162.06,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1367,
-    "server_id": 3,
-    "type": "house",
-    "name": "Ara",
-    "owner": "Sanchez_Outlaw",
-    "status": "Занято",
-    "x": 86.263,
-    "y": 1161.96,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19320,18 +19296,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1612,
-    "server_id": 3,
-    "type": "house",
-    "name": "BABY WATSON HOME",
-    "owner": "Baby_Watson",
-    "status": "Занято",
-    "x": 2652.53,
-    "y": 713.2589,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1613,
     "server_id": 3,
     "type": "house",
@@ -20272,7 +20236,7 @@
     "server_id": 3,
     "type": "house",
     "name": "Домик в гетто",
-    "owner": "Vladik_Osobov",
+    "owner": "John_SiIver",
     "status": "Занято",
     "x": 1970.01,
     "y": -1671.19,
@@ -24000,6 +23964,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1304,
+    "server_id": 3,
+    "type": "house",
+    "name": "kapfam",
+    "owner": "Gvatema_La",
+    "status": "Аукцион",
+    "x": -2524.38,
+    "y": -145.865,
+    "price": 1000123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1367,
+    "server_id": 3,
+    "type": "house",
+    "name": "Ara",
+    "owner": "Sanchez_Outlaw",
+    "status": "Аукцион",
+    "x": 86.263,
+    "y": 1161.96,
+    "price": 1000000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1559,
     "server_id": 3,
     "type": "house",
@@ -24008,7 +23996,19 @@
     "status": "Аукцион",
     "x": -2294.99,
     "y": 969.984,
-    "price": 1000000000,
+    "price": 850000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1612,
+    "server_id": 3,
+    "type": "house",
+    "name": "BABY WATSON HOME",
+    "owner": "Baby_Watson",
+    "status": "Аукцион",
+    "x": 2652.53,
+    "y": 713.2589,
+    "price": 400000000,
     "district": "Сан-Андреас"
   },
   {

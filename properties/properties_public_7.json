@@ -2416,7 +2416,7 @@
     "server_id": 7,
     "type": "house",
     "name": "нора фидауна",
-    "owner": "Arturio_Nishi",
+    "owner": "Diana_MarkeIovani",
     "status": "Занято",
     "x": 1536.32,
     "y": -884.789,
@@ -2428,7 +2428,7 @@
     "server_id": 7,
     "type": "house",
     "name": "сосед норы фидана",
-    "owner": "Arturio_Nishi",
+    "owner": "Diana_MarkeIovani",
     "status": "Занято",
     "x": 1540.17,
     "y": -851.502,
@@ -2464,7 +2464,7 @@
     "server_id": 7,
     "type": "house",
     "name": "хата фидауна",
-    "owner": "Arturio_Nishi",
+    "owner": "Diana_MarkeIovani",
     "status": "Занято",
     "x": 1496.94,
     "y": -690.1879,
@@ -2476,7 +2476,7 @@
     "server_id": 7,
     "type": "house",
     "name": "будка фидауна",
-    "owner": "Arturio_Nishi",
+    "owner": "Diana_MarkeIovani",
     "status": "Занято",
     "x": 1442.25,
     "y": -629.4719,
@@ -6524,18 +6524,6 @@
     "status": "Занято",
     "x": 1950.41,
     "y": 2663.21,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 544,
-    "server_id": 7,
-    "type": "house",
-    "name": "Бандерштат",
-    "owner": "Tom_Clansys",
-    "status": "Занято",
-    "x": 1921.69,
-    "y": 2664.64,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11196,18 +11184,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 933,
-    "server_id": 7,
-    "type": "house",
-    "name": "Домик Кирилла и бебры",
-    "owner": "Matvey_Manhattan",
-    "status": "Занято",
-    "x": -2282.09,
-    "y": 1088.87,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 934,
     "server_id": 7,
     "type": "house",
@@ -11384,6 +11360,18 @@
     "status": "Занято",
     "x": -2239.65,
     "y": 998.7919,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 949,
+    "server_id": 7,
+    "type": "house",
+    "name": "Домик N5",
+    "owner": "Kamila_Moretti",
+    "status": "Занято",
+    "x": -2239.15,
+    "y": 980.637,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21004,7 +20992,7 @@
     "server_id": 7,
     "type": "house",
     "name": "Nichols House",
-    "owner": "Bugsy_Montana",
+    "owner": "Lovely_Lovec",
     "status": "Занято",
     "x": 1414.52,
     "y": 2003.91,
@@ -21968,6 +21956,18 @@
     "status": "Занято",
     "x": 2794.25,
     "y": 2260.94,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1833,
+    "server_id": 7,
+    "type": "house",
+    "name": "Дахунпао house",
+    "owner": "Dahun_Pao",
+    "status": "Занято",
+    "x": 2794.28,
+    "y": 2268.49,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25512,15 +25512,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 949,
+    "id": 544,
     "server_id": 7,
     "type": "house",
-    "name": "Домик N5",
-    "owner": "Brazilian_Phonk",
+    "name": "Бандерштат",
+    "owner": "Tom_Clansys",
     "status": "Аукцион",
-    "x": -2239.15,
-    "y": 980.637,
-    "price": 3500000000,
+    "x": 1921.69,
+    "y": 2664.64,
+    "price": 6000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 933,
+    "server_id": 7,
+    "type": "house",
+    "name": "Домик Кирилла и бебры",
+    "owner": "Matvey_Manhattan",
+    "status": "Аукцион",
+    "x": -2282.09,
+    "y": 1088.87,
+    "price": 2500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25533,18 +25545,6 @@
     "x": 885.4229,
     "y": 1922.62,
     "price": 3500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1833,
-    "server_id": 7,
-    "type": "house",
-    "name": "Cvlt",
-    "owner": "Brazilian_Phonk",
-    "status": "Аукцион",
-    "x": 2794.28,
-    "y": 2268.49,
-    "price": 2500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -26025,6 +26025,30 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 197,
+    "server_id": 7,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Marshall_Sterling",
+    "status": "Аукцион",
+    "x": -2400.04,
+    "y": 337.43,
+    "price": 450000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 266,
+    "server_id": 7,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Marshall_Sterling",
+    "status": "Аукцион",
+    "x": 947.921,
+    "y": 1719.16,
+    "price": 450000,
     "district": "Сан-Андреас"
   },
   {
@@ -29028,18 +29052,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 197,
-    "server_id": 7,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Marshall_Sterling",
-    "status": "Занято",
-    "x": -2400.04,
-    "y": 337.43,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 198,
     "server_id": 7,
     "type": "business",
@@ -29228,18 +29240,6 @@
     "status": "Занято",
     "x": 2824.77,
     "y": 1290.68,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 266,
-    "server_id": 7,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Marshall_Sterling",
-    "status": "Занято",
-    "x": 947.921,
-    "y": 1719.16,
     "price": 0,
     "district": "Сан-Андреас"
   },

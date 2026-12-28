@@ -3744,18 +3744,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 312,
-    "server_id": 12,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Andrey_Magorka",
-    "status": "Занято",
-    "x": 1934.05,
-    "y": -1071.5,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 313,
     "server_id": 12,
     "type": "house",
@@ -7300,7 +7288,7 @@
     "server_id": 12,
     "type": "house",
     "name": "валлстрит яйца",
-    "owner": "Waldemar_Hearts",
+    "owner": "Neverever_Feel",
     "status": "Занято",
     "x": -766.3779,
     "y": 1614.21,
@@ -9756,18 +9744,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 813,
-    "server_id": 12,
-    "type": "house",
-    "name": "аб ",
-    "owner": "Yni_Soo",
-    "status": "Занято",
-    "x": -2723.28,
-    "y": -166.408,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 814,
     "server_id": 12,
     "type": "house",
@@ -9968,6 +9944,18 @@
     "status": "Занято",
     "x": -2723.16,
     "y": -16.7231,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 831,
+    "server_id": 12,
+    "type": "house",
+    "name": "Деп условия",
+    "owner": "Sasha_Morozow",
+    "status": "Занято",
+    "x": -2723.0,
+    "y": 4.0472,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10476,18 +10464,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 874,
-    "server_id": 12,
-    "type": "house",
-    "name": "сарай",
-    "owner": "Levardo_Leiba",
-    "status": "Занято",
-    "x": -279.2569,
-    "y": 2554.6,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 875,
     "server_id": 12,
     "type": "house",
@@ -10504,7 +10480,7 @@
     "server_id": 12,
     "type": "house",
     "name": "лв верх лево",
-    "owner": "Artemy_Young",
+    "owner": "Emo_Sacramental",
     "status": "Занято",
     "x": -216.479,
     "y": 2528.14,
@@ -19216,7 +19192,7 @@
     "server_id": 12,
     "type": "house",
     "name": "HATA STASA IBANA",
-    "owner": "Urban_Savchenko",
+    "owner": "Hoodtwo_Hood",
     "status": "Занято",
     "x": 458.9649,
     "y": 1339.13,
@@ -22336,7 +22312,7 @@
     "server_id": 12,
     "type": "house",
     "name": "Майнинг 3",
-    "owner": "Gary_Vendetta",
+    "owner": "Slantik_Vendetta",
     "status": "Занято",
     "x": 1731.83,
     "y": 2855.47,
@@ -22864,7 +22840,7 @@
     "server_id": 12,
     "type": "house",
     "name": "Майнинг 4",
-    "owner": "Gary_Vendetta",
+    "owner": "Meme_Coin",
     "status": "Занято",
     "x": 2608.36,
     "y": 2195.56,
@@ -23008,7 +22984,7 @@
     "server_id": 12,
     "type": "house",
     "name": "123123",
-    "owner": "Crystal_Blade",
+    "owner": "Artem_Bodrov",
     "status": "Занято",
     "x": 2601.64,
     "y": 2183.35,
@@ -23200,7 +23176,7 @@
     "server_id": 12,
     "type": "house",
     "name": "Логово Крипто #9",
-    "owner": "Slantik_Vendetta",
+    "owner": "Denzel_Hopper",
     "status": "Занято",
     "x": 2591.62,
     "y": 2206.64,
@@ -23796,15 +23772,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 831,
+    "id": 312,
     "server_id": 12,
     "type": "house",
-    "name": "Деп условия",
-    "owner": "Sergio_Tohok",
+    "name": "Дом",
+    "owner": "Andrey_Magorka",
     "status": "Аукцион",
-    "x": -2723.0,
-    "y": 4.0472,
-    "price": 1000000,
+    "x": 1934.05,
+    "y": -1071.5,
+    "price": 250000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 813,
+    "server_id": 12,
+    "type": "house",
+    "name": "аб ",
+    "owner": "Yni_Soo",
+    "status": "Аукцион",
+    "x": -2723.28,
+    "y": -166.408,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 874,
+    "server_id": 12,
+    "type": "house",
+    "name": "сарай",
+    "owner": "Levardo_Leiba",
+    "status": "Аукцион",
+    "x": -279.2569,
+    "y": 2554.6,
+    "price": 200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24297,6 +24297,18 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 193,
+    "server_id": 12,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Artyomich_Perez",
+    "status": "Аукцион",
+    "x": 2405.02,
+    "y": -1933.97,
+    "price": 9500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -27248,18 +27260,6 @@
     "status": "Занято",
     "x": 1136.97,
     "y": -1456.62,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 193,
-    "server_id": 12,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Artyomich_Perez",
-    "status": "Занято",
-    "x": 2405.02,
-    "y": -1933.97,
     "price": 0,
     "district": "Сан-Андреас"
   },

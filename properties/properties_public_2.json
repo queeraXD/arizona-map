@@ -3528,18 +3528,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 295,
-    "server_id": 2,
-    "type": "house",
-    "name": "Дом Акака",
-    "owner": "Akakiy_Inclusive",
-    "status": "Занято",
-    "x": 2352.16,
-    "y": -1170.38,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 296,
     "server_id": 2,
     "type": "house",
@@ -9096,30 +9084,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 759,
-    "server_id": 2,
-    "type": "house",
-    "name": "Татарстан АЛГА",
-    "owner": "Tatar_Nightmare",
-    "status": "Занято",
-    "x": -2738.32,
-    "y": 801.5289,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 760,
-    "server_id": 2,
-    "type": "house",
-    "name": "АмНяМкА",
-    "owner": "Amia_Sea",
-    "status": "Занято",
-    "x": -2726.67,
-    "y": 822.992,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 761,
     "server_id": 2,
     "type": "house",
@@ -9164,30 +9128,6 @@
     "status": "Занято",
     "x": -2645.56,
     "y": 803.083,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 765,
-    "server_id": 2,
-    "type": "house",
-    "name": "АмНяМкА",
-    "owner": "Amia_Sea",
-    "status": "Занято",
-    "x": -2660.11,
-    "y": 803.0839,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 766,
-    "server_id": 2,
-    "type": "house",
-    "name": "АмНяМкА",
-    "owner": "Amia_Sea",
-    "status": "Занято",
-    "x": -2687.81,
-    "y": 803.0819,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14868,6 +14808,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1241,
+    "server_id": 2,
+    "type": "house",
+    "name": "НГ Хата Бизнесмена",
+    "owner": "Gorila_Frank",
+    "status": "Занято",
+    "x": -2548.96,
+    "y": 1145.71,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1242,
     "server_id": 2,
     "type": "house",
@@ -15392,18 +15344,6 @@
     "status": "Занято",
     "x": -2591.17,
     "y": 927.893,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1286,
-    "server_id": 2,
-    "type": "house",
-    "name": "San Fierro House",
-    "owner": "Vlladllen_Poplav",
-    "status": "Занято",
-    "x": -2591.17,
-    "y": 935.8989,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20388,18 +20328,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1703,
-    "server_id": 2,
-    "type": "house",
-    "name": "sarvgorodii",
-    "owner": "Collision_Uniqueable",
-    "status": "Занято",
-    "x": 885.4249,
-    "y": 2238.86,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1704,
     "server_id": 2,
     "type": "house",
@@ -22476,18 +22404,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1881,
-    "server_id": 2,
-    "type": "house",
-    "name": "Барак Барона Фешана 3",
-    "owner": "Andrew_Padington",
-    "status": "Занято",
-    "x": 1751.46,
-    "y": 2868.67,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1882,
     "server_id": 2,
     "type": "house",
@@ -23940,15 +23856,75 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1241,
+    "id": 295,
     "server_id": 2,
     "type": "house",
-    "name": "House DREDA",
-    "owner": "Doctor_Dred",
+    "name": "Дом Акака",
+    "owner": "Akakiy_Inclusive",
     "status": "Аукцион",
-    "x": -2548.96,
-    "y": 1145.71,
-    "price": 1500000000,
+    "x": 2352.16,
+    "y": -1170.38,
+    "price": 5000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 759,
+    "server_id": 2,
+    "type": "house",
+    "name": "Татарстан АЛГА",
+    "owner": "Tatar_Nightmare",
+    "status": "Аукцион",
+    "x": -2738.32,
+    "y": 801.5289,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 760,
+    "server_id": 2,
+    "type": "house",
+    "name": "АмНяМкА",
+    "owner": "Amia_Sea",
+    "status": "Аукцион",
+    "x": -2726.67,
+    "y": 822.992,
+    "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 765,
+    "server_id": 2,
+    "type": "house",
+    "name": "АмНяМкА",
+    "owner": "Amia_Sea",
+    "status": "Аукцион",
+    "x": -2660.11,
+    "y": 803.0839,
+    "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 766,
+    "server_id": 2,
+    "type": "house",
+    "name": "АмНяМкА",
+    "owner": "Amia_Sea",
+    "status": "Аукцион",
+    "x": -2687.81,
+    "y": 803.0819,
+    "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1286,
+    "server_id": 2,
+    "type": "house",
+    "name": "San Fierro House",
+    "owner": "Vlladllen_Poplav",
+    "status": "Аукцион",
+    "x": -2591.17,
+    "y": 935.8989,
+    "price": 2055123123,
     "district": "Сан-Андреас"
   },
   {
@@ -23961,6 +23937,30 @@
     "x": -2511.71,
     "y": 1045.32,
     "price": 1999999999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1703,
+    "server_id": 2,
+    "type": "house",
+    "name": "ASC",
+    "owner": "Director_Deneg",
+    "status": "Аукцион",
+    "x": 885.4249,
+    "y": 2238.86,
+    "price": 1777777777,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1881,
+    "server_id": 2,
+    "type": "house",
+    "name": "Барак Барона Фешана 3",
+    "owner": "Andrew_Padington",
+    "status": "Аукцион",
+    "x": 1751.46,
+    "y": 2868.67,
+    "price": 1200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24441,6 +24441,18 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 180,
+    "server_id": 2,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "TpeHep_Navi",
+    "status": "Аукцион",
+    "x": -63.12,
+    "y": 1208.9,
+    "price": 800000,
     "district": "Сан-Андреас"
   },
   {
@@ -27236,18 +27248,6 @@
     "status": "Занято",
     "x": 1521.99,
     "y": -1025.07,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 180,
-    "server_id": 2,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Blad3",
-    "status": "Занято",
-    "x": -63.12,
-    "y": 1208.9,
     "price": 0,
     "district": "Сан-Андреас"
   },

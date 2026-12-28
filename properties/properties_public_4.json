@@ -2260,7 +2260,7 @@
     "server_id": 4,
     "type": "house",
     "name": "Demo House",
-    "owner": "Farrukhshoh_Rahmon",
+    "owner": "Ronny_Cranberry",
     "status": "Занято",
     "x": 769.1149,
     "y": -1696.62,
@@ -6128,18 +6128,6 @@
     "status": "Занято",
     "x": 1320.17,
     "y": 1976.19,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 511,
-    "server_id": 4,
-    "type": "house",
-    "name": "Ghost House",
-    "owner": "Azrail_Auditore",
-    "status": "Занято",
-    "x": 1684.51,
-    "y": 2046.51,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11148,18 +11136,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 930,
-    "server_id": 4,
-    "type": "house",
-    "name": "autohotkey fam",
-    "owner": "Sad_Kawaii",
-    "status": "Занято",
-    "x": -2358.66,
-    "y": 797.265,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 931,
     "server_id": 4,
     "type": "house",
@@ -11544,6 +11520,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 963,
+    "server_id": 4,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Earl_Long",
+    "status": "Занято",
+    "x": -2281.87,
+    "y": 999.552,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 964,
     "server_id": 4,
     "type": "house",
@@ -11828,18 +11816,6 @@
     "status": "Занято",
     "x": -2066.51,
     "y": 820.0059,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 988,
-    "server_id": 4,
-    "type": "house",
-    "name": "No sell",
-    "owner": "Vladosio_Perdosio",
-    "status": "Занято",
-    "x": -2048.14,
-    "y": 820.2219,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12344,18 +12320,6 @@
     "status": "Занято",
     "x": 1762.67,
     "y": 2871.14,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1031,
-    "server_id": 4,
-    "type": "house",
-    "name": "autohotkey fam",
-    "owner": "Orochimaru_Uchiha",
-    "status": "Занято",
-    "x": 1760.18,
-    "y": 2870.82,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19392,18 +19356,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1619,
-    "server_id": 4,
-    "type": "house",
-    "name": "123",
-    "owner": "Kazakh_Khan",
-    "status": "Занято",
-    "x": 2807.98,
-    "y": -1354.0,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1620,
     "server_id": 4,
     "type": "house",
@@ -19780,7 +19732,7 @@
     "server_id": 4,
     "type": "house",
     "name": "FARM DEF",
-    "owner": "Yasuka_Destruction",
+    "owner": "Yasuka_Sins",
     "status": "Занято",
     "x": -2524.36,
     "y": -145.8639,
@@ -25236,15 +25188,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 963,
+    "id": 511,
     "server_id": 4,
     "type": "house",
-    "name": "Дом",
-    "owner": "Earl_Long",
+    "name": "Ghost House",
+    "owner": "dexey",
     "status": "Аукцион",
-    "x": -2281.87,
-    "y": 999.552,
-    "price": 389000000,
+    "x": 1684.51,
+    "y": 2046.51,
+    "price": 300000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 930,
+    "server_id": 4,
+    "type": "house",
+    "name": "autohotkey fam",
+    "owner": "Sad_Kawaii",
+    "status": "Аукцион",
+    "x": -2358.66,
+    "y": 797.265,
+    "price": 200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 988,
+    "server_id": 4,
+    "type": "house",
+    "name": "No sell",
+    "owner": "Vladosio_Perdosio",
+    "status": "Аукцион",
+    "x": -2048.14,
+    "y": 820.2219,
+    "price": 300213123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1031,
+    "server_id": 4,
+    "type": "house",
+    "name": "autohotkey fam",
+    "owner": "Orochimaru_Uchiha",
+    "status": "Аукцион",
+    "x": 1760.18,
+    "y": 2870.82,
+    "price": 350000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25252,11 +25240,23 @@
     "server_id": 4,
     "type": "house",
     "name": "No sell",
-    "owner": "Государство",
+    "owner": "Orochimaru_Uchiha",
     "status": "Аукцион",
     "x": 2540.06,
     "y": 719.512,
-    "price": 10000000,
+    "price": 350000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1619,
+    "server_id": 4,
+    "type": "house",
+    "name": "Оч выгодный дом",
+    "owner": "Kazakh_Khan",
+    "status": "Аукцион",
+    "x": 2807.98,
+    "y": -1354.0,
+    "price": 250000000,
     "district": "Сан-Андреас"
   },
   {

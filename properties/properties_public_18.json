@@ -2799,7 +2799,7 @@
     "id": 233,
     "server_id": 18,
     "type": "house",
-    "name": "Владения Левенсона",
+    "name": "OZZY HOUSE",
     "owner": "Ozzy_Sekiro",
     "status": "Занято",
     "x": 470.8739,
@@ -8068,10 +8068,22 @@
     "server_id": 18,
     "type": "house",
     "name": "Macalister house",
-    "owner": "Sergio_Tohok",
+    "owner": "Sake_Blaze",
     "status": "Занято",
     "x": 1084.59,
     "y": 1976.83,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 673,
+    "server_id": 18,
+    "type": "house",
+    "name": "Rampage <3",
+    "owner": "Sake_Blaze",
+    "status": "Занято",
+    "x": 930.3229,
+    "y": 1928.11,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14584,7 +14596,7 @@
     "server_id": 18,
     "type": "house",
     "name": "Babay House",
-    "owner": "Mish_Kish",
+    "owner": "Tom_Spratt",
     "status": "Занято",
     "x": -2840.23,
     "y": 884.5809,
@@ -17463,7 +17475,7 @@
     "id": 1461,
     "server_id": 18,
     "type": "house",
-    "name": "Rampage(18)",
+    "name": "Rich Industrial",
     "owner": "Fernando_Rich",
     "status": "Занято",
     "x": -2361.51,
@@ -17912,18 +17924,6 @@
     "status": "Занято",
     "x": 2601.04,
     "y": -1211.66,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1499,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Michael_Shtyh",
-    "status": "Занято",
-    "x": 2601.05,
-    "y": -1203.16,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18980,18 +18980,6 @@
     "status": "Занято",
     "x": 1786.71,
     "y": 2868.15,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1589,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Sake_Blaze",
-    "status": "Занято",
-    "x": 1794.4,
-    "y": 2863.35,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20283,8 +20271,8 @@
     "id": 1697,
     "server_id": 18,
     "type": "house",
-    "name": "Хата Sertix",
-    "owner": "Wade_Costello",
+    "name": "хата декстера",
+    "owner": "Dexter_Blaze",
     "status": "Занято",
     "x": 2487.49,
     "y": -1410.34,
@@ -21160,7 +21148,7 @@
     "server_id": 18,
     "type": "house",
     "name": "Майнинг ферма 7-8 лвла",
-    "owner": "Sake_Blaze",
+    "owner": "Mora_Capone",
     "status": "Занято",
     "x": 2610.33,
     "y": 2161.01,
@@ -22140,18 +22128,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 673,
-    "server_id": 18,
-    "type": "house",
-    "name": "Rampage <3",
-    "owner": "Bes_Predel",
-    "status": "Аукцион",
-    "x": 930.3229,
-    "y": 1928.11,
-    "price": 2500000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1238,
     "server_id": 18,
     "type": "house",
@@ -22160,7 +22136,7 @@
     "status": "Аукцион",
     "x": -2383.14,
     "y": 1226.37,
-    "price": 62500,
+    "price": 60000,
     "district": "Сан-Андреас"
   },
   {
@@ -22172,7 +22148,7 @@
     "status": "Аукцион",
     "x": -2383.14,
     "y": 1244.68,
-    "price": 62500,
+    "price": 60000,
     "district": "Сан-Андреас"
   },
   {
@@ -22184,7 +22160,7 @@
     "status": "Аукцион",
     "x": -2383.14,
     "y": 1262.97,
-    "price": 62500,
+    "price": 60000,
     "district": "Сан-Андреас"
   },
   {
@@ -22196,7 +22172,19 @@
     "status": "Аукцион",
     "x": -2383.14,
     "y": 1281.34,
-    "price": 62500,
+    "price": 60000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1499,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Michael_Shtyh",
+    "status": "Аукцион",
+    "x": 2601.05,
+    "y": -1203.16,
+    "price": 2400000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22208,7 +22196,19 @@
     "status": "Аукцион",
     "x": 1973.35,
     "y": -1705.14,
-    "price": 62500,
+    "price": 60000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1589,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Kevin_Moratti",
+    "status": "Аукцион",
+    "x": 1794.4,
+    "y": 2863.35,
+    "price": 2750000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22692,6 +22692,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 104,
+    "server_id": 18,
+    "type": "business",
+    "name": "Магазин 24/7",
+    "owner": "Gangster_Babe",
+    "status": "Аукцион",
+    "x": -1990.88,
+    "y": 807.549,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 0,
     "server_id": 18,
     "type": "business",
@@ -22720,7 +22732,7 @@
     "server_id": 18,
     "type": "business",
     "name": "Амуниция/Тир",
-    "owner": "Ethereal_Celestial",
+    "owner": "Absense_Mind",
     "status": "Занято",
     "x": 242.897,
     "y": -178.385,
@@ -23420,18 +23432,6 @@
     "status": "Занято",
     "x": -1686.44,
     "y": 1325.38,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 104,
-    "server_id": 18,
-    "type": "business",
-    "name": "Магазин 24/7",
-    "owner": "Gangster_Babe",
-    "status": "Занято",
-    "x": -1990.88,
-    "y": 807.549,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25012,7 +25012,7 @@
     "server_id": 18,
     "type": "business",
     "name": "Магазин аксессуаров",
-    "owner": "Dead_Lockk",
+    "owner": "Leander_Mourdelance",
     "status": "Занято",
     "x": 1833.77,
     "y": -1843.24,
@@ -26464,7 +26464,7 @@
     "server_id": 18,
     "type": "business",
     "name": "Body Shop",
-    "owner": "dimaparij",
+    "owner": "Nekit_Triplesix",
     "status": "Занято",
     "x": -1784.542,
     "y": -594.7703,
