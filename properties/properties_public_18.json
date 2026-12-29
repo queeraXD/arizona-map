@@ -8772,18 +8772,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 731,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Danik_Mister",
-    "status": "Занято",
-    "x": 1588.46,
-    "y": 2797.61,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 732,
     "server_id": 18,
     "type": "house",
@@ -14856,42 +14844,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1239,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Luis_Scrovells",
-    "status": "Занято",
-    "x": -2383.14,
-    "y": 1244.68,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1240,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Luis_Scrovells",
-    "status": "Занято",
-    "x": -2383.14,
-    "y": 1262.97,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1241,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Luis_Scrovells",
-    "status": "Занято",
-    "x": -2383.14,
-    "y": 1281.34,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1242,
     "server_id": 18,
     "type": "house",
@@ -17976,18 +17928,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1499,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Sake_Blaze",
-    "status": "Занято",
-    "x": 2601.05,
-    "y": -1203.16,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1500,
     "server_id": 18,
     "type": "house",
@@ -18236,18 +18176,6 @@
     "status": "Занято",
     "x": 1980.38,
     "y": -1719.0,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1521,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Luis_Scrovells",
-    "status": "Занято",
-    "x": 1973.35,
-    "y": -1705.14,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21384,6 +21312,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1783,
+    "server_id": 18,
+    "type": "house",
+    "name": "Stallone Family",
+    "owner": "Adrian_Stallone",
+    "status": "Занято",
+    "x": 2631.81,
+    "y": 2029.23,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1784,
     "server_id": 18,
     "type": "house",
@@ -22200,15 +22140,75 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1783,
+    "id": 731,
     "server_id": 18,
     "type": "house",
-    "name": "Stallone Family",
-    "owner": "Adrian_Stallone",
+    "name": "Дом",
+    "owner": "Tima_Mister",
     "status": "Аукцион",
-    "x": 2631.81,
-    "y": 2029.23,
+    "x": 1588.46,
+    "y": 2797.61,
+    "price": 5000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1239,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Luis_Scrovells",
+    "status": "Аукцион",
+    "x": -2383.14,
+    "y": 1244.68,
+    "price": 60000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1240,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Luis_Scrovells",
+    "status": "Аукцион",
+    "x": -2383.14,
+    "y": 1262.97,
+    "price": 60000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1241,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Luis_Scrovells",
+    "status": "Аукцион",
+    "x": -2383.14,
+    "y": 1281.34,
+    "price": 60000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1499,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Kevin_Moratti",
+    "status": "Аукцион",
+    "x": 2601.05,
+    "y": -1203.16,
     "price": 2700000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1521,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Luis_Scrovells",
+    "status": "Аукцион",
+    "x": 1973.35,
+    "y": -1705.14,
+    "price": 60000,
     "district": "Сан-Андреас"
   },
   {
@@ -23692,7 +23692,7 @@
     "server_id": 18,
     "type": "business",
     "name": "Магазин одежды",
-    "owner": "Vanechka_Implored",
+    "owner": "Volodymyr_Zhuzhu",
     "status": "Занято",
     "x": 1186.54,
     "y": -1465.94,

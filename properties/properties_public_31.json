@@ -148,7 +148,7 @@
     "server_id": 31,
     "type": "house",
     "name": "Логово Кабана",
-    "owner": "Luna_Teiko",
+    "owner": "Bottega_Exezarr",
     "status": "Занято",
     "x": 2095.36,
     "y": -1145.09,
@@ -8968,7 +8968,7 @@
     "server_id": 31,
     "type": "house",
     "name": "Хата Толстосума",
-    "owner": "Oleg_Coffi",
+    "owner": "Puzatoe_Chudo",
     "status": "Занято",
     "x": -2671.31,
     "y": 927.4249,
@@ -12068,18 +12068,6 @@
     "status": "Занято",
     "x": -2549.0,
     "y": 1145.65,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1009,
-    "server_id": 31,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Danya_Shawarma",
-    "status": "Занято",
-    "x": -2517.07,
-    "y": 1142.17,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15496,7 +15484,7 @@
     "server_id": 31,
     "type": "house",
     "name": "Residencia Pasquale",
-    "owner": "Pasquale_Gorodskoy",
+    "owner": "Night_Sosiska",
     "status": "Занято",
     "x": -2558.63,
     "y": -118.7289,
@@ -15547,18 +15535,6 @@
     "owner": "Pasquale_Gorodskoy",
     "status": "Занято",
     "x": -2524.31,
-    "y": -145.865,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1299,
-    "server_id": 31,
-    "type": "house",
-    "name": "Residencia Pasquale",
-    "owner": "Pasquale_Gorodskoy",
-    "status": "Занято",
-    "x": -2541.46,
     "y": -145.865,
     "price": 0,
     "district": "Сан-Андреас"
@@ -18264,18 +18240,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1525,
-    "server_id": 31,
-    "type": "house",
-    "name": "MorisonsDomination",
-    "owner": "Neo_Morrisonn",
-    "status": "Занято",
-    "x": -911.122,
-    "y": 2686.15,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1526,
     "server_id": 31,
     "type": "house",
@@ -20079,8 +20043,8 @@
     "id": 1677,
     "server_id": 31,
     "type": "house",
-    "name": "chikhpukov empire",
-    "owner": "Natori_Chikhpukov",
+    "name": "Marks11 Космо",
+    "owner": "Art_Marks",
     "status": "Занято",
     "x": -2863.45,
     "y": -2330.69,
@@ -20296,7 +20260,7 @@
     "server_id": 31,
     "type": "house",
     "name": "Макар",
-    "owner": "Slishu_Forbs",
+    "owner": "Neo_Morrisonn",
     "status": "Занято",
     "x": 2492.24,
     "y": -1399.02,
@@ -22320,18 +22284,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1866,
-    "server_id": 31,
-    "type": "house",
-    "name": "BORGWARNER",
-    "owner": "Oluwadamilare_Gucci",
-    "status": "Занято",
-    "x": -2431.4,
-    "y": 895.234,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1867,
     "server_id": 31,
     "type": "house",
@@ -23348,7 +23300,7 @@
     "status": "Аукцион",
     "x": 1290.98,
     "y": -896.9199,
-    "price": 1500000000,
+    "price": 1000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23361,6 +23313,54 @@
     "x": 1841.15,
     "y": 33.3628,
     "price": 800000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1009,
+    "server_id": 31,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Danya_Shawarma",
+    "status": "Аукцион",
+    "x": -2517.07,
+    "y": 1142.17,
+    "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1299,
+    "server_id": 31,
+    "type": "house",
+    "name": "Residencia Pasquale",
+    "owner": "Slishu_Forbs",
+    "status": "Аукцион",
+    "x": -2541.46,
+    "y": -145.865,
+    "price": 1900123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1525,
+    "server_id": 31,
+    "type": "house",
+    "name": "Набор архитектора + деп условия",
+    "owner": "Neo_Morrisonn",
+    "status": "Аукцион",
+    "x": -911.122,
+    "y": 2686.15,
+    "price": 700000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1866,
+    "server_id": 31,
+    "type": "house",
+    "name": "BORGWARNER",
+    "owner": "Oluwadamilare_Gucci",
+    "status": "Аукцион",
+    "x": -2431.4,
+    "y": 895.234,
+    "price": 1200000123,
     "district": "Сан-Андреас"
   },
   {

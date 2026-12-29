@@ -3411,7 +3411,7 @@
     "id": 284,
     "server_id": 22,
     "type": "house",
-    "name": "подснежники",
+    "name": "Forest",
     "owner": "Foreign_Forest",
     "status": "Занято",
     "x": 2462.37,
@@ -6723,8 +6723,8 @@
     "id": 560,
     "server_id": 22,
     "type": "house",
-    "name": "Pajero",
-    "owner": "Pavel_Perlow",
+    "name": "макакич",
+    "owner": "Buggy_Revival",
     "status": "Занято",
     "x": 227.699,
     "y": 1070.82,
@@ -8232,6 +8232,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 686,
+    "server_id": 22,
+    "type": "house",
+    "name": "HICKS",
+    "owner": "Huper_Hicks",
+    "status": "Занято",
+    "x": 1223.02,
+    "y": 2616.74,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 687,
     "server_id": 22,
     "type": "house",
@@ -9388,7 +9400,7 @@
     "server_id": 22,
     "type": "house",
     "name": "СФ убежище лорда",
-    "owner": "Lord_Gustav",
+    "owner": "Rey_Hindray",
     "status": "Занято",
     "x": -2513.51,
     "y": 830.83,
@@ -14504,18 +14516,6 @@
     "status": "Занято",
     "x": -2883.57,
     "y": 736.702,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1210,
-    "server_id": 22,
-    "type": "house",
-    "name": "Francis",
-    "owner": "Vanechka_Implored",
-    "status": "Занято",
-    "x": -2884.79,
-    "y": 750.6229,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22032,15 +22032,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 686,
+    "id": 1210,
     "server_id": 22,
     "type": "house",
-    "name": "подвалы игр комната деп услов",
-    "owner": "Hood_Richh",
+    "name": "Francis",
+    "owner": "Vanechka_Implored",
     "status": "Аукцион",
-    "x": 1223.02,
-    "y": 2616.74,
-    "price": 2500000000,
+    "x": -2884.79,
+    "y": 750.6229,
+    "price": 800123123,
     "district": "Сан-Андреас"
   },
   {
@@ -22521,6 +22521,18 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 183,
+    "server_id": 22,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Hood_Richh",
+    "status": "Аукцион",
+    "x": 1575.5,
+    "y": 1844.07,
+    "price": 280000,
     "district": "Сан-Андреас"
   },
   {
@@ -25352,18 +25364,6 @@
     "status": "Занято",
     "x": 1104.78,
     "y": 1380.93,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 183,
-    "server_id": 22,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Hood_Richh",
-    "status": "Занято",
-    "x": 1575.5,
-    "y": 1844.07,
     "price": 0,
     "district": "Сан-Андреас"
   },

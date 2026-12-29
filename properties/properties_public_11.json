@@ -3568,7 +3568,7 @@
     "server_id": 11,
     "type": "house",
     "name": "Пентхаус на Окраине Бедности.",
-    "owner": "Diego_ShmaraDonna",
+    "owner": "Stella_Winx",
     "status": "Занято",
     "x": 2105.31,
     "y": -1056.48,
@@ -8208,18 +8208,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 684,
-    "server_id": 11,
-    "type": "house",
-    "name": "rezetsu",
-    "owner": "Kotik_MeiMei",
-    "status": "Занято",
-    "x": -2582.2,
-    "y": 2307.99,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 685,
     "server_id": 11,
     "type": "house",
@@ -10844,18 +10832,6 @@
     "status": "Занято",
     "x": -2116.77,
     "y": 927.3969,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 905,
-    "server_id": 11,
-    "type": "house",
-    "name": "SELL | /call 560",
-    "owner": "Baphomet_Monopoly",
-    "status": "Занято",
-    "x": -2130.12,
-    "y": 942.562,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23388,6 +23364,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1961,
+    "server_id": 11,
+    "type": "house",
+    "name": "AMIGO <3",
+    "owner": "naew",
+    "status": "Занято",
+    "x": 1730.96,
+    "y": 2823.45,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1962,
     "server_id": 11,
     "type": "house",
@@ -24636,15 +24624,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1961,
+    "id": 684,
     "server_id": 11,
     "type": "house",
-    "name": "AMIGO <3",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 1730.96,
-    "y": 2823.45,
-    "price": 0,
+    "name": "rezetsu",
+    "owner": "Kotik_MeiMei",
+    "status": "Аукцион",
+    "x": -2582.2,
+    "y": 2307.99,
+    "price": 350000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 905,
+    "server_id": 11,
+    "type": "house",
+    "name": "SELL | /call 560",
+    "owner": "Baphomet_Monopoly",
+    "status": "Аукцион",
+    "x": -2130.12,
+    "y": 942.562,
+    "price": 200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25125,6 +25125,18 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 186,
+    "server_id": 11,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Paradise_Markelovani",
+    "status": "Аукцион",
+    "x": 2268.78,
+    "y": 624.86,
+    "price": 9000111000,
     "district": "Сан-Андреас"
   },
   {
@@ -27992,18 +28004,6 @@
     "status": "Занято",
     "x": 2599.42,
     "y": 1060.38,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 186,
-    "server_id": 11,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Paradise_Markelovani",
-    "status": "Занято",
-    "x": 2268.78,
-    "y": 624.86,
     "price": 0,
     "district": "Сан-Андреас"
   },
