@@ -804,42 +804,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 67,
-    "server_id": 7,
-    "type": "house",
-    "name": "Правитель Ведьмак",
-    "owner": "LosHuesos_Savchenko",
-    "status": "Занято",
-    "x": 2413.9,
-    "y": -1646.79,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 68,
-    "server_id": 7,
-    "type": "house",
-    "name": "Правитель Ведьмак",
-    "owner": "Social_Club",
-    "status": "Занято",
-    "x": 2393.19,
-    "y": -1646.03,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 69,
-    "server_id": 7,
-    "type": "house",
-    "name": "Правитель Ведьмак",
-    "owner": "3aKaT",
-    "status": "Занято",
-    "x": 2362.86,
-    "y": -1644.65,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 70,
     "server_id": 7,
     "type": "house",
@@ -860,18 +824,6 @@
     "status": "Занято",
     "x": 2384.66,
     "y": -1673.94,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 72,
-    "server_id": 7,
-    "type": "house",
-    "name": "Правитель Ведьмак",
-    "owner": "amnistirovan",
-    "status": "Занято",
-    "x": 2409.07,
-    "y": -1673.14,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -1708,7 +1660,7 @@
     "server_id": 7,
     "type": "house",
     "name": "Ланзелин",
-    "owner": "Fransua_Camembert",
+    "owner": "Lanzelin_Este",
     "status": "Занято",
     "x": 1326.27,
     "y": -1090.67,
@@ -8636,18 +8588,6 @@
     "status": "Занято",
     "x": 1626.67,
     "y": 2753.24,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 721,
-    "server_id": 7,
-    "type": "house",
-    "name": ":uf224: DREDD COMPANY.",
-    "owner": "Shadow_Dredd",
-    "status": "Занято",
-    "x": 2196.97,
-    "y": 1667.79,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21000,6 +20940,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1752,
+    "server_id": 7,
+    "type": "house",
+    "name": "Nichols House",
+    "owner": "Luntik_Overprice",
+    "status": "Занято",
+    "x": 1414.52,
+    "y": 2003.91,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1753,
     "server_id": 7,
     "type": "house",
@@ -21200,18 +21152,6 @@
     "status": "Занято",
     "x": 1495.7,
     "y": 2033.13,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1770,
-    "server_id": 7,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Afk_Mashina",
-    "status": "Занято",
-    "x": 1495.69,
-    "y": 2033.21,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25500,6 +25440,54 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 67,
+    "server_id": 7,
+    "type": "house",
+    "name": "Правитель Ведьмак",
+    "owner": "LosHuesos_Savchenko",
+    "status": "Аукцион",
+    "x": 2413.9,
+    "y": -1646.79,
+    "price": 5000123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 68,
+    "server_id": 7,
+    "type": "house",
+    "name": "Правитель Ведьмак",
+    "owner": "Social_Club",
+    "status": "Аукцион",
+    "x": 2393.19,
+    "y": -1646.03,
+    "price": 5000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 69,
+    "server_id": 7,
+    "type": "house",
+    "name": "Правитель Ведьмак",
+    "owner": "3aKaT",
+    "status": "Аукцион",
+    "x": 2362.86,
+    "y": -1644.65,
+    "price": 3500123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 72,
+    "server_id": 7,
+    "type": "house",
+    "name": "Правитель Ведьмак",
+    "owner": "amnistirovan",
+    "status": "Аукцион",
+    "x": 2409.07,
+    "y": -1673.14,
+    "price": 5000000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 544,
     "server_id": 7,
     "type": "house",
@@ -25509,6 +25497,18 @@
     "x": 1921.69,
     "y": 2664.64,
     "price": 5000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 721,
+    "server_id": 7,
+    "type": "house",
+    "name": ":uf224: DREDD COMPANY.",
+    "owner": "Shadow_Dredd",
+    "status": "Аукцион",
+    "x": 2196.97,
+    "y": 1667.79,
+    "price": 2500000,
     "district": "Сан-Андреас"
   },
   {
@@ -25524,15 +25524,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1752,
+    "id": 1770,
     "server_id": 7,
     "type": "house",
-    "name": "Nichols House",
-    "owner": "Lovely_Lovec",
+    "name": "Дом",
+    "owner": "Afk_Mashina",
     "status": "Аукцион",
-    "x": 1414.52,
-    "y": 2003.91,
-    "price": 900000000,
+    "x": 1495.69,
+    "y": 2033.21,
+    "price": 10000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25540,11 +25540,11 @@
     "server_id": 7,
     "type": "house",
     "name": "Ферма Гринча ",
-    "owner": "Grinch_Walker",
+    "owner": "Artem_Kavay",
     "status": "Аукцион",
     "x": 2541.53,
     "y": 1231.65,
-    "price": 950000000,
+    "price": 1900000000,
     "district": "Сан-Андреас"
   },
   {

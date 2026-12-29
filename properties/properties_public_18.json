@@ -7032,18 +7032,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 586,
-    "server_id": 18,
-    "type": "house",
-    "name": "consequence",
-    "owner": "Dissocial_Disorder",
-    "status": "Занято",
-    "x": -582.4019,
-    "y": 2712.93,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 587,
     "server_id": 18,
     "type": "house",
@@ -7052,18 +7040,6 @@
     "status": "Занято",
     "x": -604.3229,
     "y": 2716.72,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 588,
-    "server_id": 18,
-    "type": "house",
-    "name": "consequence",
-    "owner": "Dissocial_Disorder",
-    "status": "Занято",
-    "x": -624.9819,
-    "y": 2709.93,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -8768,6 +8744,18 @@
     "status": "Занято",
     "x": 1618.29,
     "y": 2801.71,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 731,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Tima_Mister",
+    "status": "Занято",
+    "x": 1588.46,
+    "y": 2797.61,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14844,6 +14832,42 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1239,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Luis_Scrovells",
+    "status": "Занято",
+    "x": -2383.14,
+    "y": 1244.68,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1240,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Luis_Scrovells",
+    "status": "Занято",
+    "x": -2383.14,
+    "y": 1262.97,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1241,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Luis_Scrovells",
+    "status": "Занято",
+    "x": -2383.14,
+    "y": 1281.34,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1242,
     "server_id": 18,
     "type": "house",
@@ -18180,6 +18204,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1521,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Luis_Scrovells",
+    "status": "Занято",
+    "x": 1973.35,
+    "y": -1705.14,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1522,
     "server_id": 18,
     "type": "house",
@@ -18987,7 +19023,7 @@
     "id": 1589,
     "server_id": 18,
     "type": "house",
-    "name": "Дом",
+    "name": "Tambovskaya hata",
     "owner": "Cheetos_Crunchy",
     "status": "Занято",
     "x": 1794.4,
@@ -20836,7 +20872,7 @@
     "server_id": 18,
     "type": "house",
     "name": "Panzer",
-    "owner": "Panzer_Gasparov",
+    "owner": "Matvei_Negodnic",
     "status": "Занято",
     "x": 1740.81,
     "y": 2863.31,
@@ -22140,51 +22176,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 731,
+    "id": 586,
     "server_id": 18,
     "type": "house",
-    "name": "Дом",
-    "owner": "Tima_Mister",
+    "name": "consequence",
+    "owner": "Dissocial_Disorder",
     "status": "Аукцион",
-    "x": 1588.46,
-    "y": 2797.61,
-    "price": 5000000000,
+    "x": -582.4019,
+    "y": 2712.93,
+    "price": 3000000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1239,
+    "id": 588,
     "server_id": 18,
     "type": "house",
-    "name": "Дом",
-    "owner": "Luis_Scrovells",
+    "name": "consequence",
+    "owner": "Dissocial_Disorder",
     "status": "Аукцион",
-    "x": -2383.14,
-    "y": 1244.68,
-    "price": 60000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1240,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Luis_Scrovells",
-    "status": "Аукцион",
-    "x": -2383.14,
-    "y": 1262.97,
-    "price": 60000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1241,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Luis_Scrovells",
-    "status": "Аукцион",
-    "x": -2383.14,
-    "y": 1281.34,
-    "price": 60000,
+    "x": -624.9819,
+    "y": 2709.93,
+    "price": 3000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22196,19 +22208,7 @@
     "status": "Аукцион",
     "x": 2601.05,
     "y": -1203.16,
-    "price": 2700000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1521,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Luis_Scrovells",
-    "status": "Аукцион",
-    "x": 1973.35,
-    "y": -1705.14,
-    "price": 60000,
+    "price": 2500000000,
     "district": "Сан-Андреас"
   },
   {
