@@ -4332,18 +4332,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 361,
-    "server_id": 14,
-    "type": "house",
-    "name": "<3 Sovhoz Corporation <3",
-    "owner": "Kosynoki_Rambery",
-    "status": "Занято",
-    "x": 903.398,
-    "y": -1512.91,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 362,
     "server_id": 14,
     "type": "house",
@@ -8800,7 +8788,7 @@
     "server_id": 14,
     "type": "house",
     "name": "Exclusive Dynasty",
-    "owner": "Lucas_Belov",
+    "owner": "NeedFor_Speed",
     "status": "Занято",
     "x": -2904.9,
     "y": 1178.92,
@@ -9560,6 +9548,18 @@
     "status": "Занято",
     "x": -2368.82,
     "y": 711.7169,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 797,
+    "server_id": 14,
+    "type": "house",
+    "name": "Домик",
+    "owner": "Loly_Won",
+    "status": "Занято",
+    "x": -2368.82,
+    "y": 740.5089,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18444,6 +18444,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1538,
+    "server_id": 14,
+    "type": "house",
+    "name": "ШКАФ НОМЕР 7",
+    "owner": "Tro_Pic",
+    "status": "Занято",
+    "x": 2660.08,
+    "y": 719.559,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1539,
     "server_id": 14,
     "type": "house",
@@ -20755,6 +20767,18 @@
     "owner": "Napoleone_Bonaparte",
     "status": "Занято",
     "x": 2461.29,
+    "y": 1682.87,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1732,
+    "server_id": 14,
+    "type": "house",
+    "name": "mining 4",
+    "owner": "Loly_Won",
+    "status": "Занято",
+    "x": 2471.36,
     "y": 1682.87,
     "price": 0,
     "district": "Сан-Андреас"
@@ -23664,39 +23688,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 797,
+    "id": 361,
     "server_id": 14,
     "type": "house",
-    "name": "Домик",
-    "owner": "Loly_Won",
+    "name": "<3 Sovhoz Corporation <3",
+    "owner": "Kosynoki_Rambery",
     "status": "Аукцион",
-    "x": -2368.82,
-    "y": 740.5089,
-    "price": 400000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1538,
-    "server_id": 14,
-    "type": "house",
-    "name": "Деп усллвия",
-    "owner": "Dedusha_Moroz",
-    "status": "Аукцион",
-    "x": 2660.08,
-    "y": 719.559,
-    "price": 150000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1732,
-    "server_id": 14,
-    "type": "house",
-    "name": "mining 4",
-    "owner": "Loly_Won",
-    "status": "Аукцион",
-    "x": 2471.36,
-    "y": 1682.87,
-    "price": 310000000,
+    "x": 903.398,
+    "y": -1512.91,
+    "price": 4000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24177,6 +24177,30 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 40,
+    "server_id": 14,
+    "type": "business",
+    "name": "Аренда транспорта",
+    "owner": "Jin_Tonik",
+    "status": "Аукцион",
+    "x": 1393.84,
+    "y": 400.944,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 314,
+    "server_id": 14,
+    "type": "business",
+    "name": "Body Shop",
+    "owner": "Jin_Tonik",
+    "status": "Аукцион",
+    "x": 1004.554,
+    "y": -1356.182,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -26304,18 +26328,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 40,
-    "server_id": 14,
-    "type": "business",
-    "name": "Аренда транспорта",
-    "owner": "Jin_Tonik",
-    "status": "Занято",
-    "x": 1393.84,
-    "y": 400.944,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 41,
     "server_id": 14,
     "type": "business",
@@ -27992,18 +28004,6 @@
     "status": "Занято",
     "x": 1332.48,
     "y": -1120.468,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 314,
-    "server_id": 14,
-    "type": "business",
-    "name": "Body Shop",
-    "owner": "Jin_Tonik",
-    "status": "Занято",
-    "x": 1004.554,
-    "y": -1356.182,
     "price": 0,
     "district": "Сан-Андреас"
   },

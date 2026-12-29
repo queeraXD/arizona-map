@@ -1236,18 +1236,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 103,
-    "server_id": 9,
-    "type": "house",
-    "name": "Метка, набор архитектора+деп",
-    "owner": "Takumi_Watanabe",
-    "status": "Занято",
-    "x": 1908.1,
-    "y": -2000.92,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 104,
     "server_id": 9,
     "type": "house",
@@ -4140,18 +4128,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 345,
-    "server_id": 9,
-    "type": "house",
-    "name": "Набор архитектора+деп",
-    "owner": "Takumi_Watanabe",
-    "status": "Занято",
-    "x": 1245.81,
-    "y": -902.788,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 346,
     "server_id": 9,
     "type": "house",
@@ -5340,18 +5316,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 445,
-    "server_id": 9,
-    "type": "house",
-    "name": "Набор архитектора+деп",
-    "owner": "Takumi_Watanabe",
-    "status": "Занято",
-    "x": 2439.9,
-    "y": -1010.88,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 446,
     "server_id": 9,
     "type": "house",
@@ -6420,18 +6384,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 535,
-    "server_id": 9,
-    "type": "house",
-    "name": "Набор архитектора+деп",
-    "owner": "Takumi_Watanabe",
-    "status": "Занято",
-    "x": 2018.09,
-    "y": 2722.91,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 536,
     "server_id": 9,
     "type": "house",
@@ -7148,18 +7100,6 @@
     "status": "Занято",
     "x": -1444.99,
     "y": 2653.32,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 596,
-    "server_id": 9,
-    "type": "house",
-    "name": "Набор архитектора+деп",
-    "owner": "Takumi_Watanabe",
-    "status": "Занято",
-    "x": -1459.18,
-    "y": 2653.51,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -8852,6 +8792,18 @@
     "status": "Занято",
     "x": -2881.09,
     "y": 989.736,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 738,
+    "server_id": 9,
+    "type": "house",
+    "name": "Тубабибу",
+    "owner": "Deni_Farm",
+    "status": "Занято",
+    "x": -2857.66,
+    "y": 957.028,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15028,7 +14980,7 @@
     "server_id": 9,
     "type": "house",
     "name": "Дом Лизочки",
-    "owner": "Zhena_Barhata",
+    "owner": "Avenue_Montaigne",
     "status": "Занято",
     "x": -2793.14,
     "y": 21.3815,
@@ -23916,15 +23868,63 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 738,
+    "id": 103,
     "server_id": 9,
     "type": "house",
-    "name": "АШ АШ",
-    "owner": "Ash_Ash",
+    "name": "Метка, набор архитектора+деп",
+    "owner": "Takumi_Watanabe",
     "status": "Аукцион",
-    "x": -2857.66,
-    "y": 957.028,
-    "price": 2500000000,
+    "x": 1908.1,
+    "y": -2000.92,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 345,
+    "server_id": 9,
+    "type": "house",
+    "name": "Набор архитектора+деп",
+    "owner": "Takumi_Watanabe",
+    "status": "Аукцион",
+    "x": 1245.81,
+    "y": -902.788,
+    "price": 3800000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 445,
+    "server_id": 9,
+    "type": "house",
+    "name": "Набор архитектора+деп",
+    "owner": "Takumi_Watanabe",
+    "status": "Аукцион",
+    "x": 2439.9,
+    "y": -1010.88,
+    "price": 3800000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 535,
+    "server_id": 9,
+    "type": "house",
+    "name": "Набор архитектора+деп",
+    "owner": "Takumi_Watanabe",
+    "status": "Аукцион",
+    "x": 2018.09,
+    "y": 2722.91,
+    "price": 3800000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 596,
+    "server_id": 9,
+    "type": "house",
+    "name": "Набор архитектора+деп",
+    "owner": "Takumi_Watanabe",
+    "status": "Аукцион",
+    "x": -1459.18,
+    "y": 2653.51,
+    "price": 3800000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24408,6 +24408,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 60,
+    "server_id": 9,
+    "type": "business",
+    "name": "АЗС/Магазин механики",
+    "owner": "Candy_Flip",
+    "status": "Аукцион",
+    "x": 1599.11,
+    "y": 2221.85,
+    "price": 900000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 292,
     "server_id": 9,
     "type": "business",
@@ -24417,18 +24429,6 @@
     "x": -243.623,
     "y": -1364.43,
     "price": 10000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 300,
-    "server_id": 9,
-    "type": "business",
-    "name": "Отель",
-    "owner": "Filip_Alvarez",
-    "status": "Аукцион",
-    "x": 1858.639,
-    "y": 2159.243,
-    "price": 700000,
     "district": "Сан-Андреас"
   },
   {
@@ -25760,18 +25760,6 @@
     "status": "Занято",
     "x": 2187.71,
     "y": 2469.57,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 60,
-    "server_id": 9,
-    "type": "business",
-    "name": "АЗС/Магазин механики",
-    "owner": "Candy_Flip",
-    "status": "Занято",
-    "x": 1599.11,
-    "y": 2221.85,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -27128,6 +27116,18 @@
     "status": "Занято",
     "x": 2097.389,
     "y": 2170.27,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 300,
+    "server_id": 9,
+    "type": "business",
+    "name": "Отель",
+    "owner": "Filip_Alvarez",
+    "status": "Занято",
+    "x": 1858.639,
+    "y": 2159.243,
     "price": 0,
     "district": "Сан-Андреас"
   },

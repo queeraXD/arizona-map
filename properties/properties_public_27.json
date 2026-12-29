@@ -6372,18 +6372,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 531,
-    "server_id": 27,
-    "type": "house",
-    "name": "*Дом*Богатый Армян",
-    "owner": "Art_Monte",
-    "status": "Занято",
-    "x": 1929.81,
-    "y": 2774.34,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 532,
     "server_id": 27,
     "type": "house",
@@ -8436,6 +8424,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 703,
+    "server_id": 27,
+    "type": "house",
+    "name": "Тетсуя Емпаир",
+    "owner": "Art_Monte",
+    "status": "Занято",
+    "x": 1503.29,
+    "y": 2567.72,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 704,
     "server_id": 27,
     "type": "house",
@@ -9376,7 +9376,7 @@
     "server_id": 27,
     "type": "house",
     "name": "Хата Пинчера",
-    "owner": "Parmon_Wayne",
+    "owner": "Leon_Rock",
     "status": "Занято",
     "x": -2541.25,
     "y": 785.179,
@@ -10508,18 +10508,6 @@
     "status": "Занято",
     "x": -2791.9,
     "y": -134.468,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 877,
-    "server_id": 27,
-    "type": "house",
-    "name": "@bratheribraga",
-    "owner": "Ibragim_Legenda",
-    "status": "Занято",
-    "x": -197.4149,
-    "y": 2529.87,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23319,7 +23307,7 @@
     "id": 1944,
     "server_id": 27,
     "type": "house",
-    "name": "Тетсуя Емпаир",
+    "name": "My way",
     "owner": "Adam_Change",
     "status": "Занято",
     "x": 2608.42,
@@ -24456,15 +24444,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 703,
+    "id": 531,
     "server_id": 27,
     "type": "house",
-    "name": "Тетсуя Емпаир",
-    "owner": "Государство",
+    "name": "*Дом*Богатый Армян",
+    "owner": "Art_Monte",
     "status": "Аукцион",
-    "x": 1503.29,
-    "y": 2567.72,
-    "price": 10000000,
+    "x": 1929.81,
+    "y": 2774.34,
+    "price": 3000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 877,
+    "server_id": 27,
+    "type": "house",
+    "name": "@bratheribraga",
+    "owner": "Ibragim_Legenda",
+    "status": "Аукцион",
+    "x": -197.4149,
+    "y": 2529.87,
+    "price": 800000000,
     "district": "Сан-Андреас"
   },
   {

@@ -1848,18 +1848,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 154,
-    "server_id": 17,
-    "type": "house",
-    "name": "топовая хата в шкафу приз",
-    "owner": "Blat_Komitet",
-    "status": "Занято",
-    "x": 1051.14,
-    "y": -1058.51,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 155,
     "server_id": 17,
     "type": "house",
@@ -2532,18 +2520,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 211,
-    "server_id": 17,
-    "type": "house",
-    "name": "Блат Хата на ВВ",
-    "owner": "Blat_Komitet",
-    "status": "Занято",
-    "x": 1034.62,
-    "y": -812.7239,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 212,
     "server_id": 17,
     "type": "house",
@@ -2636,18 +2612,6 @@
     "status": "Занято",
     "x": 785.828,
     "y": -828.3469,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 220,
-    "server_id": 17,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Matthew_McDuck",
-    "status": "Занято",
-    "x": 808.908,
-    "y": -759.291,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -8580,6 +8544,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 715,
+    "server_id": 17,
+    "type": "house",
+    "name": "Priz_Rak",
+    "owner": "Priz_Rak",
+    "status": "Занято",
+    "x": 1580.14,
+    "y": 2708.88,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 716,
     "server_id": 17,
     "type": "house",
@@ -10140,18 +10116,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 846,
-    "server_id": 17,
-    "type": "house",
-    "name": "Monopoly",
-    "owner": "Zahar_Shadow",
-    "status": "Занято",
-    "x": -2191.59,
-    "y": 1080.32,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 847,
     "server_id": 17,
     "type": "house",
@@ -10532,18 +10496,6 @@
     "status": "Занято",
     "x": -192.645,
     "y": 2552.0,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 879,
-    "server_id": 17,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Luminisent_London",
-    "status": "Занято",
-    "x": -186.8869,
-    "y": 2539.08,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14756,18 +14708,6 @@
     "status": "Занято",
     "x": -2622.38,
     "y": 71.8078,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1231,
-    "server_id": 17,
-    "type": "house",
-    "name": "Home)",
-    "owner": "Max_Pavlovv",
-    "status": "Занято",
-    "x": -2621.04,
-    "y": 96.805,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22464,15 +22404,75 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 715,
+    "id": 154,
     "server_id": 17,
     "type": "house",
-    "name": "Priz_Rak",
-    "owner": "Priz_Rak",
+    "name": "топовая хата в шкафу приз",
+    "owner": "Blat_Komitet",
     "status": "Аукцион",
-    "x": 1580.14,
-    "y": 2708.88,
-    "price": 250000000,
+    "x": 1051.14,
+    "y": -1058.51,
+    "price": 2200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 211,
+    "server_id": 17,
+    "type": "house",
+    "name": "Блат Хата на ВВ",
+    "owner": "Blat_Komitet",
+    "status": "Аукцион",
+    "x": 1034.62,
+    "y": -812.7239,
+    "price": 2222222222,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 220,
+    "server_id": 17,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Matthew_McDuck",
+    "status": "Аукцион",
+    "x": 808.908,
+    "y": -759.291,
+    "price": 1600000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 846,
+    "server_id": 17,
+    "type": "house",
+    "name": "Monopoly",
+    "owner": "Zahar_Shadow",
+    "status": "Аукцион",
+    "x": -2191.59,
+    "y": 1080.32,
+    "price": 200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 879,
+    "server_id": 17,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Luminisent_London",
+    "status": "Аукцион",
+    "x": -186.8869,
+    "y": 2539.08,
+    "price": 1000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1231,
+    "server_id": 17,
+    "type": "house",
+    "name": "Home)",
+    "owner": "Max_Pavlovv",
+    "status": "Аукцион",
+    "x": -2621.04,
+    "y": 96.805,
+    "price": 400000000,
     "district": "Сан-Андреас"
   },
   {
