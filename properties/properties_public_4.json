@@ -2259,7 +2259,7 @@
     "id": 188,
     "server_id": 4,
     "type": "house",
-    "name": "Demo House",
+    "name": "HOME CRANBERRY",
     "owner": "Ronny_Cranberry",
     "status": "Занято",
     "x": 769.1149,
@@ -3116,18 +3116,6 @@
     "status": "Занято",
     "x": 2089.57,
     "y": -995.971,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 260,
-    "server_id": 4,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Doctor_Infernales",
-    "status": "Занято",
-    "x": 2374.05,
-    "y": 42.1341,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -4528,7 +4516,7 @@
     "server_id": 4,
     "type": "house",
     "name": "Продается Дом",
-    "owner": "Doctor_Infernales",
+    "owner": "Egor_Romanow",
     "status": "Занято",
     "x": 2258.04,
     "y": 167.8099,
@@ -4728,18 +4716,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 394,
-    "server_id": 4,
-    "type": "house",
-    "name": "Продается Дом",
-    "owner": "Doctor_Infernales",
-    "status": "Занято",
-    "x": 2197.81,
-    "y": -60.608,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 395,
     "server_id": 4,
     "type": "house",
@@ -4780,7 +4756,7 @@
     "server_id": 4,
     "type": "house",
     "name": "Продается Дом",
-    "owner": "Doctor_Infernales",
+    "owner": "Francesko_Delacruz",
     "status": "Занято",
     "x": 2367.38,
     "y": -48.8526,
@@ -4816,7 +4792,7 @@
     "server_id": 4,
     "type": "house",
     "name": "Продается Дом",
-    "owner": "Doctor_Infernales",
+    "owner": "Aoki_Finesse",
     "status": "Занято",
     "x": 2438.82,
     "y": -54.6911,
@@ -6128,6 +6104,18 @@
     "status": "Занято",
     "x": 1320.17,
     "y": 1976.19,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 511,
+    "server_id": 4,
+    "type": "house",
+    "name": "Happy new 2027 №2",
+    "owner": "Dilan_Klibold",
+    "status": "Занято",
+    "x": 1684.51,
+    "y": 2046.51,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11136,6 +11124,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 930,
+    "server_id": 4,
+    "type": "house",
+    "name": "autohotkey fam",
+    "owner": "Sad_Kawaii",
+    "status": "Занято",
+    "x": -2358.66,
+    "y": 797.265,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 931,
     "server_id": 4,
     "type": "house",
@@ -11816,6 +11816,18 @@
     "status": "Занято",
     "x": -2066.51,
     "y": 820.0059,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 988,
+    "server_id": 4,
+    "type": "house",
+    "name": "No sell",
+    "owner": "Vladosio_Perdosio",
+    "status": "Занято",
+    "x": -2048.14,
+    "y": 820.2219,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -16208,18 +16220,6 @@
     "status": "Занято",
     "x": 2446.63,
     "y": 18.8505,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1357,
-    "server_id": 4,
-    "type": "house",
-    "name": "Продаю",
-    "owner": "Doctor_Infernales",
-    "status": "Занято",
-    "x": 2398.35,
-    "y": 111.763,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25188,39 +25188,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 511,
+    "id": 260,
     "server_id": 4,
     "type": "house",
-    "name": "Ghost House",
-    "owner": "dexey",
+    "name": "Дом",
+    "owner": "Doctor_Infernales",
     "status": "Аукцион",
-    "x": 1684.51,
-    "y": 2046.51,
-    "price": 300000000,
+    "x": 2374.05,
+    "y": 42.1341,
+    "price": 3800000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 930,
+    "id": 394,
     "server_id": 4,
     "type": "house",
-    "name": "autohotkey fam",
-    "owner": "Sad_Kawaii",
+    "name": "Продается Дом",
+    "owner": "Doctor_Infernales",
     "status": "Аукцион",
-    "x": -2358.66,
-    "y": 797.265,
-    "price": 200000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 988,
-    "server_id": 4,
-    "type": "house",
-    "name": "No sell",
-    "owner": "Vladosio_Perdosio",
-    "status": "Аукцион",
-    "x": -2048.14,
-    "y": 820.2219,
-    "price": 300213123,
+    "x": 2197.81,
+    "y": -60.608,
+    "price": 5300000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25248,15 +25236,27 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1357,
+    "server_id": 4,
+    "type": "house",
+    "name": "Продаю",
+    "owner": "Doctor_Infernales",
+    "status": "Аукцион",
+    "x": 2398.35,
+    "y": 111.763,
+    "price": 4000000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1619,
     "server_id": 4,
     "type": "house",
-    "name": "Оч выгодный дом",
-    "owner": "Kazakh_Khan",
+    "name": "Дом с подвалом ",
+    "owner": "Skuff_Gryaznulkin",
     "status": "Аукцион",
     "x": 2807.98,
     "y": -1354.0,
-    "price": 250000000,
+    "price": 350000000,
     "district": "Сан-Андреас"
   },
   {

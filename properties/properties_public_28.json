@@ -6624,6 +6624,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 552,
+    "server_id": 28,
+    "type": "house",
+    "name": "House of Mirrors",
+    "owner": "Shadan_Prince",
+    "status": "Занято",
+    "x": -262.811,
+    "y": 966.9879,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 553,
     "server_id": 28,
     "type": "house",
@@ -14236,7 +14248,7 @@
     "server_id": 28,
     "type": "house",
     "name": "Why?",
-    "owner": "Rampage_Deffense",
+    "owner": "Hud_Txd",
     "status": "Занято",
     "x": -2789.17,
     "y": -52.6333,
@@ -14336,18 +14348,6 @@
     "status": "Занято",
     "x": -2792.84,
     "y": 85.0083,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1197,
-    "server_id": 28,
-    "type": "house",
-    "name": "poksqd",
-    "owner": "Green_Love",
-    "status": "Занято",
-    "x": -2791.59,
-    "y": 92.1184,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -17436,18 +17436,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1456,
-    "server_id": 28,
-    "type": "house",
-    "name": "Xata Bomzha v2.0",
-    "owner": "Artem_Dekkx",
-    "status": "Занято",
-    "x": 927.994,
-    "y": 2414.26,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1457,
     "server_id": 28,
     "type": "house",
@@ -18352,7 +18340,7 @@
     "server_id": 28,
     "type": "house",
     "name": "Дом",
-    "owner": "Asumi_Arasaka",
+    "owner": "Sung_Zeng",
     "status": "Занято",
     "x": 739.0449,
     "y": -1428.77,
@@ -22356,15 +22344,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 552,
+    "id": 1197,
     "server_id": 28,
     "type": "house",
-    "name": "House of Mirrors",
-    "owner": "Shadan_Prince",
+    "name": "poksqd",
+    "owner": "Green_Love",
     "status": "Аукцион",
-    "x": -262.811,
-    "y": 966.9879,
-    "price": 100000000,
+    "x": -2791.59,
+    "y": 92.1184,
+    "price": 150000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22372,10 +22360,22 @@
     "server_id": 28,
     "type": "house",
     "name": "Royce 1",
-    "owner": "Pachal_Page",
+    "owner": "Tokio_Ariz",
     "status": "Аукцион",
     "x": 1618.71,
     "y": 2610.03,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1456,
+    "server_id": 28,
+    "type": "house",
+    "name": "Xata Bomzha v2.0",
+    "owner": "Artem_Dekkx",
+    "status": "Аукцион",
+    "x": 927.994,
+    "y": 2414.26,
     "price": 100000000,
     "district": "Сан-Андреас"
   },
