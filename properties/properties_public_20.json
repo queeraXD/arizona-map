@@ -3172,7 +3172,7 @@
     "server_id": 20,
     "type": "house",
     "name": "dispater smt.",
-    "owner": "NeDon_Dispater",
+    "owner": "Era_Dispater",
     "status": "Занято",
     "x": 2334.74,
     "y": -1203.82,
@@ -9276,18 +9276,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 773,
-    "server_id": 20,
-    "type": "house",
-    "name": "Домик Алекса",
-    "owner": "Secret_Player",
-    "status": "Занято",
-    "x": -2622.52,
-    "y": 782.702,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 774,
     "server_id": 20,
     "type": "house",
@@ -14268,18 +14256,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1189,
-    "server_id": 20,
-    "type": "house",
-    "name": "Дом 1189",
-    "owner": "Sportik_Unholly",
-    "status": "Занято",
-    "x": -2791.85,
-    "y": -41.8134,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1190,
     "server_id": 20,
     "type": "house",
@@ -16828,7 +16804,7 @@
     "server_id": 20,
     "type": "house",
     "name": "[R]each[U]ltimate[S]uccess",
-    "owner": "NeDon_Dispater",
+    "owner": "Era_Dispater",
     "status": "Занято",
     "x": 1105.59,
     "y": -1569.98,
@@ -19452,18 +19428,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1621,
-    "server_id": 20,
-    "type": "house",
-    "name": "Деп условия",
-    "owner": "Sportik_Unholly",
-    "status": "Занято",
-    "x": 2003.69,
-    "y": 2168.19,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1622,
     "server_id": 20,
     "type": "house",
@@ -19472,18 +19436,6 @@
     "status": "Занято",
     "x": 2003.68,
     "y": 2163.72,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1623,
-    "server_id": 20,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Sportik_Unholly",
-    "status": "Занято",
-    "x": 2003.68,
-    "y": 2159.28,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19507,18 +19459,6 @@
     "owner": "Derek_Darkness",
     "status": "Занято",
     "x": 2022.86,
-    "y": 2132.91,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1626,
-    "server_id": 20,
-    "type": "house",
-    "name": "152",
-    "owner": "Sportik_Unholly",
-    "status": "Занято",
-    "x": 2017.69,
     "y": 2132.91,
     "price": 0,
     "district": "Сан-Андреас"
@@ -22356,6 +22296,66 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 773,
+    "server_id": 20,
+    "type": "house",
+    "name": "Домик Алекса",
+    "owner": "Secret_Player",
+    "status": "Аукцион",
+    "x": -2622.52,
+    "y": 782.702,
+    "price": 600000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1189,
+    "server_id": 20,
+    "type": "house",
+    "name": "Дом 1189",
+    "owner": "Sportik_Unholly",
+    "status": "Аукцион",
+    "x": -2791.85,
+    "y": -41.8134,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1621,
+    "server_id": 20,
+    "type": "house",
+    "name": "Деп условия",
+    "owner": "Sportik_Unholly",
+    "status": "Аукцион",
+    "x": 2003.69,
+    "y": 2168.19,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1623,
+    "server_id": 20,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Sportik_Unholly",
+    "status": "Аукцион",
+    "x": 2003.68,
+    "y": 2159.28,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1626,
+    "server_id": 20,
+    "type": "house",
+    "name": "152",
+    "owner": "Sportik_Unholly",
+    "status": "Аукцион",
+    "x": 2017.69,
+    "y": 2132.91,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1864,
     "server_id": 20,
     "type": "house",
@@ -22833,18 +22833,6 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 182,
-    "server_id": 20,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Avgust_Laim",
-    "status": "Аукцион",
-    "x": 1104.78,
-    "y": 1380.93,
-    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25664,6 +25652,18 @@
     "status": "Занято",
     "x": 2029.71,
     "y": 986.64,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 182,
+    "server_id": 20,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Avgust_Laim",
+    "status": "Занято",
+    "x": 1104.78,
+    "y": 1380.93,
     "price": 0,
     "district": "Сан-Андреас"
   },

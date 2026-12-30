@@ -3972,6 +3972,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 331,
+    "server_id": 21,
+    "type": "house",
+    "name": "MorganHome",
+    "owner": "Artyr_Morgan",
+    "status": "Занято",
+    "x": 751.999,
+    "y": 375.2529,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 332,
     "server_id": 21,
     "type": "house",
@@ -7880,6 +7892,18 @@
     "status": "Занято",
     "x": 1029.68,
     "y": 1876.28,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 660,
+    "server_id": 21,
+    "type": "house",
+    "name": "Queensight",
+    "owner": "Vadim_Freedom",
+    "status": "Занято",
+    "x": 1030.21,
+    "y": 1848.1,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12792,6 +12816,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1071,
+    "server_id": 21,
+    "type": "house",
+    "name": "стендоф 2",
+    "owner": "After_Hours",
+    "status": "Занято",
+    "x": -2905.1,
+    "y": 1154.62,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1072,
     "server_id": 21,
     "type": "house",
@@ -15924,18 +15960,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1333,
-    "server_id": 21,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Dante_Amashi",
-    "status": "Занято",
-    "x": 1550.54,
-    "y": 2846.08,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1334,
     "server_id": 21,
     "type": "house",
@@ -17312,30 +17336,6 @@
     "status": "Занято",
     "x": 927.994,
     "y": 2414.26,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1449,
-    "server_id": 21,
-    "type": "house",
-    "name": "logica",
-    "owner": "Dante_Amashi",
-    "status": "Занято",
-    "x": 981.5859,
-    "y": 2414.26,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1450,
-    "server_id": 21,
-    "type": "house",
-    "name": "logica",
-    "owner": "Dante_Amashi",
-    "status": "Занято",
-    "x": 985.283,
-    "y": 2367.75,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21864,18 +21864,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 331,
-    "server_id": 21,
-    "type": "house",
-    "name": "MorganHome",
-    "owner": "Artyr_Morgan",
-    "status": "Аукцион",
-    "x": 751.999,
-    "y": 375.2529,
-    "price": 450123123,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 471,
     "server_id": 21,
     "type": "house",
@@ -21900,27 +21888,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 660,
+    "id": 1333,
     "server_id": 21,
     "type": "house",
-    "name": "Queensight",
-    "owner": "Vadim_Freedom",
+    "name": "Дом",
+    "owner": "Dante_Amashi",
     "status": "Аукцион",
-    "x": 1030.21,
-    "y": 1848.1,
-    "price": 150000000,
+    "x": 1550.54,
+    "y": 2846.08,
+    "price": 200000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1071,
+    "id": 1449,
     "server_id": 21,
     "type": "house",
-    "name": "стендоф 2",
-    "owner": "Государство",
+    "name": "logica",
+    "owner": "Dante_Amashi",
     "status": "Аукцион",
-    "x": -2905.1,
-    "y": 1154.62,
-    "price": 10000000,
+    "x": 981.5859,
+    "y": 2414.26,
+    "price": 200123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1450,
+    "server_id": 21,
+    "type": "house",
+    "name": "logica",
+    "owner": "Dante_Amashi",
+    "status": "Аукцион",
+    "x": 985.283,
+    "y": 2367.75,
+    "price": 200123123,
     "district": "Сан-Андреас"
   },
   {

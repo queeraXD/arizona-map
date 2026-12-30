@@ -2524,7 +2524,7 @@
     "server_id": 27,
     "type": "house",
     "name": "[$] SWAGA [$]",
-    "owner": "Sky_WhyWalker",
+    "owner": "Sky_Rim",
     "status": "Занято",
     "x": 1112.41,
     "y": -742.067,
@@ -21232,7 +21232,7 @@
     "server_id": 27,
     "type": "house",
     "name": "Дом",
-    "owner": "Willy_Farmilo",
+    "owner": "Malochy_Zubik",
     "status": "Занято",
     "x": -269.4779,
     "y": 894.2839,
@@ -22700,6 +22700,18 @@
     "status": "Занято",
     "x": -2621.04,
     "y": 96.7873,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1892,
+    "server_id": 27,
+    "type": "house",
+    "name": "треп хата #2",
+    "owner": "Sanya_Treppa",
+    "status": "Занято",
+    "x": -2620.66,
+    "y": 103.3899,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24456,18 +24468,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1892,
-    "server_id": 27,
-    "type": "house",
-    "name": "треп хата #2",
-    "owner": "Sanya_Treppa",
-    "status": "Аукцион",
-    "x": -2620.66,
-    "y": 103.3899,
-    "price": 400000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 2039,
     "server_id": 27,
     "type": "house",
@@ -24945,30 +24945,6 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 11,
-    "server_id": 27,
-    "type": "business",
-    "name": "Магазин 24/7",
-    "owner": "Den_Paul",
-    "status": "Аукцион",
-    "x": 171.86,
-    "y": -200.879,
-    "price": 1400000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 43,
-    "server_id": 27,
-    "type": "business",
-    "name": "Магазин 24/7",
-    "owner": "Look_Moriarty",
-    "status": "Аукцион",
-    "x": 2273.62,
-    "y": 82.047,
-    "price": 650000,
     "district": "Сан-Андреас"
   },
   {
@@ -25452,6 +25428,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 11,
+    "server_id": 27,
+    "type": "business",
+    "name": "Магазин 24/7",
+    "owner": "Den_Paul",
+    "status": "Занято",
+    "x": 171.86,
+    "y": -200.879,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 16,
     "server_id": 27,
     "type": "business",
@@ -25472,6 +25460,18 @@
     "status": "Занято",
     "x": -2165.77,
     "y": -2416.71,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 43,
+    "server_id": 27,
+    "type": "business",
+    "name": "Магазин 24/7",
+    "owner": "Look_Moriarty",
+    "status": "Занято",
+    "x": 2273.62,
+    "y": 82.047,
     "price": 0,
     "district": "Сан-Андреас"
   },
