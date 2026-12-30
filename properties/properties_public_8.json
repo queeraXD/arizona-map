@@ -5784,18 +5784,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 482,
-    "server_id": 8,
-    "type": "house",
-    "name": "деп усл+два подвала+терра",
-    "owner": "Cupsize_MinusPlus",
-    "status": "Занято",
-    "x": 2206.36,
-    "y": 691.505,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 483,
     "server_id": 8,
     "type": "house",
@@ -6723,7 +6711,7 @@
     "id": 560,
     "server_id": 8,
     "type": "house",
-    "name": "Берлога Legenda_Night",
+    "name": "Дом",
     "owner": "Genri_Ganzales",
     "status": "Занято",
     "x": 222.9839,
@@ -8464,7 +8452,7 @@
     "server_id": 8,
     "type": "house",
     "name": "черти",
-    "owner": "Duxa",
+    "owner": "Dominik_Mercer",
     "status": "Занято",
     "x": 1554.44,
     "y": 2610.42,
@@ -18804,6 +18792,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1570,
+    "server_id": 8,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Flomaster_Kpacniy",
+    "status": "Занято",
+    "x": 662.4379,
+    "y": -1440.36,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1571,
     "server_id": 8,
     "type": "house",
@@ -20496,18 +20496,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1712,
-    "server_id": 8,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Bryan_France",
-    "status": "Занято",
-    "x": 1112.2,
-    "y": -1575.21,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1713,
     "server_id": 8,
     "type": "house",
@@ -21840,6 +21828,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1824,
+    "server_id": 8,
+    "type": "house",
+    "name": "Лвшечька",
+    "owner": "Sanctum_Projection",
+    "status": "Занято",
+    "x": 1542.39,
+    "y": 2003.91,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1825,
     "server_id": 8,
     "type": "house",
@@ -21884,18 +21884,6 @@
     "status": "Занято",
     "x": 1503.25,
     "y": 2027.07,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1829,
-    "server_id": 8,
-    "type": "house",
-    "name": "Hetman House",
-    "owner": "Danil_Ozzy",
-    "status": "Занято",
-    "x": 1453.73,
-    "y": 2026.78,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23952,18 +23940,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 2001,
-    "server_id": 8,
-    "type": "house",
-    "name": "Дом мечты",
-    "owner": "Psycho_Pahanov",
-    "status": "Занято",
-    "x": 2517.04,
-    "y": 1674.2,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 2002,
     "server_id": 8,
     "type": "house",
@@ -25740,15 +25716,27 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 482,
+    "server_id": 8,
+    "type": "house",
+    "name": "деп усл+два подвала+терра",
+    "owner": "Cupsize_MinusPlus",
+    "status": "Аукцион",
+    "x": 2206.36,
+    "y": 691.505,
+    "price": 300123213,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1461,
     "server_id": 8,
     "type": "house",
     "name": "Бомжатник",
-    "owner": "Sanctum_Projection",
+    "owner": "Danil_Ozzy",
     "status": "Аукцион",
     "x": 2487.78,
     "y": -1134.97,
-    "price": 250123123,
+    "price": 400123123,
     "district": "Сан-Андреас"
   },
   {
@@ -25764,27 +25752,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1570,
+    "id": 1712,
     "server_id": 8,
     "type": "house",
     "name": "Дом",
-    "owner": "Flomaster_Kpacniy",
+    "owner": "Bryan_France",
     "status": "Аукцион",
-    "x": 662.4379,
-    "y": -1440.36,
-    "price": 1500000000,
+    "x": 1112.2,
+    "y": -1575.21,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1824,
+    "id": 1829,
     "server_id": 8,
     "type": "house",
-    "name": "Лвшечька",
-    "owner": "Sanctum_Projection",
+    "name": "Hetman House",
+    "owner": "Danil_Ozzy",
     "status": "Аукцион",
-    "x": 1542.39,
-    "y": 2003.91,
-    "price": 250123123,
+    "x": 1453.73,
+    "y": 2026.78,
+    "price": 200123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 2001,
+    "server_id": 8,
+    "type": "house",
+    "name": "Дом мечты",
+    "owner": "Psycho_Pahanov",
+    "status": "Аукцион",
+    "x": 2517.04,
+    "y": 1674.2,
+    "price": 200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -26265,18 +26265,6 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 194,
-    "server_id": 8,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Mark_Golovanskiy",
-    "status": "Аукцион",
-    "x": -2022.61,
-    "y": 459.31,
-    "price": 8700000000,
     "district": "Сан-Андреас"
   },
   {
@@ -29128,7 +29116,7 @@
     "server_id": 8,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Tito_Virus",
+    "owner": "Franclin_Night",
     "status": "Занято",
     "x": 2351.41,
     "y": 2405.59,
@@ -29176,7 +29164,7 @@
     "server_id": 8,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Tito_Virus",
+    "owner": "Franclin_Night",
     "status": "Занято",
     "x": -88.37,
     "y": 101.05,
@@ -29240,6 +29228,18 @@
     "status": "Занято",
     "x": 2405.02,
     "y": -1933.97,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 194,
+    "server_id": 8,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Mark_Golovanskiy",
+    "status": "Занято",
+    "x": -2022.61,
+    "y": 459.31,
     "price": 0,
     "district": "Сан-Андреас"
   },

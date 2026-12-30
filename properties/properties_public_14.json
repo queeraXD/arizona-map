@@ -2607,7 +2607,7 @@
     "id": 217,
     "server_id": 14,
     "type": "house",
-    "name": "8 lvl + battle pass",
+    "name": "8 lvl + weapon",
     "owner": "Pavel_Kitano",
     "status": "Занято",
     "x": 827.8829,
@@ -11352,18 +11352,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 946,
-    "server_id": 14,
-    "type": "house",
-    "name": "mining 2",
-    "owner": "Eddard_Stark",
-    "status": "Занято",
-    "x": -2282.42,
-    "y": 999.619,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 947,
     "server_id": 14,
     "type": "house",
@@ -15084,18 +15072,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1257,
-    "server_id": 14,
-    "type": "house",
-    "name": "шкаф номер 7",
-    "owner": "Kalin_Lakalutik",
-    "status": "Занято",
-    "x": -2511.77,
-    "y": 987.8189,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1258,
     "server_id": 14,
     "type": "house",
@@ -17152,7 +17128,7 @@
     "server_id": 14,
     "type": "house",
     "name": "ферма",
-    "owner": "Long_Hair",
+    "owner": "Podpal_Dryn",
     "status": "Занято",
     "x": 885.424,
     "y": 2346.05,
@@ -17811,7 +17787,7 @@
     "id": 1484,
     "server_id": 14,
     "type": "house",
-    "name": "10 lvl + weapon hlam for selll",
+    "name": "10 lvl + storage for sell",
     "owner": "Pavel_Kitano",
     "status": "Занято",
     "x": 874.7529,
@@ -18452,6 +18428,18 @@
     "status": "Занято",
     "x": 2666.46,
     "y": 742.544,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1538,
+    "server_id": 14,
+    "type": "house",
+    "name": "ШКАФ НОМЕР 7",
+    "owner": "Tro_Pic",
+    "status": "Занято",
+    "x": 2660.08,
+    "y": 719.559,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23688,15 +23676,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1538,
+    "id": 946,
     "server_id": 14,
     "type": "house",
-    "name": "ШКАФ НОМЕР 7",
-    "owner": "Tro_Pic",
+    "name": "mining 2",
+    "owner": "Eddard_Stark",
     "status": "Аукцион",
-    "x": 2660.08,
-    "y": 719.559,
-    "price": 400123000,
+    "x": -2282.42,
+    "y": 999.619,
+    "price": 300000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1257,
+    "server_id": 14,
+    "type": "house",
+    "name": "шкаф номер 7",
+    "owner": "Kalin_Lakalutik",
+    "status": "Аукцион",
+    "x": -2511.77,
+    "y": 987.8189,
+    "price": 650000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24177,6 +24177,18 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 314,
+    "server_id": 14,
+    "type": "business",
+    "name": "Body Shop",
+    "owner": "Jin_Tonik",
+    "status": "Аукцион",
+    "x": 1004.554,
+    "y": -1356.182,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -26308,7 +26320,7 @@
     "server_id": 14,
     "type": "business",
     "name": "Аренда транспорта",
-    "owner": "Jin_Tonik",
+    "owner": "Michael_Olise",
     "status": "Занято",
     "x": 1393.84,
     "y": 400.944,
@@ -27992,18 +28004,6 @@
     "status": "Занято",
     "x": 1332.48,
     "y": -1120.468,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 314,
-    "server_id": 14,
-    "type": "business",
-    "name": "Body Shop",
-    "owner": "Jin_Tonik",
-    "status": "Занято",
-    "x": 1004.554,
-    "y": -1356.182,
     "price": 0,
     "district": "Сан-Андреас"
   },

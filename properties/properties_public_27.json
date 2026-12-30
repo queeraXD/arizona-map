@@ -4575,7 +4575,7 @@
     "id": 381,
     "server_id": 27,
     "type": "house",
-    "name": "Monopoly Extaz",
+    "name": "Antimonopoly Extaz",
     "owner": "Ahmed_Extaz",
     "status": "Занято",
     "x": 2324.6,
@@ -4652,18 +4652,6 @@
     "status": "Занято",
     "x": 2363.25,
     "y": 142.009,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 388,
-    "server_id": 27,
-    "type": "house",
-    "name": "poksqd",
-    "owner": "Iflexick_Doc",
-    "status": "Занято",
-    "x": 2363.33,
-    "y": 116.068,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6368,18 +6356,6 @@
     "status": "Занято",
     "x": 1967.26,
     "y": 2766.48,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 531,
-    "server_id": 27,
-    "type": "house",
-    "name": "*Дом*Богатый Армян",
-    "owner": "Art_Monte",
-    "status": "Занято",
-    "x": 1929.81,
-    "y": 2774.34,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -8136,18 +8112,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 678,
-    "server_id": 27,
-    "type": "house",
-    "name": "@bratheribraga",
-    "owner": "Ibragim_Legenda",
-    "status": "Занято",
-    "x": 956.921,
-    "y": 2270.92,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 679,
     "server_id": 27,
     "type": "house",
@@ -8432,18 +8396,6 @@
     "status": "Занято",
     "x": 1454.23,
     "y": 2525.59,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 703,
-    "server_id": 27,
-    "type": "house",
-    "name": "Тетсуя Емпаир",
-    "owner": "Art_Monte",
-    "status": "Занято",
-    "x": 1503.29,
-    "y": 2567.72,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10467,7 +10419,7 @@
     "id": 872,
     "server_id": 27,
     "type": "house",
-    "name": "sosynochki squad",
+    "name": "крипто ферма",
     "owner": "Sashka_Kawasaki",
     "status": "Занято",
     "x": -298.635,
@@ -10520,18 +10472,6 @@
     "status": "Занято",
     "x": -2791.9,
     "y": -134.468,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 877,
-    "server_id": 27,
-    "type": "house",
-    "name": "@bratheribraga",
-    "owner": "Ibragim_Legenda",
-    "status": "Занято",
-    "x": -197.4149,
-    "y": 2529.87,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -16004,18 +15944,6 @@
     "status": "Занято",
     "x": 1550.54,
     "y": 2846.08,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1334,
-    "server_id": 27,
-    "type": "house",
-    "name": "AFK",
-    "owner": "Art_Monte",
-    "status": "Занято",
-    "x": 1575.88,
-    "y": 2844.16,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24465,6 +24393,78 @@
     "x": 7.3323,
     "y": 1012.12,
     "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 388,
+    "server_id": 27,
+    "type": "house",
+    "name": "poksqd",
+    "owner": "Iflexick_Doc",
+    "status": "Аукцион",
+    "x": 2363.33,
+    "y": 116.068,
+    "price": 3500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 531,
+    "server_id": 27,
+    "type": "house",
+    "name": "*Дом*Богатый Армян",
+    "owner": "Art_Monte",
+    "status": "Аукцион",
+    "x": 1929.81,
+    "y": 2774.34,
+    "price": 2500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 678,
+    "server_id": 27,
+    "type": "house",
+    "name": "@bratheribraga",
+    "owner": "Ibragim_Legenda",
+    "status": "Аукцион",
+    "x": 956.921,
+    "y": 2270.92,
+    "price": 850000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 703,
+    "server_id": 27,
+    "type": "house",
+    "name": "Тетсуя Емпаир",
+    "owner": "Art_Monte",
+    "status": "Аукцион",
+    "x": 1503.29,
+    "y": 2567.72,
+    "price": 1800000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 877,
+    "server_id": 27,
+    "type": "house",
+    "name": "@bratheribraga",
+    "owner": "Ibragim_Legenda",
+    "status": "Аукцион",
+    "x": -197.4149,
+    "y": 2529.87,
+    "price": 750000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1334,
+    "server_id": 27,
+    "type": "house",
+    "name": "AFK",
+    "owner": "Art_Monte",
+    "status": "Аукцион",
+    "x": 1575.88,
+    "y": 2844.16,
+    "price": 1800000000,
     "district": "Сан-Андреас"
   },
   {
