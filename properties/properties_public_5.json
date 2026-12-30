@@ -2052,18 +2052,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 172,
-    "server_id": 5,
-    "type": "house",
-    "name": ":uf226:гнездо лабуды:uf226:",
-    "owner": "Labubu_Deputy",
-    "status": "Занято",
-    "x": 797.6589,
-    "y": -1729.31,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 173,
     "server_id": 5,
     "type": "house",
@@ -2264,18 +2252,6 @@
     "status": "Занято",
     "x": 769.056,
     "y": -1726.33,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 190,
-    "server_id": 5,
-    "type": "house",
-    "name": ":uf226:гнездо лабуды:uf226:",
-    "owner": "Labubu_Deputy",
-    "status": "Занято",
-    "x": 768.973,
-    "y": -1745.95,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -3216,18 +3192,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 269,
-    "server_id": 5,
-    "type": "house",
-    "name": "Squad Syndicate One",
-    "owner": "Wonder_Full",
-    "status": "Занято",
-    "x": 1195.57,
-    "y": -1010.89,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 270,
     "server_id": 5,
     "type": "house",
@@ -3843,8 +3807,8 @@
     "id": 321,
     "server_id": 5,
     "type": "house",
-    "name": "деп условия, подвалы, гараж",
-    "owner": "Lee_Hot",
+    "name": "indestructible",
+    "owner": "Twix_Ackerman",
     "status": "Занято",
     "x": 818.2579,
     "y": -509.3259,
@@ -6956,18 +6920,6 @@
     "status": "Занято",
     "x": -268.992,
     "y": 2769.35,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 581,
-    "server_id": 5,
-    "type": "house",
-    "name": "House to Orleano",
-    "owner": "VaIera_Jmishenko",
-    "status": "Занято",
-    "x": -287.4519,
-    "y": 2758.14,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12192,6 +12144,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1017,
+    "server_id": 5,
+    "type": "house",
+    "name": "Деп+ не продаю !",
+    "owner": "Kevizyy_Kilayra",
+    "status": "Занято",
+    "x": -2844.85,
+    "y": 928.351,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1018,
     "server_id": 5,
     "type": "house",
@@ -12572,18 +12536,6 @@
     "status": "Занято",
     "x": 2230.5,
     "y": -1396.98,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1050,
-    "server_id": 5,
-    "type": "house",
-    "name": "Майнинг SF",
-    "owner": "Wonder_Full",
-    "status": "Занято",
-    "x": -2789.17,
-    "y": -181.2189,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14776,7 +14728,7 @@
     "server_id": 5,
     "type": "house",
     "name": "Этот ресторан я его родственник",
-    "owner": "Aklro_Lens",
+    "owner": "Akiro_Lens",
     "status": "Занято",
     "x": -2678.16,
     "y": 200.6239,
@@ -22992,18 +22944,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1918,
-    "server_id": 5,
-    "type": "house",
-    "name": "Squad Syndicate Two",
-    "owner": "Slishu_Forbs",
-    "status": "Занято",
-    "x": -2159.24,
-    "y": 753.5,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1919,
     "server_id": 5,
     "type": "house",
@@ -23300,6 +23240,18 @@
     "status": "Занято",
     "x": 2487.34,
     "y": -1391.71,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1944,
+    "server_id": 5,
+    "type": "house",
+    "name": "TripppHouse",
+    "owner": "Tri_Pac",
+    "status": "Занято",
+    "x": 2476.35,
+    "y": -1398.81,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25092,27 +25044,75 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1017,
+    "id": 172,
     "server_id": 5,
     "type": "house",
-    "name": "Деп+ не продаю !",
+    "name": ":uf226:гнездо лабуды:uf226:",
+    "owner": "Labubu_Deputy",
+    "status": "Аукцион",
+    "x": 797.6589,
+    "y": -1729.31,
+    "price": 4000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 190,
+    "server_id": 5,
+    "type": "house",
+    "name": ":uf226:гнездо лабуды:uf226:",
+    "owner": "Labubu_Deputy",
+    "status": "Аукцион",
+    "x": 768.973,
+    "y": -1745.95,
+    "price": 4000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 269,
+    "server_id": 5,
+    "type": "house",
+    "name": "Squad Syndicate One",
     "owner": "Wonder_Full",
     "status": "Аукцион",
-    "x": -2844.85,
-    "y": 928.351,
+    "x": 1195.57,
+    "y": -1010.89,
     "price": 700000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1944,
+    "id": 581,
     "server_id": 5,
     "type": "house",
-    "name": "Треп Хата ростика",
-    "owner": "Государство",
+    "name": "House to Orleano",
+    "owner": "VaIera_Jmishenko",
     "status": "Аукцион",
-    "x": 2476.35,
-    "y": -1398.81,
-    "price": 10000000,
+    "x": -287.4519,
+    "y": 2758.14,
+    "price": 300000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1050,
+    "server_id": 5,
+    "type": "house",
+    "name": "Майнинг SF",
+    "owner": "Wonder_Full",
+    "status": "Аукцион",
+    "x": -2789.17,
+    "y": -181.2189,
+    "price": 700000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1918,
+    "server_id": 5,
+    "type": "house",
+    "name": "Squad Syndicate Two",
+    "owner": "Slishu_Forbs",
+    "status": "Аукцион",
+    "x": -2159.24,
+    "y": 753.5,
+    "price": 500123123,
     "district": "Сан-Андреас"
   },
   {
@@ -26044,7 +26044,7 @@
     "server_id": 5,
     "type": "business",
     "name": "Магазин 24/7",
-    "owner": "Sprite_Ice",
+    "owner": "Sickboy_Rari",
     "status": "Занято",
     "x": 2095.76,
     "y": -1211.73,

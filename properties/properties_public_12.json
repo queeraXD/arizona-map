@@ -6448,7 +6448,7 @@
     "server_id": 12,
     "type": "house",
     "name": "склад 7",
-    "owner": "Silent_Reverie",
+    "owner": "Silence_Reverie",
     "status": "Занято",
     "x": 2066.1,
     "y": 2721.71,
@@ -7292,6 +7292,18 @@
     "status": "Занято",
     "x": -1603.7,
     "y": 2689.76,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 608,
+    "server_id": 12,
+    "type": "house",
+    "name": "валлстрит яйца",
+    "owner": "Neverever_Feel",
+    "status": "Занято",
+    "x": -766.3779,
+    "y": 1614.21,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9728,18 +9740,6 @@
     "status": "Занято",
     "x": -2721.11,
     "y": -146.664,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 812,
-    "server_id": 12,
-    "type": "house",
-    "name": "Захар Андресон",
-    "owner": "Mega_Fame",
-    "status": "Занято",
-    "x": -2723.62,
-    "y": -162.701,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18876,18 +18876,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1574,
-    "server_id": 12,
-    "type": "house",
-    "name": "BichieHouse",
-    "owner": "Lirika_Vendetta",
-    "status": "Занято",
-    "x": 2334.65,
-    "y": -1266.12,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1575,
     "server_id": 12,
     "type": "house",
@@ -22140,18 +22128,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1846,
-    "server_id": 12,
-    "type": "house",
-    "name": "Dom dyrdom",
-    "owner": "Leto_IArbaleti",
-    "status": "Занято",
-    "x": 1778.63,
-    "y": 2735.99,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1847,
     "server_id": 12,
     "type": "house",
@@ -22448,18 +22424,6 @@
     "status": "Занято",
     "x": 1754.44,
     "y": 2735.99,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1872,
-    "server_id": 12,
-    "type": "house",
-    "name": "Гуль ранга SS",
-    "owner": "Leto_IArbaleti",
-    "status": "Занято",
-    "x": 1805.02,
-    "y": 2834.81,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23808,15 +23772,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 608,
+    "id": 812,
     "server_id": 12,
     "type": "house",
-    "name": "валлстрит яйца",
-    "owner": "Neverever_Feel",
+    "name": "Захар Андресон",
+    "owner": "Государство",
     "status": "Аукцион",
-    "x": -766.3779,
-    "y": 1614.21,
-    "price": 130000000,
+    "x": -2723.62,
+    "y": -162.701,
+    "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1574,
+    "server_id": 12,
+    "type": "house",
+    "name": "BichieHouse",
+    "owner": "Lirika_Vendetta",
+    "status": "Аукцион",
+    "x": 2334.65,
+    "y": -1266.12,
+    "price": 1000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1846,
+    "server_id": 12,
+    "type": "house",
+    "name": "Dom dyrdom",
+    "owner": "Leto_IArbaleti",
+    "status": "Аукцион",
+    "x": 1778.63,
+    "y": 2735.99,
+    "price": 1000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1872,
+    "server_id": 12,
+    "type": "house",
+    "name": "Гуль ранга SS",
+    "owner": "Leto_IArbaleti",
+    "status": "Аукцион",
+    "x": 1805.02,
+    "y": 2834.81,
+    "price": 1000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24300,15 +24300,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 131,
+    "id": 312,
     "server_id": 12,
     "type": "business",
-    "name": "Рекламное агентство ЛВ",
-    "owner": "Lovlya_Vip",
+    "name": "Body Shop",
+    "owner": "Techno_Music",
     "status": "Аукцион",
-    "x": 2006.82,
-    "y": 1227.3,
-    "price": 620123,
+    "x": 641.4393,
+    "y": -494.824,
+    "price": 9999999999,
     "district": "Сан-Андреас"
   },
   {
@@ -25412,6 +25412,18 @@
     "status": "Занято",
     "x": 2006.82,
     "y": 1219.38,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 131,
+    "server_id": 12,
+    "type": "business",
+    "name": "Рекламное агентство ЛВ",
+    "owner": "Lovlya_Vip",
+    "status": "Занято",
+    "x": 2006.82,
+    "y": 1227.3,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -28088,18 +28100,6 @@
     "status": "Занято",
     "x": -20.8111,
     "y": -1548.59,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 312,
-    "server_id": 12,
-    "type": "business",
-    "name": "Body Shop",
-    "owner": "Techno_Music",
-    "status": "Занято",
-    "x": 641.4393,
-    "y": -494.824,
     "price": 0,
     "district": "Сан-Андреас"
   },

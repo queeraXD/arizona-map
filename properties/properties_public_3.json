@@ -6232,7 +6232,7 @@
     "server_id": 3,
     "type": "house",
     "name": "Домик Роя ",
-    "owner": "Grafi_Kus",
+    "owner": "Nazar_Lovec",
     "status": "Занято",
     "x": 1639.89,
     "y": 2075.81,
@@ -7220,18 +7220,6 @@
     "status": "Занято",
     "x": -1512.91,
     "y": 2646.95,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 602,
-    "server_id": 3,
-    "type": "house",
-    "name": ":ls::la::lk:<3:ln::lo::le::ll:",
-    "owner": "Sak_Noel",
-    "status": "Занято",
-    "x": -1532.87,
-    "y": 2656.68,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -11640,6 +11628,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 971,
+    "server_id": 3,
+    "type": "house",
+    "name": "ДОМ 1",
+    "owner": "Dima_Faust",
+    "status": "Занято",
+    "x": 2847.0,
+    "y": -1309.76,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 972,
     "server_id": 3,
     "type": "house",
@@ -13851,7 +13851,7 @@
     "id": 1157,
     "server_id": 3,
     "type": "house",
-    "name": "Kalashnikov",
+    "name": "ДОМ 2",
     "owner": "Dima_Faust",
     "status": "Занято",
     "x": -2792.15,
@@ -15044,6 +15044,18 @@
     "status": "Занято",
     "x": -2549.04,
     "y": 1145.72,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1257,
+    "server_id": 3,
+    "type": "house",
+    "name": "ДОМ 3",
+    "owner": "Dima_Faust",
+    "status": "Занято",
+    "x": -2563.12,
+    "y": 1149.12,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -17216,18 +17228,6 @@
     "status": "Занято",
     "x": 1754.51,
     "y": 2736.01,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1439,
-    "server_id": 3,
-    "type": "house",
-    "name": "Vice",
-    "owner": "Lusian_Osobov",
-    "status": "Занято",
-    "x": 1743.6,
-    "y": 2733.09,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20048,18 +20048,6 @@
     "status": "Занято",
     "x": 2622.22,
     "y": -1207.68,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1675,
-    "server_id": 3,
-    "type": "house",
-    "name": "в мене мозгах щьебенка ",
-    "owner": "Michail_Shtyh",
-    "status": "Занято",
-    "x": 2622.22,
-    "y": -1200.1,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23976,15 +23964,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 971,
+    "id": 602,
     "server_id": 3,
     "type": "house",
-    "name": "*_* nyhcluv *_*",
-    "owner": "Payper_Lovit",
+    "name": ":ls::la::lk:<3:ln::lo::le::ll:",
+    "owner": "Sak_Noel",
     "status": "Аукцион",
-    "x": 2847.0,
-    "y": -1309.76,
-    "price": 500123123,
+    "x": -1532.87,
+    "y": 2656.68,
+    "price": 666666,
     "district": "Сан-Андреас"
   },
   {
@@ -24000,15 +23988,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1257,
+    "id": 1439,
     "server_id": 3,
     "type": "house",
-    "name": "Бандитская халупа",
-    "owner": "Despair_Empressions",
+    "name": "Vice",
+    "owner": "Lusian_Osobov",
     "status": "Аукцион",
-    "x": -2563.12,
-    "y": 1149.12,
-    "price": 1200000000,
+    "x": 1743.6,
+    "y": 2733.09,
+    "price": 700000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1675,
+    "server_id": 3,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Michail_Shtyh",
+    "status": "Аукцион",
+    "x": 2622.22,
+    "y": -1200.1,
+    "price": 150123123,
     "district": "Сан-Андреас"
   },
   {
@@ -24489,6 +24489,18 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 271,
+    "server_id": 3,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Kruger_Gun",
+    "status": "Аукцион",
+    "x": -1912.17,
+    "y": 827.954,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -26520,18 +26532,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 271,
-    "server_id": 3,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Kruger_Gun",
-    "status": "Занято",
-    "x": -1912.17,
-    "y": 827.954,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 272,
     "server_id": 3,
     "type": "business",
@@ -26884,7 +26884,7 @@
     "server_id": 3,
     "type": "business",
     "name": "Магазин аксессуаров",
-    "owner": "Yuffka_Greco",
+    "owner": "Riccardo_Greco",
     "status": "Занято",
     "x": 1071.66,
     "y": -1438.98,
@@ -28348,7 +28348,7 @@
     "server_id": 3,
     "type": "business",
     "name": "Склад Дальнобойщиков",
-    "owner": "Yuffka_Greco",
+    "owner": "Riccardo_Greco",
     "status": "Занято",
     "x": 816.675,
     "y": -613.511,
