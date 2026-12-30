@@ -2268,18 +2268,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 189,
-    "server_id": 12,
-    "type": "house",
-    "name": "kakaska",
-    "owner": "Lirika_Vendetta",
-    "status": "Занято",
-    "x": 769.056,
-    "y": -1726.33,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 190,
     "server_id": 12,
     "type": "house",
@@ -6448,7 +6436,7 @@
     "server_id": 12,
     "type": "house",
     "name": "склад 7",
-    "owner": "Silence_Reverie",
+    "owner": "Nad_Ristal",
     "status": "Занято",
     "x": 2066.1,
     "y": 2721.71,
@@ -15316,7 +15304,7 @@
     "server_id": 12,
     "type": "house",
     "name": "Nightmortan",
-    "owner": "Ressonance_Lovec",
+    "owner": "Moro_Armor",
     "status": "Занято",
     "x": -2627.98,
     "y": 168.908,
@@ -18615,7 +18603,7 @@
     "id": 1552,
     "server_id": 12,
     "type": "house",
-    "name": "Salvatore",
+    "name": "Nas_Vai Domination",
     "owner": "Ressonance_Lovec",
     "status": "Занято",
     "x": -2597.33,
@@ -22128,6 +22116,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1846,
+    "server_id": 12,
+    "type": "house",
+    "name": "Dom dyrdom",
+    "owner": "Martin_Damiano",
+    "status": "Занято",
+    "x": 1778.63,
+    "y": 2735.99,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1847,
     "server_id": 12,
     "type": "house",
@@ -22424,6 +22424,18 @@
     "status": "Занято",
     "x": 1754.44,
     "y": 2735.99,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1872,
+    "server_id": 12,
+    "type": "house",
+    "name": "Гуль ранга SS",
+    "owner": "Vladimlr_Zelensky",
+    "status": "Занято",
+    "x": 1805.02,
+    "y": 2834.81,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23772,6 +23784,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 189,
+    "server_id": 12,
+    "type": "house",
+    "name": "kakaska",
+    "owner": "Lirika_Vendetta",
+    "status": "Аукцион",
+    "x": 769.056,
+    "y": -1726.33,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 812,
     "server_id": 12,
     "type": "house",
@@ -23792,31 +23816,7 @@
     "status": "Аукцион",
     "x": 2334.65,
     "y": -1266.12,
-    "price": 1000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1846,
-    "server_id": 12,
-    "type": "house",
-    "name": "Dom dyrdom",
-    "owner": "Leto_IArbaleti",
-    "status": "Аукцион",
-    "x": 1778.63,
-    "y": 2735.99,
-    "price": 1000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1872,
-    "server_id": 12,
-    "type": "house",
-    "name": "Гуль ранга SS",
-    "owner": "Leto_IArbaleti",
-    "status": "Аукцион",
-    "x": 1805.02,
-    "y": 2834.81,
-    "price": 1000000,
+    "price": 600000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24300,15 +24300,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 312,
+    "id": 200,
     "server_id": 12,
     "type": "business",
-    "name": "Body Shop",
-    "owner": "Techno_Music",
+    "name": "Ларек с уличной едой",
+    "owner": "Artyomich_Perez",
     "status": "Аукцион",
-    "x": 641.4393,
-    "y": -494.824,
-    "price": 9999999999,
+    "x": -1983.44,
+    "y": 127.66,
+    "price": 9000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 267,
+    "server_id": 12,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Artyomich_Perez",
+    "status": "Аукцион",
+    "x": 1460.33,
+    "y": 2784.8,
+    "price": 9000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25804,7 +25816,7 @@
     "server_id": 12,
     "type": "business",
     "name": "АЗС/Магазин механики",
-    "owner": "Madk1d",
+    "owner": "Lucius_Infernales",
     "status": "Занято",
     "x": -2572.55,
     "y": 2391.86,
@@ -27348,18 +27360,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 200,
-    "server_id": 12,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Artyomich_Perez",
-    "status": "Занято",
-    "x": -1983.44,
-    "y": 127.66,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 201,
     "server_id": 12,
     "type": "business",
@@ -27524,18 +27524,6 @@
     "status": "Занято",
     "x": 947.921,
     "y": 1719.16,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 267,
-    "server_id": 12,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Artyomich_Perez",
-    "status": "Занято",
-    "x": 1460.33,
-    "y": 2784.8,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -28100,6 +28088,18 @@
     "status": "Занято",
     "x": -20.8111,
     "y": -1548.59,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 312,
+    "server_id": 12,
+    "type": "business",
+    "name": "Body Shop",
+    "owner": "Reyn_Vendetta",
+    "status": "Занято",
+    "x": 641.4393,
+    "y": -494.824,
     "price": 0,
     "district": "Сан-Андреас"
   },
