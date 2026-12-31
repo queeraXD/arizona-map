@@ -3324,6 +3324,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 277,
+    "server_id": 7,
+    "type": "house",
+    "name": "Waldemar_07",
+    "owner": "Manuel_Miutto",
+    "status": "Занято",
+    "x": 2549.37,
+    "y": -1032.24,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 278,
     "server_id": 7,
     "type": "house",
@@ -4148,6 +4160,18 @@
     "status": "Занято",
     "x": 1252.6,
     "y": -901.893,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 347,
+    "server_id": 7,
+    "type": "house",
+    "name": "Ухмылянты 2",
+    "owner": "Manuel_Miutto",
+    "status": "Занято",
+    "x": 1242.61,
+    "y": -878.179,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9756,18 +9780,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 816,
-    "server_id": 7,
-    "type": "house",
-    "name": "Набор Архитектора",
-    "owner": "Wayne_Dredd",
-    "status": "Занято",
-    "x": -2688.33,
-    "y": -175.0939,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 817,
     "server_id": 7,
     "type": "house",
@@ -9880,7 +9892,7 @@
     "server_id": 7,
     "type": "house",
     "name": "Cody House",
-    "owner": "Cody_Ortega",
+    "owner": "amnistirovan",
     "status": "Занято",
     "x": -2688.68,
     "y": -89.4464,
@@ -11152,7 +11164,7 @@
     "server_id": 7,
     "type": "house",
     "name": "finnesizm",
-    "owner": "Liieeri_DeDredd",
+    "owner": "Liieeri_Dredd",
     "status": "Занято",
     "x": -2282.35,
     "y": 1070.31,
@@ -21204,18 +21216,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1770,
-    "server_id": 7,
-    "type": "house",
-    "name": "Домик",
-    "owner": "Dub_Dubadub",
-    "status": "Занято",
-    "x": 1495.69,
-    "y": 2033.21,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1771,
     "server_id": 7,
     "type": "house",
@@ -25512,30 +25512,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 277,
-    "server_id": 7,
-    "type": "house",
-    "name": "Waldemar_07",
-    "owner": "Manuel_Miutto",
-    "status": "Аукцион",
-    "x": 2549.37,
-    "y": -1032.24,
-    "price": 3000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 347,
-    "server_id": 7,
-    "type": "house",
-    "name": "Ухмылянты 2",
-    "owner": "Manuel_Miutto",
-    "status": "Аукцион",
-    "x": 1242.61,
-    "y": -878.179,
-    "price": 3000000000,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 544,
     "server_id": 7,
     "type": "house",
@@ -25544,7 +25520,31 @@
     "status": "Аукцион",
     "x": 1921.69,
     "y": 2664.64,
+    "price": 4500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 816,
+    "server_id": 7,
+    "type": "house",
+    "name": "Набор Архитектора",
+    "owner": "Wayne_Dredd",
+    "status": "Аукцион",
+    "x": -2688.33,
+    "y": -175.0939,
     "price": 5000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1770,
+    "server_id": 7,
+    "type": "house",
+    "name": "Домик",
+    "owner": "Dub_Dubadub",
+    "status": "Аукцион",
+    "x": 1495.69,
+    "y": 2033.21,
+    "price": 2475000023,
     "district": "Сан-Андреас"
   },
   {

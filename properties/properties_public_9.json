@@ -2148,14 +2148,14 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 179,
+    "id": 180,
     "server_id": 9,
     "type": "house",
-    "name": "Дом",
-    "owner": "Piggly_Viggly",
+    "name": "Owned by Sextezze",
+    "owner": "Ice_Lo",
     "status": "Занято",
-    "x": 656.023,
-    "y": -1636.08,
+    "x": 657.229,
+    "y": -1652.59,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -3627,7 +3627,7 @@
     "id": 303,
     "server_id": 9,
     "type": "house",
-    "name": "TABASKO HOUSE",
+    "name": "прикольнй шкаф",
     "owner": "Adam_Tedesko",
     "status": "Занято",
     "x": 2081.98,
@@ -10232,6 +10232,18 @@
     "status": "Занято",
     "x": -2102.68,
     "y": 1160.96,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 854,
+    "server_id": 9,
+    "type": "house",
+    "name": "KAIANGEL RR",
+    "owner": "Mark_Yankovets",
+    "status": "Занято",
+    "x": -2084.36,
+    "y": 1161.16,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -17988,18 +18000,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1502,
-    "server_id": 9,
-    "type": "house",
-    "name": "xby",
-    "owner": "Code_Ten",
-    "status": "Занято",
-    "x": 755.911,
-    "y": 1958.74,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1503,
     "server_id": 9,
     "type": "house",
@@ -22776,18 +22776,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1904,
-    "server_id": 9,
-    "type": "house",
-    "name": "Tether Empire",
-    "owner": "Tom_Tether",
-    "status": "Занято",
-    "x": 2476.34,
-    "y": -1398.81,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1905,
     "server_id": 9,
     "type": "house",
@@ -23904,27 +23892,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 180,
+    "id": 179,
     "server_id": 9,
     "type": "house",
-    "name": "Owned by Sextezze",
-    "owner": "Ice_Lo",
+    "name": "Дом",
+    "owner": "Piggly_Viggly",
     "status": "Аукцион",
-    "x": 657.229,
-    "y": -1652.59,
-    "price": 332135,
+    "x": 656.023,
+    "y": -1636.08,
+    "price": 4000000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 854,
+    "id": 1502,
     "server_id": 9,
     "type": "house",
-    "name": "KAIANGEL RR",
-    "owner": "Mark_Yankovets",
+    "name": "pes family",
+    "owner": "Mika_Tyk",
     "status": "Аукцион",
-    "x": -2084.36,
-    "y": 1161.16,
-    "price": 3500000000,
+    "x": 755.911,
+    "y": 1958.74,
+    "price": 1700000999,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1904,
+    "server_id": 9,
+    "type": "house",
+    "name": "Tether Empire",
+    "owner": "Tom_Tether",
+    "status": "Аукцион",
+    "x": 2476.34,
+    "y": -1398.81,
+    "price": 3000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24408,6 +24408,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 300,
+    "server_id": 9,
+    "type": "business",
+    "name": "Отель",
+    "owner": "Filip_Alvarez",
+    "status": "Аукцион",
+    "x": 1858.639,
+    "y": 2159.243,
+    "price": 700000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 0,
     "server_id": 9,
     "type": "business",
@@ -24676,7 +24688,7 @@
     "server_id": 9,
     "type": "business",
     "name": "Бар",
-    "owner": "Silvio_Bucco",
+    "owner": "Vlad_Xrumka",
     "status": "Занято",
     "x": -36.098,
     "y": 2349.65,
@@ -26188,7 +26200,7 @@
     "server_id": 9,
     "type": "business",
     "name": "Закусочная",
-    "owner": "Silvio_Bucco",
+    "owner": "Vlad_Xrumka",
     "status": "Занято",
     "x": -1213.8,
     "y": 1830.33,
@@ -27108,18 +27120,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 300,
-    "server_id": 9,
-    "type": "business",
-    "name": "Отель",
-    "owner": "Filip_Alvarez",
-    "status": "Занято",
-    "x": 1858.639,
-    "y": 2159.243,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 321,
     "server_id": 9,
     "type": "business",
@@ -27364,7 +27364,7 @@
     "server_id": 9,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Silvio_Bucco",
+    "owner": "Vlad_Xrumka",
     "status": "Занято",
     "x": 2405.02,
     "y": -1933.97,
@@ -27568,7 +27568,7 @@
     "server_id": 9,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Silvio_Bucco",
+    "owner": "Vlad_Xrumka",
     "status": "Занято",
     "x": 2327.86,
     "y": 2421.25,

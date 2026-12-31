@@ -664,7 +664,7 @@
     "server_id": 6,
     "type": "house",
     "name": "Дом Bezika",
-    "owner": "Bezik_Dobryak",
+    "owner": "Juggernaut_MacDuck",
     "status": "Занято",
     "x": 2148.05,
     "y": -1433.73,
@@ -6308,18 +6308,6 @@
     "status": "Занято",
     "x": 1595.81,
     "y": 2123.15,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 526,
-    "server_id": 6,
-    "type": "house",
-    "name": "Стримерская V.I.P. фармильня LV",
-    "owner": "pinokio6",
-    "status": "Занято",
-    "x": 2049.55,
-    "y": 2763.94,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14836,7 +14824,7 @@
     "server_id": 6,
     "type": "house",
     "name": "дом блатного",
-    "owner": "Bezik_Dobryak",
+    "owner": "Ramirez_Nxx",
     "status": "Занято",
     "x": -2627.91,
     "y": 168.908,
@@ -16564,7 +16552,7 @@
     "server_id": 6,
     "type": "house",
     "name": "Я в тебе мой друг",
-    "owner": "Santiago_Gamez",
+    "owner": "Berserk_Cannon",
     "status": "Занято",
     "x": 2015.43,
     "y": -977.642,
@@ -16840,7 +16828,7 @@
     "server_id": 6,
     "type": "house",
     "name": "Деревня Скаалов",
-    "owner": "Storn_CragStrider",
+    "owner": "Santiago_Gamez",
     "status": "Занято",
     "x": 2510.57,
     "y": -1132.61,
@@ -18436,7 +18424,7 @@
     "server_id": 6,
     "type": "house",
     "name": "Продам ТОП ХАТА!",
-    "owner": "Hard_Rockstar",
+    "owner": "Psyblade_Nemiroff",
     "status": "Занято",
     "x": -2553.92,
     "y": 719.03,
@@ -22476,18 +22464,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1876,
-    "server_id": 6,
-    "type": "house",
-    "name": "anigilyator",
-    "owner": "Melstroy_Glavni",
-    "status": "Занято",
-    "x": -814.556,
-    "y": 2752.74,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1877,
     "server_id": 6,
     "type": "house",
@@ -22736,18 +22712,6 @@
     "status": "Занято",
     "x": 469.9899,
     "y": 1437.44,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1898,
-    "server_id": 6,
-    "type": "house",
-    "name": "Я в тебе мой друг",
-    "owner": "pinokio6",
-    "status": "Занято",
-    "x": 1751.43,
-    "y": 2747.34,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23240,18 +23204,6 @@
     "status": "Занято",
     "x": -1842.49,
     "y": 1115.52,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1940,
-    "server_id": 6,
-    "type": "house",
-    "name": "кутак",
-    "owner": "Kosynoki_Rambery",
-    "status": "Занято",
-    "x": -1872.3,
-    "y": 1125.28,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24516,6 +24468,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 526,
+    "server_id": 6,
+    "type": "house",
+    "name": "Дом",
+    "owner": "pinokio6",
+    "status": "Аукцион",
+    "x": 2049.55,
+    "y": 2763.94,
+    "price": 500123132,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1755,
     "server_id": 6,
     "type": "house",
@@ -24525,6 +24489,42 @@
     "x": 2492.12,
     "y": -1399.07,
     "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1876,
+    "server_id": 6,
+    "type": "house",
+    "name": "anigilyator",
+    "owner": "Melstroy_Glavni",
+    "status": "Аукцион",
+    "x": -814.556,
+    "y": 2752.74,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1898,
+    "server_id": 6,
+    "type": "house",
+    "name": "Дом",
+    "owner": "pinokio6",
+    "status": "Аукцион",
+    "x": 1751.43,
+    "y": 2747.34,
+    "price": 400123132,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1940,
+    "server_id": 6,
+    "type": "house",
+    "name": "кутак",
+    "owner": "Kosynoki_Rambery",
+    "status": "Аукцион",
+    "x": -1872.3,
+    "y": 1125.28,
+    "price": 300000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25016,7 +25016,7 @@
     "status": "Аукцион",
     "x": 196.119,
     "y": -116.76,
-    "price": 170000,
+    "price": 8000000000,
     "district": "Сан-Андреас"
   },
   {
