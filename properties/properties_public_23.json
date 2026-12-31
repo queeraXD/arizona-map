@@ -2464,7 +2464,7 @@
     "server_id": 23,
     "type": "house",
     "name": "Дом",
-    "owner": "Aleksey_Osobov",
+    "owner": "Heart_Shape",
     "status": "Занято",
     "x": 1497.01,
     "y": -687.892,
@@ -12624,6 +12624,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1053,
+    "server_id": 23,
+    "type": "house",
+    "name": "Логово",
+    "owner": "Ke_Choi",
+    "status": "Занято",
+    "x": -1930.04,
+    "y": 1190.53,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1054,
     "server_id": 23,
     "type": "house",
@@ -12680,18 +12692,6 @@
     "status": "Занято",
     "x": -2028.96,
     "y": 1275.92,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1059,
-    "server_id": 23,
-    "type": "house",
-    "name": "изи вин",
-    "owner": "Vladislav_Eriomin",
-    "status": "Занято",
-    "x": -2024.45,
-    "y": 1275.91,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21156,15 +21156,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1053,
+    "id": 1059,
     "server_id": 23,
     "type": "house",
-    "name": "Логово",
-    "owner": "Ke_Choi",
+    "name": "изи вин",
+    "owner": "Vladislav_Eriomin",
     "status": "Аукцион",
-    "x": -1930.04,
-    "y": 1190.53,
-    "price": 200000000,
+    "x": -2024.45,
+    "y": 1275.91,
+    "price": 500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -21648,14 +21648,14 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 88,
+    "id": 56,
     "server_id": 23,
     "type": "business",
-    "name": "Бар",
-    "owner": "Desp_Palladin",
+    "name": "Аренда транспорта",
+    "owner": "Vitya_Cornello",
     "status": "Аукцион",
-    "x": -36.098,
-    "y": 2349.65,
+    "x": 1671.52,
+    "y": 1814.33,
     "price": 10000000000,
     "district": "Сан-Андреас"
   },
@@ -21920,6 +21920,18 @@
     "status": "Занято",
     "x": -91.2371,
     "y": 1188.43,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 88,
+    "server_id": 23,
+    "type": "business",
+    "name": "Бар",
+    "owner": "Desp_Palladin",
+    "status": "Занято",
+    "x": -36.098,
+    "y": 2349.65,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23852,18 +23864,6 @@
     "status": "Занято",
     "x": 2262.75,
     "y": 2036.09,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 56,
-    "server_id": 23,
-    "type": "business",
-    "name": "Аренда транспорта",
-    "owner": "Vitya_Cornello",
-    "status": "Занято",
-    "x": 1671.52,
-    "y": 1814.33,
     "price": 0,
     "district": "Сан-Андреас"
   },

@@ -852,6 +852,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 71,
+    "server_id": 7,
+    "type": "house",
+    "name": "Правитель Ведьмак",
+    "owner": "Nekich_Bossov",
+    "status": "Аукцион",
+    "x": 2384.66,
+    "y": -1673.94,
+    "price": 5001231230,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 72,
     "server_id": 7,
     "type": "house",
@@ -9780,6 +9792,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 816,
+    "server_id": 7,
+    "type": "house",
+    "name": "Набор Архитектора",
+    "owner": "Wayne_Dredd",
+    "status": "Занято",
+    "x": -2688.33,
+    "y": -175.0939,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 817,
     "server_id": 7,
     "type": "house",
@@ -11164,7 +11188,7 @@
     "server_id": 7,
     "type": "house",
     "name": "finnesizm",
-    "owner": "Liieeri_DeBounce",
+    "owner": "Liieeri_DeDredd",
     "status": "Занято",
     "x": -2282.35,
     "y": 1070.31,
@@ -21216,6 +21240,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1770,
+    "server_id": 7,
+    "type": "house",
+    "name": "Домик",
+    "owner": "Dub_Dubadub",
+    "status": "Занято",
+    "x": 1495.69,
+    "y": 2033.21,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1771,
     "server_id": 7,
     "type": "house",
@@ -23124,18 +23160,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1930,
-    "server_id": 7,
-    "type": "house",
-    "name": "Фэшенебельная конура 1",
-    "owner": "Dub_Dubadub",
-    "status": "Занято",
-    "x": 2541.53,
-    "y": 1213.48,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1931,
     "server_id": 7,
     "type": "house",
@@ -23144,18 +23168,6 @@
     "status": "Занято",
     "x": 2541.53,
     "y": 1222.23,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1932,
-    "server_id": 7,
-    "type": "house",
-    "name": "Фэшенебельная конура 2",
-    "owner": "Dub_Dubadub",
-    "status": "Занято",
-    "x": 2541.53,
-    "y": 1231.65,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23300,18 +23312,6 @@
     "status": "Занято",
     "x": 1745.35,
     "y": 2770.02,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1945,
-    "server_id": 7,
-    "type": "house",
-    "name": "Домик N2",
-    "owner": "Akashi_Nevermore",
-    "status": "Занято",
-    "x": 1737.12,
-    "y": 2800.8,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25512,39 +25512,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 71,
+    "id": 1930,
     "server_id": 7,
     "type": "house",
-    "name": "Правитель Ведьмак",
-    "owner": "Nekich_Bossov",
-    "status": "Аукцион",
-    "x": 2384.66,
-    "y": -1673.94,
-    "price": 5001231230,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 816,
-    "server_id": 7,
-    "type": "house",
-    "name": "Набор Архитектора",
-    "owner": "Wayne_Dredd",
-    "status": "Аукцион",
-    "x": -2688.33,
-    "y": -175.0939,
-    "price": 5000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1770,
-    "server_id": 7,
-    "type": "house",
-    "name": "Домик",
+    "name": "Фэшенебельная конура 1",
     "owner": "Dub_Dubadub",
     "status": "Аукцион",
-    "x": 1495.69,
-    "y": 2033.21,
-    "price": 1999900000,
+    "x": 2541.53,
+    "y": 1213.48,
+    "price": 2050000073,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1932,
+    "server_id": 7,
+    "type": "house",
+    "name": "Фэшенебельная конура 2",
+    "owner": "Dub_Dubadub",
+    "status": "Аукцион",
+    "x": 2541.53,
+    "y": 1231.65,
+    "price": 2050000073,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1945,
+    "server_id": 7,
+    "type": "house",
+    "name": "Домик N2",
+    "owner": "Akashi_Nevermore",
+    "status": "Аукцион",
+    "x": 1737.12,
+    "y": 2800.8,
+    "price": 1800000000,
     "district": "Сан-Андреас"
   },
   {

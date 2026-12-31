@@ -300,6 +300,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 25,
+    "server_id": 2,
+    "type": "house",
+    "name": "Stics",
+    "owner": "Vadimka_Stics",
+    "status": "Занято",
+    "x": 2250.11,
+    "y": -1280.4,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 26,
     "server_id": 2,
     "type": "house",
@@ -14484,18 +14496,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1209,
-    "server_id": 2,
-    "type": "house",
-    "name": "сам себе продюсер",
-    "owner": "Mort_Merser",
-    "status": "Занято",
-    "x": -2433.71,
-    "y": 1244.55,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1210,
     "server_id": 2,
     "type": "house",
@@ -22788,6 +22788,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1905,
+    "server_id": 2,
+    "type": "house",
+    "name": "ТопХаус",
+    "owner": "Seymur_Yaqubov",
+    "status": "Занято",
+    "x": 1799.71,
+    "y": 2814.92,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1906,
     "server_id": 2,
     "type": "house",
@@ -22920,23 +22932,11 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1917,
-    "server_id": 2,
-    "type": "house",
-    "name": "майнинг 1",
-    "owner": "Iol_Ioi",
-    "status": "Занято",
-    "x": 2623.65,
-    "y": 2039.62,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1918,
     "server_id": 2,
     "type": "house",
     "name": "Дом",
-    "owner": "Iol_Ioi",
+    "owner": "TpeHep_Navi",
     "status": "Занято",
     "x": 2623.65,
     "y": 2039.52,
@@ -22999,18 +22999,6 @@
     "owner": "Daimond_Holmes",
     "status": "Занято",
     "x": 2629.69,
-    "y": 2029.23,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1924,
-    "server_id": 2,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Iol_Ioi",
-    "status": "Занято",
-    "x": 2639.15,
     "y": 2029.23,
     "price": 0,
     "district": "Сан-Андреас"
@@ -23940,27 +23928,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 25,
+    "id": 1209,
     "server_id": 2,
     "type": "house",
-    "name": "Stics",
-    "owner": "Vadimka_Stics",
-    "status": "Аукцион",
-    "x": 2250.11,
-    "y": -1280.4,
-    "price": 10000000000,
+    "name": "сам себе продюсер",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -2433.71,
+    "y": 1244.55,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1905,
+    "id": 1917,
     "server_id": 2,
     "type": "house",
-    "name": "ТопХаус",
-    "owner": "Mul_Holland",
-    "status": "Аукцион",
-    "x": 1799.71,
-    "y": 2814.92,
-    "price": 1000000000,
+    "name": "майнинг 1",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 2623.65,
+    "y": 2039.62,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1924,
+    "server_id": 2,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 2639.15,
+    "y": 2029.23,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
