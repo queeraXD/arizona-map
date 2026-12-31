@@ -6243,12 +6243,12 @@
     "id": 521,
     "server_id": 31,
     "type": "house",
-    "name": "Майнинг 10 lvl + теплица ",
-    "owner": "Pedro_Mercy",
-    "status": "Аукцион",
+    "name": "Майнинг BROKERS",
+    "owner": "Broker_Beast",
+    "status": "Занято",
     "x": 1639.79,
     "y": 2102.8,
-    "price": 2000000000,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
@@ -7160,18 +7160,6 @@
     "status": "Занято",
     "x": -1450.71,
     "y": 2691.05,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 598,
-    "server_id": 31,
-    "type": "house",
-    "name": "Дом Травки",
-    "owner": "Munuctep_Makapon",
-    "status": "Занято",
-    "x": -1466.16,
-    "y": 2693.15,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -8840,18 +8828,6 @@
     "status": "Занято",
     "x": -2857.66,
     "y": 957.028,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 739,
-    "server_id": 31,
-    "type": "house",
-    "name": "аиша пенталгин",
-    "owner": "Unwritten_Reply",
-    "status": "Занято",
-    "x": -2845.31,
-    "y": 928.414,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23312,7 +23288,19 @@
     "status": "Аукцион",
     "x": 1841.15,
     "y": 33.3628,
-    "price": 800000,
+    "price": 700000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 598,
+    "server_id": 31,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Munuctep_Makapon",
+    "status": "Аукцион",
+    "x": -1466.16,
+    "y": 2693.15,
+    "price": 1000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23325,6 +23313,18 @@
     "x": 1225.28,
     "y": 2584.96,
     "price": 4000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 739,
+    "server_id": 31,
+    "type": "house",
+    "name": "аиша пенталгин",
+    "owner": "Unwritten_Reply",
+    "status": "Аукцион",
+    "x": -2845.31,
+    "y": 928.414,
+    "price": 1500123123,
     "district": "Сан-Андреас"
   },
   {
@@ -23841,18 +23841,6 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 285,
-    "server_id": 31,
-    "type": "business",
-    "name": "АЗС/Магазин механики",
-    "owner": "Concentration_Blood",
-    "status": "Аукцион",
-    "x": 1031.61,
-    "y": 1354.3,
-    "price": 1150000,
     "district": "Сан-Андреас"
   },
   {
@@ -25376,6 +25364,18 @@
     "status": "Занято",
     "x": 1019.18,
     "y": -1871.74,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 285,
+    "server_id": 31,
+    "type": "business",
+    "name": "АЗС/Магазин механики",
+    "owner": "Concentration_Blood",
+    "status": "Занято",
+    "x": 1031.61,
+    "y": 1354.3,
     "price": 0,
     "district": "Сан-Андреас"
   },

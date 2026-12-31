@@ -856,11 +856,11 @@
     "server_id": 7,
     "type": "house",
     "name": "Правитель Ведьмак",
-    "owner": "Nekich_Bossov",
-    "status": "Аукцион",
+    "owner": "Ukos_Watson",
+    "status": "Занято",
     "x": 2384.66,
     "y": -1673.94,
-    "price": 5001231230,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
@@ -3324,18 +3324,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 277,
-    "server_id": 7,
-    "type": "house",
-    "name": "Waldemar_07",
-    "owner": "Manuel_Miutto",
-    "status": "Занято",
-    "x": 2549.37,
-    "y": -1032.24,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 278,
     "server_id": 7,
     "type": "house",
@@ -4160,18 +4148,6 @@
     "status": "Занято",
     "x": 1252.6,
     "y": -901.893,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 347,
-    "server_id": 7,
-    "type": "house",
-    "name": "Ухмылянты 2",
-    "owner": "Manuel_Miutto",
-    "status": "Занято",
-    "x": 1242.61,
-    "y": -878.179,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -6524,18 +6500,6 @@
     "status": "Занято",
     "x": 1950.41,
     "y": 2663.21,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 544,
-    "server_id": 7,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Tom_Clansys",
-    "status": "Занято",
-    "x": 1921.69,
-    "y": 2664.64,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23160,6 +23124,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1930,
+    "server_id": 7,
+    "type": "house",
+    "name": "Фэшенебельная конура 1",
+    "owner": "Nikita_Stalin",
+    "status": "Занято",
+    "x": 2541.53,
+    "y": 1213.48,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1931,
     "server_id": 7,
     "type": "house",
@@ -23168,6 +23144,18 @@
     "status": "Занято",
     "x": 2541.53,
     "y": 1222.23,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1932,
+    "server_id": 7,
+    "type": "house",
+    "name": "Фэшенебельная конура 2",
+    "owner": "Nikita_Stalin",
+    "status": "Занято",
+    "x": 2541.53,
+    "y": 1231.65,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23312,6 +23300,18 @@
     "status": "Занято",
     "x": 1745.35,
     "y": 2770.02,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1945,
+    "server_id": 7,
+    "type": "house",
+    "name": "Домик N2",
+    "owner": "Akashi_Nevermore",
+    "status": "Занято",
+    "x": 1737.12,
+    "y": 2800.8,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25512,39 +25512,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1930,
+    "id": 277,
     "server_id": 7,
     "type": "house",
-    "name": "Фэшенебельная конура 1",
-    "owner": "Dub_Dubadub",
+    "name": "Waldemar_07",
+    "owner": "Manuel_Miutto",
     "status": "Аукцион",
-    "x": 2541.53,
-    "y": 1213.48,
-    "price": 2050000073,
+    "x": 2549.37,
+    "y": -1032.24,
+    "price": 3000000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1932,
+    "id": 347,
     "server_id": 7,
     "type": "house",
-    "name": "Фэшенебельная конура 2",
-    "owner": "Dub_Dubadub",
+    "name": "Ухмылянты 2",
+    "owner": "Manuel_Miutto",
     "status": "Аукцион",
-    "x": 2541.53,
-    "y": 1231.65,
-    "price": 2050000073,
+    "x": 1242.61,
+    "y": -878.179,
+    "price": 3000000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1945,
+    "id": 544,
     "server_id": 7,
     "type": "house",
-    "name": "Домик N2",
-    "owner": "Akashi_Nevermore",
+    "name": "Дом",
+    "owner": "Tom_Clansys",
     "status": "Аукцион",
-    "x": 1737.12,
-    "y": 2800.8,
-    "price": 1800000000,
+    "x": 1921.69,
+    "y": 2664.64,
+    "price": 5000000000,
     "district": "Сан-Андреас"
   },
   {

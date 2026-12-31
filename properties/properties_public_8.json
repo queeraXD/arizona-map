@@ -6760,7 +6760,7 @@
     "server_id": 8,
     "type": "house",
     "name": "хата для крутых",
-    "owner": "Yarik_Benzo",
+    "owner": "Many_Leage",
     "status": "Занято",
     "x": 258.3089,
     "y": 1151.77,
@@ -11132,6 +11132,18 @@
     "status": "Занято",
     "x": -1860.83,
     "y": 1114.77,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 929,
+    "server_id": 8,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Prodavec_Govna",
+    "status": "Занято",
+    "x": -2017.64,
+    "y": 1017.06,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18821,10 +18833,10 @@
     "type": "house",
     "name": "Дом",
     "owner": "Flomaster_Kpacniy",
-    "status": "Аукцион",
+    "status": "Занято",
     "x": 662.4379,
     "y": -1440.36,
-    "price": 1500000000,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
@@ -19856,18 +19868,6 @@
     "status": "Занято",
     "x": 1271.88,
     "y": 2564.45,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1657,
-    "server_id": 8,
-    "type": "house",
-    "name": "Грязные пятки",
-    "owner": "Jordan_Shark",
-    "status": "Занято",
-    "x": 1623.44,
-    "y": 2567.34,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22195,18 +22195,6 @@
     "owner": "Zahar_Valker",
     "status": "Занято",
     "x": 2476.4,
-    "y": -1410.34,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1852,
-    "server_id": 8,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Spencer_Diablo",
-    "status": "Занято",
-    "x": 2473.17,
     "y": -1410.34,
     "price": 0,
     "district": "Сан-Андреас"
@@ -25776,15 +25764,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 929,
+    "id": 1657,
+    "server_id": 8,
+    "type": "house",
+    "name": "Грязные пятки",
+    "owner": "Jordan_Shark",
+    "status": "Аукцион",
+    "x": 1623.44,
+    "y": 2567.34,
+    "price": 100,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1852,
     "server_id": 8,
     "type": "house",
     "name": "Дом",
-    "owner": "Prodavec_Govna",
+    "owner": "Spencer_Diablo",
     "status": "Аукцион",
-    "x": -2017.64,
-    "y": 1017.06,
-    "price": 250000000,
+    "x": 2473.17,
+    "y": -1410.34,
+    "price": 400123123,
     "district": "Сан-Андреас"
   },
   {

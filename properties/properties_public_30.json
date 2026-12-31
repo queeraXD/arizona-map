@@ -9084,18 +9084,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 757,
-    "server_id": 30,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Kotik_Corleone",
-    "status": "Занято",
-    "x": -2738.32,
-    "y": 746.648,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 758,
     "server_id": 30,
     "type": "house",
@@ -17380,7 +17368,7 @@
     "server_id": 30,
     "type": "house",
     "name": "Сосновоборск",
-    "owner": "Ded_Narkoz",
+    "owner": "Denis_Bonus",
     "status": "Занято",
     "x": 929.39,
     "y": 1981.4,
@@ -21732,18 +21720,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1821,
-    "server_id": 30,
-    "type": "house",
-    "name": "деп условия",
-    "owner": "Endorphin_Farmila",
-    "status": "Занято",
-    "x": 2579.61,
-    "y": 2213.07,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1822,
     "server_id": 30,
     "type": "house",
@@ -22761,6 +22737,30 @@
     "x": 2063.18,
     "y": 2204.3,
     "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 757,
+    "server_id": 30,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Kotik_Corleone",
+    "status": "Аукцион",
+    "x": -2738.32,
+    "y": 746.648,
+    "price": 1200000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1821,
+    "server_id": 30,
+    "type": "house",
+    "name": "деп условия",
+    "owner": "Endorphin_Farmila",
+    "status": "Аукцион",
+    "x": 2579.61,
+    "y": 2213.07,
+    "price": 900000000,
     "district": "Сан-Андреас"
   },
   {
@@ -26492,6 +26492,18 @@
     "status": "Занято",
     "x": 563.087,
     "y": 864.122,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 328,
+    "server_id": 30,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "George_McCallister",
+    "status": "Занято",
+    "x": -2245.69,
+    "y": 2282.04,
     "price": 0,
     "district": "Сан-Андреас"
   },
