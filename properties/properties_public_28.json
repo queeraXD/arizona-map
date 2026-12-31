@@ -420,18 +420,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 35,
-    "server_id": 28,
-    "type": "house",
-    "name": "дом овнера",
-    "owner": "Paul_Durove",
-    "status": "Занято",
-    "x": 2439.59,
-    "y": -1357.21,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 36,
     "server_id": 28,
     "type": "house",
@@ -4528,7 +4516,7 @@
     "server_id": 28,
     "type": "house",
     "name": "хатинка луні",
-    "owner": "Lunya_Normis",
+    "owner": "Kito_Darkside",
     "status": "Занято",
     "x": 2258.04,
     "y": 167.8099,
@@ -8132,6 +8120,18 @@
     "status": "Занято",
     "x": 956.921,
     "y": 2270.92,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 679,
+    "server_id": 28,
+    "type": "house",
+    "name": "arbuz",
+    "owner": "Looney_Kingsman",
+    "status": "Занято",
+    "x": 986.426,
+    "y": 2271.81,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19968,6 +19968,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1667,
+    "server_id": 28,
+    "type": "house",
+    "name": "Medovskiy",
+    "owner": "Simon_Holmes",
+    "status": "Занято",
+    "x": -789.7039,
+    "y": 2763.76,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1668,
     "server_id": 28,
     "type": "house",
@@ -20528,6 +20540,18 @@
     "status": "Занято",
     "x": 1976.21,
     "y": -1633.99,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1715,
+    "server_id": 28,
+    "type": "house",
+    "name": "Дом Габи",
+    "owner": "Sashka_Bamovsky",
+    "status": "Занято",
+    "x": 1972.19,
+    "y": -1633.71,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22332,6 +22356,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 35,
+    "server_id": 28,
+    "type": "house",
+    "name": "дом овнера",
+    "owner": "Paul_Durove",
+    "status": "Аукцион",
+    "x": 2439.59,
+    "y": -1357.21,
+    "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 552,
     "server_id": 28,
     "type": "house",
@@ -22340,43 +22376,7 @@
     "status": "Аукцион",
     "x": -262.811,
     "y": 966.9879,
-    "price": 285123123,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 679,
-    "server_id": 28,
-    "type": "house",
-    "name": "arbuz",
-    "owner": "Simpson_Nikson",
-    "status": "Аукцион",
-    "x": 986.426,
-    "y": 2271.81,
-    "price": 50000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1667,
-    "server_id": 28,
-    "type": "house",
-    "name": "Medovskiy",
-    "owner": "Simon_Holmes",
-    "status": "Аукцион",
-    "x": -789.7039,
-    "y": 2763.76,
-    "price": 100000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1715,
-    "server_id": 28,
-    "type": "house",
-    "name": "Дом Габи",
-    "owner": "Sashka_Bamovsky",
-    "status": "Аукцион",
-    "x": 1972.19,
-    "y": -1633.71,
-    "price": 350000000,
+    "price": 255000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22868,7 +22868,7 @@
     "status": "Аукцион",
     "x": 1199.32,
     "y": -918.586,
-    "price": 321000,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {

@@ -6312,6 +6312,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 526,
+    "server_id": 6,
+    "type": "house",
+    "name": "Деревня Скаалов",
+    "owner": "Storn_CragStrider",
+    "status": "Занято",
+    "x": 2049.55,
+    "y": 2763.94,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 527,
     "server_id": 6,
     "type": "house",
@@ -14032,7 +14044,7 @@
     "server_id": 6,
     "type": "house",
     "name": "Дом",
-    "owner": "Max_Fet",
+    "owner": "Sergo_Tohok",
     "status": "Занято",
     "x": -2791.8,
     "y": -94.7817,
@@ -17367,8 +17379,8 @@
     "id": 1448,
     "server_id": 6,
     "type": "house",
-    "name": "@prokachkamirage",
-    "owner": "Vladimir_Slatt",
+    "name": "MauroHouse",
+    "owner": "Mauro_Mancini",
     "status": "Занято",
     "x": -396.143,
     "y": -425.091,
@@ -21048,6 +21060,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1755,
+    "server_id": 6,
+    "type": "house",
+    "name": "люблю бабл ти",
+    "owner": "Svyatoslav_Cloud",
+    "status": "Занято",
+    "x": 2492.12,
+    "y": -1399.07,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1756,
     "server_id": 6,
     "type": "house",
@@ -21296,18 +21320,6 @@
     "status": "Занято",
     "x": 1453.73,
     "y": 2027.25,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1777,
-    "server_id": 6,
-    "type": "house",
-    "name": "Домик",
-    "owner": "Conor_Norton",
-    "status": "Занято",
-    "x": 1503.25,
-    "y": 2026.87,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22464,6 +22476,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1876,
+    "server_id": 6,
+    "type": "house",
+    "name": "anigilyator",
+    "owner": "Melstroy_Glavni",
+    "status": "Занято",
+    "x": -814.556,
+    "y": 2752.74,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1877,
     "server_id": 6,
     "type": "house",
@@ -22712,6 +22736,18 @@
     "status": "Занято",
     "x": 469.9899,
     "y": 1437.44,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1898,
+    "server_id": 6,
+    "type": "house",
+    "name": "Дом",
+    "owner": "pinokio6",
+    "status": "Занято",
+    "x": 1751.43,
+    "y": 2747.34,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -23211,8 +23247,8 @@
     "id": 1941,
     "server_id": 6,
     "type": "house",
-    "name": "Есть подвал для майнинга и деп",
-    "owner": "Nesty_Lunary",
+    "name": "Уютное Логово ХУРМЫ с Шлюхами<3",
+    "owner": "Harumanar_Takinaru",
     "status": "Занято",
     "x": -1872.07,
     "y": 1146.73,
@@ -24468,51 +24504,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 526,
+    "id": 1777,
     "server_id": 6,
     "type": "house",
-    "name": "Дом",
-    "owner": "pinokio6",
+    "name": "Домик",
+    "owner": "Conor_Norton",
     "status": "Аукцион",
-    "x": 2049.55,
-    "y": 2763.94,
-    "price": 500123132,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1755,
-    "server_id": 6,
-    "type": "house",
-    "name": "люблю бабл ти",
-    "owner": "Svyatoslav_Cloud",
-    "status": "Аукцион",
-    "x": 2492.12,
-    "y": -1399.07,
-    "price": 500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1876,
-    "server_id": 6,
-    "type": "house",
-    "name": "anigilyator",
-    "owner": "Melstroy_Glavni",
-    "status": "Аукцион",
-    "x": -814.556,
-    "y": 2752.74,
-    "price": 500000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1898,
-    "server_id": 6,
-    "type": "house",
-    "name": "Дом",
-    "owner": "pinokio6",
-    "status": "Аукцион",
-    "x": 1751.43,
-    "y": 2747.34,
-    "price": 400123132,
+    "x": 1503.25,
+    "y": 2026.87,
+    "price": 550000000,
     "district": "Сан-Андреас"
   },
   {
@@ -27832,7 +27832,7 @@
     "server_id": 6,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Conor_Norton",
+    "owner": "Santiago_Cellucci",
     "status": "Занято",
     "x": 2029.71,
     "y": 986.64,

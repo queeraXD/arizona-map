@@ -832,7 +832,7 @@
     "server_id": 18,
     "type": "house",
     "name": "Дом",
-    "owner": "Flappy_Bird",
+    "owner": "Pacific_Ocean",
     "status": "Занято",
     "x": 2362.86,
     "y": -1644.65,
@@ -14748,18 +14748,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1230,
-    "server_id": 18,
-    "type": "house",
-    "name": "Stanley",
-    "owner": "Slishu_Forbs",
-    "status": "Занято",
-    "x": -2433.07,
-    "y": 1338.22,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1231,
     "server_id": 18,
     "type": "house",
@@ -14876,6 +14864,18 @@
     "status": "Занято",
     "x": -2383.14,
     "y": 1262.97,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1241,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Luis_Scrovells",
+    "status": "Занято",
+    "x": -2383.14,
+    "y": 1281.34,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18224,6 +18224,18 @@
     "status": "Занято",
     "x": 1980.38,
     "y": -1719.0,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1521,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Rich_Grozniy",
+    "status": "Занято",
+    "x": 1973.35,
+    "y": -1705.14,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22176,27 +22188,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1241,
+    "id": 1230,
     "server_id": 18,
     "type": "house",
-    "name": "Дом",
-    "owner": "Luis_Scrovells",
+    "name": "Stanley",
+    "owner": "Slishu_Forbs",
     "status": "Аукцион",
-    "x": -2383.14,
-    "y": 1281.34,
-    "price": 55000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1521,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Luis_Scrovells",
-    "status": "Аукцион",
-    "x": 1973.35,
-    "y": -1705.14,
-    "price": 55000,
+    "x": -2433.07,
+    "y": 1338.22,
+    "price": 3000123123,
     "district": "Сан-Андреас"
   },
   {
@@ -24832,7 +24832,7 @@
     "server_id": 18,
     "type": "business",
     "name": "Аренда транспорта",
-    "owner": "Absense_Mind",
+    "owner": "Apollo_Alvares",
     "status": "Занято",
     "x": 2469.02,
     "y": -1513.98,
