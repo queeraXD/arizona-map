@@ -2352,18 +2352,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 196,
-    "server_id": 30,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Prodavec_Labubu",
-    "status": "Занято",
-    "x": 167.158,
-    "y": -1758.93,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 197,
     "server_id": 30,
     "type": "house",
@@ -4052,18 +4040,6 @@
     "status": "Занято",
     "x": 772.468,
     "y": 348.204,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 338,
-    "server_id": 30,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Walter_Brayen",
-    "status": "Занято",
-    "x": -2402.21,
-    "y": 829.184,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -7952,18 +7928,6 @@
     "status": "Занято",
     "x": 985.838,
     "y": 1901.11,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 663,
-    "server_id": 30,
-    "type": "house",
-    "name": "10LVL+АРХ",
-    "owner": "Artem_Suchkin",
-    "status": "Занято",
-    "x": 985.0139,
-    "y": 1930.67,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -14652,18 +14616,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1222,
-    "server_id": 30,
-    "type": "house",
-    "name": "BTS майнинг +  подвал + гараж ",
-    "owner": "3aKaT",
-    "status": "Занято",
-    "x": -2477.25,
-    "y": 1244.44,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1223,
     "server_id": 30,
     "type": "house",
@@ -14792,30 +14744,6 @@
     "status": "Занято",
     "x": -2433.05,
     "y": 1301.24,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1234,
-    "server_id": 30,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Walter_Brayen",
-    "status": "Занято",
-    "x": -2433.73,
-    "y": 1281.56,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1235,
-    "server_id": 30,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Walter_Brayen",
-    "status": "Занято",
-    "x": -2433.99,
-    "y": 1274.1,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -20460,18 +20388,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1711,
-    "server_id": 30,
-    "type": "house",
-    "name": "BigSmokyMining",
-    "owner": "Walter_Brayen",
-    "status": "Занято",
-    "x": 2794.29,
-    "y": 2229.48,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1712,
     "server_id": 30,
     "type": "house",
@@ -20479,18 +20395,6 @@
     "owner": "Alexandr_Anarchist",
     "status": "Занято",
     "x": 2824.04,
-    "y": 2268.75,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1713,
-    "server_id": 30,
-    "type": "house",
-    "name": "Black Company",
-    "owner": "Balenciaga_Owner",
-    "status": "Занято",
-    "x": 2816.49,
     "y": 2268.75,
     "price": 0,
     "district": "Сан-Андреас"
@@ -20756,18 +20660,6 @@
     "status": "Занято",
     "x": 1778.53,
     "y": 2736.02,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1736,
-    "server_id": 30,
-    "type": "house",
-    "name": "TRADE",
-    "owner": "Walter_Brayen",
-    "status": "Занято",
-    "x": 1796.74,
-    "y": 2861.53,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22728,15 +22620,87 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 196,
+    "server_id": 30,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Prodavec_Labubu",
+    "status": "Аукцион",
+    "x": 167.158,
+    "y": -1758.93,
+    "price": 4000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 338,
+    "server_id": 30,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Walter_Brayen",
+    "status": "Аукцион",
+    "x": -2402.21,
+    "y": 829.184,
+    "price": 35000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 663,
+    "server_id": 30,
+    "type": "house",
+    "name": "10LVL+АРХ",
+    "owner": "Medya_Supra",
+    "status": "Аукцион",
+    "x": 985.0139,
+    "y": 1930.67,
+    "price": 700123123,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 720,
     "server_id": 30,
     "type": "house",
     "name": "By Spirit<3",
-    "owner": "Spirit_Lovely",
+    "owner": "Aleksej_Lova",
     "status": "Аукцион",
     "x": 1626.67,
     "y": 2753.24,
-    "price": 1300000000,
+    "price": 1750000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1222,
+    "server_id": 30,
+    "type": "house",
+    "name": "BTS майнинг +  подвал + гараж ",
+    "owner": "Государство",
+    "status": "Аукцион",
+    "x": -2477.25,
+    "y": 1244.44,
+    "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1234,
+    "server_id": 30,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Walter_Brayen",
+    "status": "Аукцион",
+    "x": -2433.73,
+    "y": 1281.56,
+    "price": 35000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1235,
+    "server_id": 30,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Walter_Brayen",
+    "status": "Аукцион",
+    "x": -2433.99,
+    "y": 1274.1,
+    "price": 35000,
     "district": "Сан-Андреас"
   },
   {
@@ -22752,6 +22716,42 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1711,
+    "server_id": 30,
+    "type": "house",
+    "name": "BigSmokyMining",
+    "owner": "Walter_Brayen",
+    "status": "Аукцион",
+    "x": 2794.29,
+    "y": 2229.48,
+    "price": 25000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1713,
+    "server_id": 30,
+    "type": "house",
+    "name": "Black Company",
+    "owner": "Государство",
+    "status": "Аукцион",
+    "x": 2816.49,
+    "y": 2268.75,
+    "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1736,
+    "server_id": 30,
+    "type": "house",
+    "name": "TRADE",
+    "owner": "Walter_Brayen",
+    "status": "Аукцион",
+    "x": 1796.74,
+    "y": 2861.53,
+    "price": 25000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1761,
     "server_id": 30,
     "type": "house",
@@ -22760,7 +22760,7 @@
     "status": "Аукцион",
     "x": -2738.32,
     "y": 759.0239,
-    "price": 1100123123,
+    "price": 1000123123,
     "district": "Сан-Андреас"
   },
   {
@@ -23241,6 +23241,42 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 13,
+    "server_id": 30,
+    "type": "business",
+    "name": "Магазин одежды",
+    "owner": "Zahar_Koshman",
+    "status": "Аукцион",
+    "x": 2244.42,
+    "y": -1665.12,
+    "price": 700000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 193,
+    "server_id": 30,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Zahar_Koshman",
+    "status": "Аукцион",
+    "x": 2405.02,
+    "y": -1933.97,
+    "price": 400000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 314,
+    "server_id": 30,
+    "type": "business",
+    "name": "Body Shop",
+    "owner": "Zahar_Koshman",
+    "status": "Аукцион",
+    "x": 1004.554,
+    "y": -1356.182,
+    "price": 500000,
     "district": "Сан-Андреас"
   },
   {
@@ -24140,18 +24176,6 @@
     "status": "Занято",
     "x": 695.01,
     "y": -500.134,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 13,
-    "server_id": 30,
-    "type": "business",
-    "name": "Магазин одежды",
-    "owner": "Zahar_Koshman",
-    "status": "Занято",
-    "x": 2244.42,
-    "y": -1665.12,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -26196,18 +26220,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 193,
-    "server_id": 30,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Zahar_Koshman",
-    "status": "Занято",
-    "x": 2405.02,
-    "y": -1933.97,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 194,
     "server_id": 30,
     "type": "business",
@@ -27056,18 +27068,6 @@
     "status": "Занято",
     "x": 1332.48,
     "y": -1120.468,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 314,
-    "server_id": 30,
-    "type": "business",
-    "name": "Body Shop",
-    "owner": "Zahar_Koshman",
-    "status": "Занято",
-    "x": 1004.554,
-    "y": -1356.182,
     "price": 0,
     "district": "Сан-Андреас"
   },

@@ -6700,7 +6700,7 @@
     "server_id": 13,
     "type": "house",
     "name": "Дом",
-    "owner": "Blitz_Bagaev",
+    "owner": "Ilya_Fisenko",
     "status": "Занято",
     "x": 354.923,
     "y": 1164.67,
@@ -9504,18 +9504,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 792,
-    "server_id": 13,
-    "type": "house",
-    "name": "ферма 5 лвл",
-    "owner": "Frutiger_Aero",
-    "status": "Занято",
-    "x": -2540.21,
-    "y": 883.2,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 793,
     "server_id": 13,
     "type": "house",
@@ -9596,18 +9584,6 @@
     "status": "Занято",
     "x": -2372.53,
     "y": 784.028,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 800,
-    "server_id": 13,
-    "type": "house",
-    "name": "BebraHouse",
-    "owner": "Mikhail_Gansalis",
-    "status": "Занято",
-    "x": -2358.42,
-    "y": 820.0349,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9772,7 +9748,7 @@
     "server_id": 13,
     "type": "house",
     "name": "Дом",
-    "owner": "Cloude_Prince",
+    "owner": "Ferdinand_Nilson",
     "status": "Занято",
     "x": -2723.1,
     "y": -178.8459,
@@ -11016,18 +10992,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 918,
-    "server_id": 13,
-    "type": "house",
-    "name": "ОМАГАД",
-    "owner": "Denis_Frolov",
-    "status": "Занято",
-    "x": -2282.05,
-    "y": 1023.01,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 919,
     "server_id": 13,
     "type": "house",
@@ -11199,7 +11163,7 @@
     "id": 933,
     "server_id": 13,
     "type": "house",
-    "name": "Дом",
+    "name": "Майнинг Smash 4",
     "owner": "Smash_Kavkaz",
     "status": "Занято",
     "x": -2094.28,
@@ -15195,8 +15159,8 @@
     "id": 1266,
     "server_id": 13,
     "type": "house",
-    "name": "Дом",
-    "owner": "Vladimir_Gubdenskiy",
+    "name": "Voss",
+    "owner": "Keter_Voss",
     "status": "Занято",
     "x": -2372.53,
     "y": 643.9899,
@@ -17512,7 +17476,7 @@
     "server_id": 13,
     "type": "house",
     "name": "Дом",
-    "owner": "Vladimir_Gubdenskiy",
+    "owner": "Liam_Supreme",
     "status": "Занято",
     "x": -2622.36,
     "y": -112.318,
@@ -20100,18 +20064,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1675,
-    "server_id": 13,
-    "type": "house",
-    "name": "Есть Набор Архитектора",
-    "owner": "Danila_Ostapin",
-    "status": "Занято",
-    "x": 2003.69,
-    "y": 2136.11,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1676,
     "server_id": 13,
     "type": "house",
@@ -22392,18 +22344,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1867,
-    "server_id": 13,
-    "type": "house",
-    "name": "BlackWood",
-    "owner": "Grey_Rock",
-    "status": "Занято",
-    "x": 2657.13,
-    "y": 2235.88,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1868,
     "server_id": 13,
     "type": "house",
@@ -23292,6 +23232,66 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 792,
+    "server_id": 13,
+    "type": "house",
+    "name": "pes family",
+    "owner": "Frutiger_Aero",
+    "status": "Аукцион",
+    "x": -2540.21,
+    "y": 883.2,
+    "price": 1000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 800,
+    "server_id": 13,
+    "type": "house",
+    "name": "BebraHouse",
+    "owner": "Cloude_Prince",
+    "status": "Аукцион",
+    "x": -2358.42,
+    "y": 820.0349,
+    "price": 100000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 918,
+    "server_id": 13,
+    "type": "house",
+    "name": "ОМАГАД",
+    "owner": "Denis_Frolov",
+    "status": "Аукцион",
+    "x": -2282.05,
+    "y": 1023.01,
+    "price": 350123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1675,
+    "server_id": 13,
+    "type": "house",
+    "name": "Есть Набор Архитектора",
+    "owner": "Danila_Ostapin",
+    "status": "Аукцион",
+    "x": 2003.69,
+    "y": 2136.11,
+    "price": 2000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1867,
+    "server_id": 13,
+    "type": "house",
+    "name": "BlackWood",
+    "owner": "Grey_Rock",
+    "status": "Аукцион",
+    "x": 2657.13,
+    "y": 2235.88,
+    "price": 100123123,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1942,
     "server_id": 13,
     "type": "house",
@@ -23772,15 +23772,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 311,
+    "id": 198,
     "server_id": 13,
     "type": "business",
-    "name": "Body Shop",
-    "owner": "Buka_KpacaBa",
+    "name": "Ларек с уличной едой",
+    "owner": "Black_Mendez",
     "status": "Аукцион",
-    "x": -20.8111,
-    "y": -1548.59,
-    "price": 8000000000,
+    "x": -1826.43,
+    "y": -566.68,
+    "price": 4000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -26796,18 +26796,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 198,
-    "server_id": 13,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Black_Mendez",
-    "status": "Занято",
-    "x": -1826.43,
-    "y": -566.68,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 199,
     "server_id": 13,
     "type": "business",
@@ -27560,6 +27548,18 @@
     "status": "Занято",
     "x": -1784.542,
     "y": -594.7703,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 311,
+    "server_id": 13,
+    "type": "business",
+    "name": "Body Shop",
+    "owner": "Young_Scam",
+    "status": "Занято",
+    "x": -20.8111,
+    "y": -1548.59,
     "price": 0,
     "district": "Сан-Андреас"
   },

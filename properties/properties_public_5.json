@@ -2991,8 +2991,8 @@
     "id": 249,
     "server_id": 5,
     "type": "house",
-    "name": ":uF225: Dagestan Empire :uF225:",
-    "owner": "Slishu_Forbs",
+    "name": "Законодательство +",
+    "owner": "Hidan_Jashin",
     "status": "Занято",
     "x": 2549.23,
     "y": 25.1765,
@@ -3368,18 +3368,6 @@
     "status": "Занято",
     "x": 2413.57,
     "y": 61.4468,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 281,
-    "server_id": 5,
-    "type": "house",
-    "name": ":uF225:Dagestan Empire:uF225:",
-    "owner": "Kosynoki_Rambery",
-    "status": "Занято",
-    "x": 2551.22,
-    "y": 57.2303,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -4852,7 +4840,7 @@
     "server_id": 5,
     "type": "house",
     "name": "Дом",
-    "owner": "Mounteen_Dew",
+    "owner": "Hidan_Jashin",
     "status": "Занято",
     "x": 2416.56,
     "y": 17.9109,
@@ -8340,18 +8328,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 695,
-    "server_id": 5,
-    "type": "house",
-    "name": "E7 8NF",
-    "owner": "Mike_Montero",
-    "status": "Занято",
-    "x": 1349.63,
-    "y": 2567.69,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 696,
     "server_id": 5,
     "type": "house",
@@ -11736,18 +11712,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 978,
-    "server_id": 5,
-    "type": "house",
-    "name": "Что надо",
-    "owner": "Evgeniy_Warden",
-    "status": "Занято",
-    "x": -2372.79,
-    "y": 613.934,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 979,
     "server_id": 5,
     "type": "house",
@@ -12424,7 +12388,7 @@
     "server_id": 5,
     "type": "house",
     "name": "XAOC",
-    "owner": "Kane_Grocerys",
+    "owner": "Kedroviy_Oreh",
     "status": "Занято",
     "x": 2552.73,
     "y": -958.3809,
@@ -14780,6 +14744,18 @@
     "status": "Занято",
     "x": -2791.88,
     "y": 212.001,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1232,
+    "server_id": 5,
+    "type": "house",
+    "name": "Логово Страуса",
+    "owner": "Kraken_Slon",
+    "status": "Занято",
+    "x": -2688.96,
+    "y": 197.8249,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21984,18 +21960,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1834,
-    "server_id": 5,
-    "type": "house",
-    "name": "набор архитектора",
-    "owner": "Tomas_Mayami",
-    "status": "Занято",
-    "x": 2794.2,
-    "y": 2268.35,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1835,
     "server_id": 5,
     "type": "house",
@@ -23300,18 +23264,6 @@
     "status": "Занято",
     "x": 2487.34,
     "y": -1391.71,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1944,
-    "server_id": 5,
-    "type": "house",
-    "name": "TripppHouse",
-    "owner": "Tri_Pac",
-    "status": "Занято",
-    "x": 2476.35,
-    "y": -1398.81,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -25092,15 +25044,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1232,
+    "id": 281,
     "server_id": 5,
     "type": "house",
-    "name": "Логово Страуса",
-    "owner": "Государство",
+    "name": ":uF225:Dagestan Empire:uF225:",
+    "owner": "Kosynoki_Rambery",
     "status": "Аукцион",
-    "x": -2688.96,
-    "y": 197.8249,
-    "price": 10000000,
+    "x": 2551.22,
+    "y": 57.2303,
+    "price": 7000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 695,
+    "server_id": 5,
+    "type": "house",
+    "name": "E7 8NF",
+    "owner": "Mike_Montero",
+    "status": "Аукцион",
+    "x": 1349.63,
+    "y": 2567.69,
+    "price": 1600000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 978,
+    "server_id": 5,
+    "type": "house",
+    "name": "Что надо",
+    "owner": "Evgeniy_Warden",
+    "status": "Аукцион",
+    "x": -2372.79,
+    "y": 613.934,
+    "price": 1300100000,
     "district": "Сан-Андреас"
   },
   {
@@ -25112,7 +25088,31 @@
     "status": "Аукцион",
     "x": 2826.08,
     "y": 2140.74,
-    "price": 500000000,
+    "price": 499900000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1834,
+    "server_id": 5,
+    "type": "house",
+    "name": "набор архитектора",
+    "owner": "Tomas_Mayami",
+    "status": "Аукцион",
+    "x": 2794.2,
+    "y": 2268.35,
+    "price": 2300000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1944,
+    "server_id": 5,
+    "type": "house",
+    "name": "TripppHouse",
+    "owner": "Tri_Pac",
+    "status": "Аукцион",
+    "x": 2476.35,
+    "y": -1398.81,
+    "price": 555000000,
     "district": "Сан-Андреас"
   },
   {

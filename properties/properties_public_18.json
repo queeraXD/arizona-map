@@ -8124,18 +8124,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 677,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Mish_Kish",
-    "status": "Занято",
-    "x": 886.143,
-    "y": 2047.18,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 678,
     "server_id": 18,
     "type": "house",
@@ -12236,6 +12224,18 @@
     "status": "Занято",
     "x": -2542.49,
     "y": 942.4849,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1021,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Cornelius_Crips",
+    "status": "Занято",
+    "x": -2511.33,
+    "y": 951.2239,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18432,18 +18432,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1540,
-    "server_id": 18,
-    "type": "house",
-    "name": "Хата Айсика",
-    "owner": "Kosynoki_Rambery",
-    "status": "Занято",
-    "x": -2620.71,
-    "y": 855.0889,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1541,
     "server_id": 18,
     "type": "house",
@@ -20856,18 +20844,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1742,
-    "server_id": 18,
-    "type": "house",
-    "name": "Minnesota EMPIRE ",
-    "owner": "Sergio_Tohok",
-    "status": "Занято",
-    "x": 1731.78,
-    "y": 2855.51,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1743,
     "server_id": 18,
     "type": "house",
@@ -21192,18 +21168,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1770,
-    "server_id": 18,
-    "type": "house",
-    "name": "Майнинг ферма 7-8 лвла",
-    "owner": "Dakota_Ainsley",
-    "status": "Занято",
-    "x": 2610.33,
-    "y": 2161.01,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1771,
     "server_id": 18,
     "type": "house",
@@ -21243,7 +21207,7 @@
     "id": 1774,
     "server_id": 18,
     "type": "house",
-    "name": "моя халупа №2",
+    "name": "Дом",
     "owner": "Michael_Shtyh",
     "status": "Занято",
     "x": 2643.79,
@@ -22176,15 +22140,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1021,
+    "id": 677,
     "server_id": 18,
     "type": "house",
     "name": "Дом",
-    "owner": "Naldon_Legenda",
+    "owner": "Mish_Kish",
     "status": "Аукцион",
-    "x": -2511.33,
-    "y": 951.2239,
-    "price": 2500000000,
+    "x": 886.143,
+    "y": 2047.18,
+    "price": 3676767676,
     "district": "Сан-Андреас"
   },
   {
@@ -22196,7 +22160,7 @@
     "status": "Аукцион",
     "x": -2433.07,
     "y": 1338.22,
-    "price": 3000000000,
+    "price": 2750000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22208,7 +22172,43 @@
     "status": "Аукцион",
     "x": -2383.14,
     "y": 1281.34,
-    "price": 55000,
+    "price": 52000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1540,
+    "server_id": 18,
+    "type": "house",
+    "name": "Хата Айсика",
+    "owner": "Kosynoki_Rambery",
+    "status": "Аукцион",
+    "x": -2620.71,
+    "y": 855.0889,
+    "price": 3000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1742,
+    "server_id": 18,
+    "type": "house",
+    "name": "Minnesota EMPIRE ",
+    "owner": "Sergio_Tohok",
+    "status": "Аукцион",
+    "x": 1731.78,
+    "y": 2855.51,
+    "price": 1000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1770,
+    "server_id": 18,
+    "type": "house",
+    "name": "Майнинг ферма 7-8 лвла",
+    "owner": "Dakota_Ainsley",
+    "status": "Аукцион",
+    "x": 2610.33,
+    "y": 2161.01,
+    "price": 2000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25828,7 +25828,7 @@
     "server_id": 18,
     "type": "business",
     "name": "Ларек с уличной едой",
-    "owner": "Business_Rampage",
+    "owner": "Grimucci_Rampage",
     "status": "Занято",
     "x": 194.751,
     "y": -273.823,

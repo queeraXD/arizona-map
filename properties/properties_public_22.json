@@ -2100,18 +2100,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 175,
-    "server_id": 22,
-    "type": "house",
-    "name": "Шалаш",
-    "owner": "Aleks_Alekseev",
-    "status": "Занято",
-    "x": 790.9739,
-    "y": -1661.87,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 176,
     "server_id": 22,
     "type": "house",
@@ -7900,7 +7888,7 @@
     "server_id": 22,
     "type": "house",
     "name": "Поляшкинская хатка 7",
-    "owner": "Polya_Aika",
+    "owner": "Gospodi_Iisusi",
     "status": "Занято",
     "x": 1028.89,
     "y": 1905.89,
@@ -7940,6 +7928,18 @@
     "status": "Занято",
     "x": 984.2689,
     "y": 1878.91,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 662,
+    "server_id": 22,
+    "type": "house",
+    "name": "Прикол",
+    "owner": "Suarez_Benito",
+    "status": "Занято",
+    "x": 985.838,
+    "y": 1901.11,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15844,7 +15844,7 @@
     "server_id": 22,
     "type": "house",
     "name": "Поляшкинская хатка 3",
-    "owner": "Polya_Aika",
+    "owner": "Gospodi_Iisusi",
     "status": "Занято",
     "x": 1465.76,
     "y": 364.191,
@@ -22008,15 +22008,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 662,
+    "id": 175,
     "server_id": 22,
     "type": "house",
-    "name": "Luck",
-    "owner": "Lovec_Pisunov",
+    "name": "Шалаш",
+    "owner": "Aleks_Alekseev",
     "status": "Аукцион",
-    "x": 985.838,
-    "y": 1901.11,
-    "price": 500000000,
+    "x": 790.9739,
+    "y": -1661.87,
+    "price": 3000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22028,7 +22028,7 @@
     "status": "Аукцион",
     "x": 1441.62,
     "y": 2567.8,
-    "price": 3000000000,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22036,11 +22036,11 @@
     "server_id": 22,
     "type": "house",
     "name": "Пещера Магомеда",
-    "owner": "Ded_Loves",
+    "owner": "Aleksey_Volkov",
     "status": "Аукцион",
     "x": 1809.41,
     "y": -1299.29,
-    "price": 50000000,
+    "price": 250000000,
     "district": "Сан-Андреас"
   },
   {
