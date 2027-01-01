@@ -495,7 +495,7 @@
     "id": 41,
     "server_id": 28,
     "type": "house",
-    "name": "Дом",
+    "name": "Suspense",
     "owner": "Miyagi_Heartless",
     "status": "Занято",
     "x": 2492.1,
@@ -14452,7 +14452,7 @@
     "server_id": 28,
     "type": "house",
     "name": "Халупа METADONA",
-    "owner": "Metadon_Fyadorov",
+    "owner": "Vanek_Kamatov",
     "status": "Занято",
     "x": -2864.95,
     "y": 681.4379,
@@ -17868,18 +17868,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1491,
-    "server_id": 28,
-    "type": "house",
-    "name": "ShadowCorp",
-    "owner": "Pall_Shadow",
-    "status": "Занято",
-    "x": -2361.44,
-    "y": 251.6199,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1492,
     "server_id": 28,
     "type": "house",
@@ -17972,18 +17960,6 @@
     "status": "Занято",
     "x": -2358.48,
     "y": 244.4989,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1500,
-    "server_id": 28,
-    "type": "house",
-    "name": "ShadowCorp",
-    "owner": "Pall_Shadow",
-    "status": "Занято",
-    "x": -2361.51,
-    "y": 246.619,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19228,7 +19204,7 @@
     "server_id": 28,
     "type": "house",
     "name": "Abudabi Apartments",
-    "owner": "Lorenso_Abudabi",
+    "owner": "Radar_Hot",
     "status": "Занято",
     "x": 2017.82,
     "y": 2132.9,
@@ -22380,6 +22356,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1491,
+    "server_id": 28,
+    "type": "house",
+    "name": "ShadowCorp",
+    "owner": "Pall_Shadow",
+    "status": "Аукцион",
+    "x": -2361.44,
+    "y": 251.6199,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1500,
+    "server_id": 28,
+    "type": "house",
+    "name": "ShadowCorp",
+    "owner": "Pall_Shadow",
+    "status": "Аукцион",
+    "x": -2361.51,
+    "y": 246.619,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1867,
     "server_id": 28,
     "type": "house",
@@ -22857,6 +22857,18 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 33,
+    "server_id": 28,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Sam_Frolov",
+    "status": "Аукцион",
+    "x": 1199.32,
+    "y": -918.586,
+    "price": 320000,
     "district": "Сан-Андреас"
   },
   {
@@ -23392,7 +23404,7 @@
     "server_id": 28,
     "type": "business",
     "name": "Магазин 24/7",
-    "owner": "Professor_Gamos",
+    "owner": "Hiroto_Christmas",
     "status": "Занято",
     "x": 1224.56,
     "y": 249.852,
@@ -24456,18 +24468,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 33,
-    "server_id": 28,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Sam_Frolov",
-    "status": "Занято",
-    "x": 1199.32,
-    "y": -918.586,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 34,
     "server_id": 28,
     "type": "business",
@@ -24544,7 +24544,7 @@
     "server_id": 28,
     "type": "business",
     "name": "Закусочная",
-    "owner": "Professor_Gamos",
+    "owner": "Raptor_Infinity",
     "status": "Занято",
     "x": 1038.22,
     "y": -1340.73,

@@ -2688,18 +2688,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 224,
-    "server_id": 16,
-    "type": "house",
-    "name": "Yescanders Dynasty",
-    "owner": "Revy_Yescanders",
-    "status": "Занято",
-    "x": 898.2739,
-    "y": -677.5339,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 225,
     "server_id": 16,
     "type": "house",
@@ -8052,6 +8040,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 671,
+    "server_id": 16,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Itsuki_Holmes",
+    "status": "Занято",
+    "x": 1085.88,
+    "y": 2000.85,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 672,
     "server_id": 16,
     "type": "house",
@@ -9560,18 +9560,6 @@
     "status": "Занято",
     "x": -2368.82,
     "y": 740.5089,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 798,
-    "server_id": 16,
-    "type": "house",
-    "name": "White 6",
-    "owner": "LarIsa_Dolina",
-    "status": "Занято",
-    "x": -2368.82,
-    "y": 763.504,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12588,18 +12576,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1051,
-    "server_id": 16,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Andre_RomellYoung",
-    "status": "Занято",
-    "x": -1954.81,
-    "y": 1222.54,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1052,
     "server_id": 16,
     "type": "house",
@@ -15484,7 +15460,7 @@
     "server_id": 16,
     "type": "house",
     "name": "Дом",
-    "owner": "Owen_Thompson",
+    "owner": "Image_Material",
     "status": "Занято",
     "x": -2303.45,
     "y": 656.7349,
@@ -17136,6 +17112,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1430,
+    "server_id": 16,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Serafim_Weeknd",
+    "status": "Занято",
+    "x": 932.8909,
+    "y": 2271.17,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1431,
     "server_id": 16,
     "type": "house",
@@ -18640,7 +18628,7 @@
     "server_id": 16,
     "type": "house",
     "name": "Дом",
-    "owner": "Grey_Weeknd",
+    "owner": "Lacosta_Mensory",
     "status": "Занято",
     "x": 2433.93,
     "y": -1303.3,
@@ -20584,7 +20572,7 @@
     "server_id": 16,
     "type": "house",
     "name": "kapfam",
-    "owner": "Frot_Forest",
+    "owner": "Image_Material",
     "status": "Занято",
     "x": 2816.49,
     "y": 2268.81,
@@ -21344,6 +21332,18 @@
     "status": "Занято",
     "x": 2620.34,
     "y": 2148.99,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1783,
+    "server_id": 16,
+    "type": "house",
+    "name": "korben house <3",
+    "owner": "Serafim_Weeknd",
+    "status": "Занято",
+    "x": 2611.32,
+    "y": 2185.54,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22416,39 +22416,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 671,
+    "id": 224,
     "server_id": 16,
     "type": "house",
-    "name": "Дом",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 1085.88,
-    "y": 2000.85,
-    "price": 0,
+    "name": "Yescanders Dynasty",
+    "owner": "Revy_Yescanders",
+    "status": "Аукцион",
+    "x": 898.2739,
+    "y": -677.5339,
+    "price": 2000000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1430,
+    "id": 798,
     "server_id": 16,
     "type": "house",
     "name": "Дом",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 932.8909,
-    "y": 2271.17,
-    "price": 0,
+    "owner": "LarIsa_Dolina",
+    "status": "Аукцион",
+    "x": -2368.82,
+    "y": 763.504,
+    "price": 200123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1783,
+    "id": 1051,
     "server_id": 16,
     "type": "house",
-    "name": "korben house <3",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 2611.32,
-    "y": 2185.54,
-    "price": 0,
+    "name": "Дом",
+    "owner": "Andre_RomellYoung",
+    "status": "Аукцион",
+    "x": -1954.81,
+    "y": 1222.54,
+    "price": 100000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22456,11 +22456,11 @@
     "server_id": 16,
     "type": "house",
     "name": "Дом",
-    "owner": "Michail_Shtyh",
+    "owner": "Lucky_Bad",
     "status": "Аукцион",
     "x": 1973.2,
     "y": -1705.14,
-    "price": 230123123,
+    "price": 249900000,
     "district": "Сан-Андреас"
   },
   {

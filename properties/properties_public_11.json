@@ -7236,6 +7236,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 603,
+    "server_id": 11,
+    "type": "house",
+    "name": "Ам-Ням",
+    "owner": "Notem_Ebet",
+    "status": "Занято",
+    "x": -1562.54,
+    "y": 2650.98,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 604,
     "server_id": 11,
     "type": "house",
@@ -11584,7 +11596,7 @@
     "server_id": 11,
     "type": "house",
     "name": "margo l anatoliy",
-    "owner": "Anatoliy_Simens",
+    "owner": "Joey_Quinn",
     "status": "Занято",
     "x": -2626.71,
     "y": 2318.8,
@@ -21564,18 +21576,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1811,
-    "server_id": 11,
-    "type": "house",
-    "name": "SHPAK | 9",
-    "owner": "Grinch_Diaz",
-    "status": "Занято",
-    "x": 2481.29,
-    "y": 1682.87,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1812,
     "server_id": 11,
     "type": "house",
@@ -21775,18 +21775,6 @@
     "owner": "Vetamin_Sunrise",
     "status": "Занято",
     "x": 2508.47,
-    "y": 1643.58,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1829,
-    "server_id": 11,
-    "type": "house",
-    "name": "Дом Патриота",
-    "owner": "Grinch_Diaz",
-    "status": "Занято",
-    "x": 2503.42,
     "y": 1643.58,
     "price": 0,
     "district": "Сан-Андреас"
@@ -23500,7 +23488,7 @@
     "server_id": 11,
     "type": "house",
     "name": "sklad larcov",
-    "owner": "Teodor_Vila",
+    "owner": "Stella_Winx",
     "status": "Занято",
     "x": 1787.71,
     "y": 2770.02,
@@ -24492,18 +24480,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 603,
-    "server_id": 11,
-    "type": "house",
-    "name": "Ам-Ням",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": -1562.54,
-    "y": 2650.98,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1087,
     "server_id": 11,
     "type": "house",
@@ -24644,7 +24620,31 @@
     "status": "Аукцион",
     "x": -2844.09,
     "y": 914.401,
-    "price": 300123123,
+    "price": 300000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1811,
+    "server_id": 11,
+    "type": "house",
+    "name": "SHPAK | 9",
+    "owner": "Grinch_Diaz",
+    "status": "Аукцион",
+    "x": 2481.29,
+    "y": 1682.87,
+    "price": 210123129,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1829,
+    "server_id": 11,
+    "type": "house",
+    "name": "Дом Патриота",
+    "owner": "Grinch_Diaz",
+    "status": "Аукцион",
+    "x": 2503.42,
+    "y": 1643.58,
+    "price": 200123129,
     "district": "Сан-Андреас"
   },
   {
@@ -25125,18 +25125,6 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 58,
-    "server_id": 11,
-    "type": "business",
-    "name": "Аренда транспорта",
-    "owner": "Edem_Marasit",
-    "status": "Аукцион",
-    "x": -19.209,
-    "y": 1175.23,
-    "price": 813000,
     "district": "Сан-Андреас"
   },
   {
@@ -27368,6 +27356,18 @@
     "status": "Занято",
     "x": 2085.84,
     "y": 2486.25,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 58,
+    "server_id": 11,
+    "type": "business",
+    "name": "Аренда транспорта",
+    "owner": "Edem_Marasit",
+    "status": "Занято",
+    "x": -19.209,
+    "y": 1175.23,
     "price": 0,
     "district": "Сан-Андреас"
   },

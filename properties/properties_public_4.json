@@ -2892,6 +2892,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 241,
+    "server_id": 4,
+    "type": "house",
+    "name": "Наличкой продаю подешевле",
+    "owner": "Doctor_Infernales",
+    "status": "Занято",
+    "x": 190.733,
+    "y": -1308.27,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 242,
     "server_id": 4,
     "type": "house",
@@ -3005,10 +3017,10 @@
     "type": "house",
     "name": "Дом",
     "owner": "Doctor_Infernales",
-    "status": "Аукцион",
+    "status": "Занято",
     "x": 2480.55,
     "y": 126.995,
-    "price": 4000000000,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
@@ -3113,10 +3125,10 @@
     "type": "house",
     "name": "Дом",
     "owner": "Doctor_Infernales",
-    "status": "Аукцион",
+    "status": "Занято",
     "x": 2374.05,
     "y": 42.1341,
-    "price": 3800000000,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
@@ -3476,18 +3488,6 @@
     "status": "Занято",
     "x": 2526.09,
     "y": -1060.81,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 291,
-    "server_id": 4,
-    "type": "house",
-    "name": "123123",
-    "owner": "Vadim_Lamborghini",
-    "status": "Занято",
-    "x": 2498.96,
-    "y": -1065.56,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -4721,10 +4721,10 @@
     "type": "house",
     "name": "Продается Дом",
     "owner": "Doctor_Infernales",
-    "status": "Аукцион",
+    "status": "Занято",
     "x": 2197.81,
     "y": -60.608,
-    "price": 5500000000,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
@@ -16265,10 +16265,10 @@
     "type": "house",
     "name": "Продаю",
     "owner": "Doctor_Infernales",
-    "status": "Аукцион",
+    "status": "Занято",
     "x": 2398.35,
     "y": 111.763,
-    "price": 4000000000,
+    "price": 0,
     "district": "Сан-Андреас"
   },
   {
@@ -25248,15 +25248,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 241,
+    "id": 291,
     "server_id": 4,
     "type": "house",
-    "name": "Наличкой продаю подешевле",
-    "owner": "Doctor_Infernales",
+    "name": "123123",
+    "owner": "Vadim_Lamborghini",
     "status": "Аукцион",
-    "x": 190.733,
-    "y": -1308.27,
-    "price": 980000,
+    "x": 2498.96,
+    "y": -1065.56,
+    "price": 200123123,
     "district": "Сан-Андреас"
   },
   {

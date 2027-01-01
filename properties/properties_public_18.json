@@ -8124,6 +8124,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 677,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Mish_Kish",
+    "status": "Занято",
+    "x": 886.143,
+    "y": 2047.18,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 678,
     "server_id": 18,
     "type": "house",
@@ -12228,18 +12240,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1021,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Naldon_Legenda",
-    "status": "Занято",
-    "x": -2511.33,
-    "y": 951.2239,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1022,
     "server_id": 18,
     "type": "house",
@@ -14736,18 +14736,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1230,
-    "server_id": 18,
-    "type": "house",
-    "name": "Stanley",
-    "owner": "Slishu_Forbs",
-    "status": "Занято",
-    "x": -2433.07,
-    "y": 1338.22,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1231,
     "server_id": 18,
     "type": "house",
@@ -14864,18 +14852,6 @@
     "status": "Занято",
     "x": -2383.14,
     "y": 1262.97,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1241,
-    "server_id": 18,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Luis_Scrovells",
-    "status": "Занято",
-    "x": -2383.14,
-    "y": 1281.34,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18456,6 +18432,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1540,
+    "server_id": 18,
+    "type": "house",
+    "name": "Хата Айсика",
+    "owner": "Kosynoki_Rambery",
+    "status": "Занято",
+    "x": -2620.71,
+    "y": 855.0889,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1541,
     "server_id": 18,
     "type": "house",
@@ -21208,7 +21196,7 @@
     "server_id": 18,
     "type": "house",
     "name": "Майнинг ферма 7-8 лвла",
-    "owner": "Valentyn_Strykalo",
+    "owner": "Dakota_Ainsley",
     "status": "Занято",
     "x": 2610.33,
     "y": 2161.01,
@@ -21247,6 +21235,18 @@
     "owner": "Yurii_Nils",
     "status": "Занято",
     "x": 2636.22,
+    "y": 2195.56,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1774,
+    "server_id": 18,
+    "type": "house",
+    "name": "моя халупа №2",
+    "owner": "Michael_Shtyh",
+    "status": "Занято",
+    "x": 2643.79,
     "y": 2195.56,
     "price": 0,
     "district": "Сан-Андреас"
@@ -22176,39 +22176,39 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 677,
+    "id": 1021,
     "server_id": 18,
     "type": "house",
     "name": "Дом",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 886.143,
-    "y": 2047.18,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1774,
-    "server_id": 18,
-    "type": "house",
-    "name": "моя халупа №2",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 2643.79,
-    "y": 2195.56,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1540,
-    "server_id": 18,
-    "type": "house",
-    "name": "Хата Айсика",
-    "owner": "Kosynoki_Rambery",
+    "owner": "Naldon_Legenda",
     "status": "Аукцион",
-    "x": -2620.71,
-    "y": 855.0889,
+    "x": -2511.33,
+    "y": 951.2239,
+    "price": 2500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1230,
+    "server_id": 18,
+    "type": "house",
+    "name": "Stanley",
+    "owner": "Slishu_Forbs",
+    "status": "Аукцион",
+    "x": -2433.07,
+    "y": 1338.22,
     "price": 3000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1241,
+    "server_id": 18,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Luis_Scrovells",
+    "status": "Аукцион",
+    "x": -2383.14,
+    "y": 1281.34,
+    "price": 55000,
     "district": "Сан-Андреас"
   },
   {
