@@ -987,7 +987,7 @@
     "id": 82,
     "server_id": 5,
     "type": "house",
-    "name": "Деп усл, кастом гараж, подвал",
+    "name": "НА ПРОДАЖЕ",
     "owner": "Moore_Falcone",
     "status": "Занято",
     "x": 2069.08,
@@ -2984,6 +2984,18 @@
     "status": "Занято",
     "x": -2220.07,
     "y": -2400.46,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 249,
+    "server_id": 5,
+    "type": "house",
+    "name": ":uF225: Dagestan Empire :uF225:",
+    "owner": "Slishu_Forbs",
+    "status": "Занято",
+    "x": 2549.23,
+    "y": 25.1765,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -17820,6 +17832,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1489,
+    "server_id": 5,
+    "type": "house",
+    "name": ":uf226:Milenium:uf226:",
+    "owner": "Ason_Young",
+    "status": "Занято",
+    "x": 2446.63,
+    "y": 18.9132,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1490,
     "server_id": 5,
     "type": "house",
@@ -21744,18 +21768,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1817,
-    "server_id": 5,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Cor_Wus",
-    "status": "Занято",
-    "x": 2826.08,
-    "y": 2140.74,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1818,
     "server_id": 5,
     "type": "house",
@@ -25056,18 +25068,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 249,
-    "server_id": 5,
-    "type": "house",
-    "name": ":uF225: Dagestan Empire :uF225:",
-    "owner": "Slishu_Forbs",
-    "status": "Аукцион",
-    "x": 2549.23,
-    "y": 25.1765,
-    "price": 9000123123,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 281,
     "server_id": 5,
     "type": "house",
@@ -25104,15 +25104,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1489,
+    "id": 1817,
     "server_id": 5,
     "type": "house",
-    "name": ":uF225: Dagestan Empire :uF225:",
-    "owner": "Eugene_Macedonsky",
+    "name": "Дом",
+    "owner": "Cor_Wus",
     "status": "Аукцион",
-    "x": 2446.63,
-    "y": 18.9132,
-    "price": 2000000000,
+    "x": 2826.08,
+    "y": 2140.74,
+    "price": 499900000,
     "district": "Сан-Андреас"
   },
   {

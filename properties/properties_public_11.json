@@ -5172,6 +5172,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 431,
+    "server_id": 11,
+    "type": "house",
+    "name": "Спавн РК / склад",
+    "owner": "Fernando_Krauls",
+    "status": "Занято",
+    "x": 253.3269,
+    "y": -22.4484,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 432,
     "server_id": 11,
     "type": "house",
@@ -7220,18 +7232,6 @@
     "status": "Занято",
     "x": -1532.87,
     "y": 2656.68,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 603,
-    "server_id": 11,
-    "type": "house",
-    "name": "Ам-Ням",
-    "owner": "AmNyam_Zambidis",
-    "status": "Занято",
-    "x": -1562.54,
-    "y": 2650.98,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12984,18 +12984,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1084,
-    "server_id": 11,
-    "type": "house",
-    "name": "Bronto",
-    "owner": "Joey_Quinn",
-    "status": "Занято",
-    "x": -2844.09,
-    "y": 914.401,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1085,
     "server_id": 11,
     "type": "house",
@@ -14703,7 +14691,7 @@
     "id": 1238,
     "server_id": 11,
     "type": "house",
-    "name": "домик",
+    "name": "УБЕЖИЩЕ",
     "owner": "Tim_Block",
     "status": "Занято",
     "x": -2383.14,
@@ -17300,6 +17288,18 @@
     "status": "Занято",
     "x": 2807.98,
     "y": -1354.12,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1455,
+    "server_id": 11,
+    "type": "house",
+    "name": "Домик",
+    "owner": "Elliot_Monopoly",
+    "status": "Занято",
+    "x": 2781.94,
+    "y": -1358.43,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24492,14 +24492,14 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 431,
+    "id": 603,
     "server_id": 11,
     "type": "house",
-    "name": "Спавн РК / склад",
+    "name": "Ам-Ням",
     "owner": "Государство",
     "status": "Свободно",
-    "x": 253.3269,
-    "y": -22.4484,
+    "x": -1562.54,
+    "y": 2650.98,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24636,15 +24636,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1455,
+    "id": 1084,
     "server_id": 11,
     "type": "house",
-    "name": "Домик",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 2781.94,
-    "y": -1358.43,
-    "price": 0,
+    "name": "Bronto",
+    "owner": "Joey_Quinn",
+    "status": "Аукцион",
+    "x": -2844.09,
+    "y": 914.401,
+    "price": 300123123,
     "district": "Сан-Андреас"
   },
   {
@@ -25125,6 +25125,18 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 58,
+    "server_id": 11,
+    "type": "business",
+    "name": "Аренда транспорта",
+    "owner": "Edem_Marasit",
+    "status": "Аукцион",
+    "x": -19.209,
+    "y": 1175.23,
+    "price": 813000,
     "district": "Сан-Андреас"
   },
   {
@@ -27356,18 +27368,6 @@
     "status": "Занято",
     "x": 2085.84,
     "y": 2486.25,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 58,
-    "server_id": 11,
-    "type": "business",
-    "name": "Аренда транспорта",
-    "owner": "Edem_Marasit",
-    "status": "Занято",
-    "x": -19.209,
-    "y": 1175.23,
     "price": 0,
     "district": "Сан-Андреас"
   },

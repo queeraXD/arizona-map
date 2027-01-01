@@ -7732,7 +7732,7 @@
     "server_id": 1,
     "type": "house",
     "name": "набор арха",
-    "owner": "Young_Murphy",
+    "owner": "Rakbot_Nadoel",
     "status": "Занято",
     "x": 1956.63,
     "y": 714.864,
@@ -8272,7 +8272,7 @@
     "server_id": 1,
     "type": "house",
     "name": "ferma 4",
-    "owner": "Young_Murphy",
+    "owner": "Rakbot_Nadoel",
     "status": "Занято",
     "x": 1313.78,
     "y": 2610.19,
@@ -11656,7 +11656,7 @@
     "server_id": 1,
     "type": "house",
     "name": "Подпольный морг",
-    "owner": "Young_Murphy",
+    "owner": "Rakbot_Nadoel",
     "status": "Занято",
     "x": 2540.06,
     "y": 719.5339,
@@ -12592,7 +12592,7 @@
     "server_id": 1,
     "type": "house",
     "name": "Набор архитектора, деп условия",
-    "owner": "Young_Murphy",
+    "owner": "Rakbot_Nadoel",
     "status": "Занято",
     "x": -2856.19,
     "y": 841.75,
@@ -12836,18 +12836,6 @@
     "status": "Занято",
     "x": -2882.68,
     "y": 736.822,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1071,
-    "server_id": 1,
-    "type": "house",
-    "name": "1000",
-    "owner": "Yaroslav_Belik",
-    "status": "Занято",
-    "x": -2881.11,
-    "y": 790.275,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15940,7 +15928,7 @@
     "server_id": 1,
     "type": "house",
     "name": "ferma 3",
-    "owner": "Young_Murphy",
+    "owner": "Rakbot_Nadoel",
     "status": "Занято",
     "x": -2205.32,
     "y": 744.0079,
@@ -23280,18 +23268,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1943,
-    "server_id": 1,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Sos_Krutoy",
-    "status": "Занято",
-    "x": 2610.33,
-    "y": 2153.6,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1944,
     "server_id": 1,
     "type": "house",
@@ -23356,7 +23332,7 @@
     "server_id": 1,
     "type": "house",
     "name": "Ferma 2",
-    "owner": "Young_Murphy",
+    "owner": "Rakbot_Nadoel",
     "status": "Занято",
     "x": 2620.35,
     "y": 2156.35,
@@ -23368,7 +23344,7 @@
     "server_id": 1,
     "type": "house",
     "name": "Ferma 1",
-    "owner": "Young_Murphy",
+    "owner": "Rakbot_Nadoel",
     "status": "Занято",
     "x": 2620.35,
     "y": 2148.92,
@@ -24168,6 +24144,30 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1071,
+    "server_id": 1,
+    "type": "house",
+    "name": "1000",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": -2881.11,
+    "y": 790.275,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1943,
+    "server_id": 1,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Sos_Krutoy",
+    "status": "Аукцион",
+    "x": 2610.33,
+    "y": 2153.6,
+    "price": 1400000000,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 2017,
     "server_id": 1,
     "type": "house",
@@ -24645,54 +24645,6 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 77,
-    "server_id": 1,
-    "type": "business",
-    "name": "Магазин 24/7",
-    "owner": "Fentoms_Tempest",
-    "status": "Аукцион",
-    "x": -227.385,
-    "y": 2711.95,
-    "price": 700000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 78,
-    "server_id": 1,
-    "type": "business",
-    "name": "Закусочная",
-    "owner": "Fentoms_Tempest",
-    "status": "Аукцион",
-    "x": 172.348,
-    "y": 1177.63,
-    "price": 1000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 146,
-    "server_id": 1,
-    "type": "business",
-    "name": "Отель",
-    "owner": "Fentoms_Tempest",
-    "status": "Аукцион",
-    "x": 1785.504,
-    "y": -1394.201,
-    "price": 1020000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 468,
-    "server_id": 1,
-    "type": "business",
-    "name": "Отель",
-    "owner": "Fentoms_Tempest",
-    "status": "Аукцион",
-    "x": -172.597,
-    "y": 1106.0,
-    "price": 900000,
     "district": "Сан-Андреас"
   },
   {
@@ -25376,6 +25328,18 @@
     "status": "Занято",
     "x": -179.189,
     "y": 1133.15,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 77,
+    "server_id": 1,
+    "type": "business",
+    "name": "Магазин 24/7",
+    "owner": "Fentoms_Tempest",
+    "status": "Занято",
+    "x": -227.385,
+    "y": 2711.95,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -26376,6 +26340,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 78,
+    "server_id": 1,
+    "type": "business",
+    "name": "Закусочная",
+    "owner": "Fentoms_Tempest",
+    "status": "Занято",
+    "x": 172.348,
+    "y": 1177.63,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 79,
     "server_id": 1,
     "type": "business",
@@ -27180,6 +27156,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 146,
+    "server_id": 1,
+    "type": "business",
+    "name": "Отель",
+    "owner": "Fentoms_Tempest",
+    "status": "Занято",
+    "x": 1785.504,
+    "y": -1394.201,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 147,
     "server_id": 1,
     "type": "business",
@@ -27428,6 +27416,18 @@
     "status": "Занято",
     "x": -2015.06,
     "y": -2.1872,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 468,
+    "server_id": 1,
+    "type": "business",
+    "name": "Отель",
+    "owner": "Fentoms_Tempest",
+    "status": "Занято",
+    "x": -172.597,
+    "y": 1106.0,
     "price": 0,
     "district": "Сан-Андреас"
   },
