@@ -4012,7 +4012,7 @@
     "server_id": 3,
     "type": "house",
     "name": "WestINC",
-    "owner": "Borge_West",
+    "owner": "Kody_West",
     "status": "Занято",
     "x": 807.215,
     "y": 372.506,
@@ -6224,18 +6224,6 @@
     "status": "Занято",
     "x": 941.093,
     "y": -1717.79,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 519,
-    "server_id": 3,
-    "type": "house",
-    "name": "Домик Роя ",
-    "owner": "Nazar_Lovec",
-    "status": "Занято",
-    "x": 1639.89,
-    "y": 2075.81,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9615,7 +9603,7 @@
     "id": 801,
     "server_id": 3,
     "type": "house",
-    "name": "Жильё Бывшего админа 2lvl",
+    "name": "Veritas имба фама",
     "owner": "Roman_Veritas",
     "status": "Занято",
     "x": -2340.03,
@@ -10196,6 +10184,18 @@
     "status": "Занято",
     "x": -2017.93,
     "y": 784.9979,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 850,
+    "server_id": 3,
+    "type": "house",
+    "name": "Nag",
+    "owner": "Tim_Ken",
+    "status": "Занято",
+    "x": -2223.76,
+    "y": 820.2059,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -12464,18 +12464,6 @@
     "status": "Занято",
     "x": -2241.08,
     "y": 753.4489,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1041,
-    "server_id": 3,
-    "type": "house",
-    "name": "дом Дони",
-    "owner": "Toma_Hunter",
-    "status": "Занято",
-    "x": -2223.65,
-    "y": 743.609,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -15948,18 +15936,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1331,
-    "server_id": 3,
-    "type": "house",
-    "name": "Kalashnikov",
-    "owner": "Immortal_Saforow",
-    "status": "Занято",
-    "x": -2564.29,
-    "y": 992.2529,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1332,
     "server_id": 3,
     "type": "house",
@@ -19244,18 +19220,6 @@
     "status": "Занято",
     "x": 2579.08,
     "y": 713.325,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1606,
-    "server_id": 3,
-    "type": "house",
-    "name": "горем",
-    "owner": "Like_Strike",
-    "status": "Занято",
-    "x": 2571.53,
-    "y": 719.58,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -24000,15 +23964,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 850,
+    "id": 1606,
     "server_id": 3,
     "type": "house",
-    "name": "Nag",
-    "owner": "Sergio_Tohok",
+    "name": "горем",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 2571.53,
+    "y": 719.58,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 519,
+    "server_id": 3,
+    "type": "house",
+    "name": "Домик Роя ",
+    "owner": "Nazar_Lovec",
     "status": "Аукцион",
-    "x": -2223.76,
-    "y": 820.2059,
-    "price": 1000000,
+    "x": 1639.89,
+    "y": 2075.81,
+    "price": 600123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1041,
+    "server_id": 3,
+    "type": "house",
+    "name": "дом Дони",
+    "owner": "Toma_Hunter",
+    "status": "Аукцион",
+    "x": -2223.65,
+    "y": 743.609,
+    "price": 600123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1331,
+    "server_id": 3,
+    "type": "house",
+    "name": "Kalashnikov",
+    "owner": "Immortal_Saforow",
+    "status": "Аукцион",
+    "x": -2564.29,
+    "y": 992.2529,
+    "price": 800000000,
     "district": "Сан-Андреас"
   },
   {
@@ -24489,6 +24489,18 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 251,
+    "server_id": 3,
+    "type": "business",
+    "name": "АЗС/Магазин механики",
+    "owner": "Ell_Alantrez",
+    "status": "Аукцион",
+    "x": -930.703,
+    "y": 13.1137,
+    "price": 299000,
     "district": "Сан-Андреас"
   },
   {
@@ -25916,18 +25928,6 @@
     "status": "Занято",
     "x": 2170.48,
     "y": 542.934,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 251,
-    "server_id": 3,
-    "type": "business",
-    "name": "АЗС/Магазин механики",
-    "owner": "Ell_Alantrez",
-    "status": "Занято",
-    "x": -930.703,
-    "y": 13.1137,
     "price": 0,
     "district": "Сан-Андреас"
   },

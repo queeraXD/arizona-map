@@ -2656,7 +2656,7 @@
     "server_id": 31,
     "type": "house",
     "name": "Дом",
-    "owner": "Robert_Strike",
+    "owner": "Sergio_Tohok",
     "status": "Занято",
     "x": 848.593,
     "y": -745.0729,
@@ -4120,7 +4120,7 @@
     "server_id": 31,
     "type": "house",
     "name": "Империя Mercу",
-    "owner": "Karta_Mercy",
+    "owner": "Rielta_Status",
     "status": "Занято",
     "x": 719.0629,
     "y": 300.639,
@@ -4220,18 +4220,6 @@
     "status": "Занято",
     "x": 1283.53,
     "y": -897.7899,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 352,
-    "server_id": 31,
-    "type": "house",
-    "name": "ООО <<тмыв денег>>",
-    "owner": "Laki_Bish",
-    "status": "Занято",
-    "x": 1290.98,
-    "y": -896.9199,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -4952,6 +4940,18 @@
     "status": "Занято",
     "x": 1435.43,
     "y": 334.625,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 413,
+    "server_id": 31,
+    "type": "house",
+    "name": "House",
+    "owner": "Prosto_Zhorik",
+    "status": "Занято",
+    "x": 1841.15,
+    "y": 33.3628,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9432,18 +9432,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 787,
-    "server_id": 31,
-    "type": "house",
-    "name": "НАБОР АРХИТЕКТОРА + ДЕП",
-    "owner": "Yurgen_Shakur",
-    "status": "Занято",
-    "x": -2543.58,
-    "y": 922.2329,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 788,
     "server_id": 31,
     "type": "house",
@@ -11991,7 +11979,7 @@
     "id": 1001,
     "server_id": 31,
     "type": "house",
-    "name": "Саид человек своего слово",
+    "name": "Опасный сет",
     "owner": "Set_Hesoyam",
     "status": "Занято",
     "x": -2369.51,
@@ -21708,6 +21696,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1815,
+    "server_id": 31,
+    "type": "house",
+    "name": "underbase",
+    "owner": "Mokriy_Pelmen",
+    "status": "Занято",
+    "x": 2620.36,
+    "y": 2148.99,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1816,
     "server_id": 31,
     "type": "house",
@@ -23328,15 +23328,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 413,
+    "id": 352,
     "server_id": 31,
     "type": "house",
-    "name": "House",
-    "owner": "Prosto_Zhorik",
+    "name": "ООО <<тмыв денег>>",
+    "owner": "Государство",
+    "status": "Свободно",
+    "x": 1290.98,
+    "y": -896.9199,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 787,
+    "server_id": 31,
+    "type": "house",
+    "name": "Хата",
+    "owner": "Yurgen_Shakur",
     "status": "Аукцион",
-    "x": 1841.15,
-    "y": 33.3628,
-    "price": 700000,
+    "x": -2543.58,
+    "y": 922.2329,
+    "price": 2000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23349,18 +23361,6 @@
     "x": 1105.59,
     "y": -1562.68,
     "price": 10000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1815,
-    "server_id": 31,
-    "type": "house",
-    "name": "underbase",
-    "owner": "Mokriy_Pelmen",
-    "status": "Аукцион",
-    "x": 2620.36,
-    "y": 2148.99,
-    "price": 1100000000,
     "district": "Сан-Андреас"
   },
   {

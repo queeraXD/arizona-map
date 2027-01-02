@@ -1368,18 +1368,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 114,
-    "server_id": 20,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Chronome_Structure",
-    "status": "Занято",
-    "x": 2261.51,
-    "y": -1906.6,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 115,
     "server_id": 20,
     "type": "house",
@@ -3428,18 +3416,6 @@
     "status": "Занято",
     "x": 2219.28,
     "y": -1031.06,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 286,
-    "server_id": 20,
-    "type": "house",
-    "name": "Abramstone",
-    "owner": "Hud_Txd",
-    "status": "Занято",
-    "x": 2259.37,
-    "y": -1019.17,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -10080,18 +10056,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 840,
-    "server_id": 20,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Nysson_Barashkins",
-    "status": "Занято",
-    "x": -2188.13,
-    "y": 1107.64,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 841,
     "server_id": 20,
     "type": "house",
@@ -11512,7 +11476,7 @@
     "server_id": 20,
     "type": "house",
     "name": "DERTY HOME",
-    "owner": "Danya_Montana",
+    "owner": "Nekich_Bossov",
     "status": "Занято",
     "x": -2158.75,
     "y": 786.197,
@@ -19632,18 +19596,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1636,
-    "server_id": 20,
-    "type": "house",
-    "name": ":uf212:unholly mentality:uf212:",
-    "owner": "morgen666",
-    "status": "Занято",
-    "x": 2781.94,
-    "y": -1333.44,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1637,
     "server_id": 20,
     "type": "house",
@@ -21432,18 +21384,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1786,
-    "server_id": 20,
-    "type": "house",
-    "name": "Дынина монополия",
-    "owner": "Nysson_Barashkins",
-    "status": "Занято",
-    "x": 2623.65,
-    "y": 2039.58,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1787,
     "server_id": 20,
     "type": "house",
@@ -21468,6 +21408,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1789,
+    "server_id": 20,
+    "type": "house",
+    "name": "Dohaeris",
+    "owner": "Fedor_Kvasov",
+    "status": "Занято",
+    "x": 2623.65,
+    "y": 2065.59,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1790,
     "server_id": 20,
     "type": "house",
@@ -21476,18 +21428,6 @@
     "status": "Занято",
     "x": 2623.65,
     "y": 2074.91,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1791,
-    "server_id": 20,
-    "type": "house",
-    "name": "Дом",
-    "owner": "morgen666",
-    "status": "Занято",
-    "x": 2623.65,
-    "y": 2074.89,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -22344,15 +22284,75 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1789,
+    "id": 114,
     "server_id": 20,
     "type": "house",
-    "name": "<3 Barrington Home <3",
-    "owner": "Hiroto_SunCity",
+    "name": "Дом",
+    "owner": "Государство",
+    "status": "Аукцион",
+    "x": 2261.51,
+    "y": -1906.6,
+    "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 286,
+    "server_id": 20,
+    "type": "house",
+    "name": "Abramstone",
+    "owner": "Государство",
+    "status": "Аукцион",
+    "x": 2259.37,
+    "y": -1019.17,
+    "price": 10000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 840,
+    "server_id": 20,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Nysson_Barashkins",
+    "status": "Аукцион",
+    "x": -2188.13,
+    "y": 1107.64,
+    "price": 20123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1636,
+    "server_id": 20,
+    "type": "house",
+    "name": ":uf212:unholly mentality:uf212:",
+    "owner": "morgen666",
+    "status": "Аукцион",
+    "x": 2781.94,
+    "y": -1333.44,
+    "price": 50123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1786,
+    "server_id": 20,
+    "type": "house",
+    "name": "Дынина монополия",
+    "owner": "Nysson_Barashkins",
     "status": "Аукцион",
     "x": 2623.65,
-    "y": 2065.59,
-    "price": 100000000,
+    "y": 2039.58,
+    "price": 20123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1791,
+    "server_id": 20,
+    "type": "house",
+    "name": "Дом",
+    "owner": "morgen666",
+    "status": "Аукцион",
+    "x": 2623.65,
+    "y": 2074.89,
+    "price": 50123123,
     "district": "Сан-Андреас"
   },
   {

@@ -2100,6 +2100,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 175,
+    "server_id": 22,
+    "type": "house",
+    "name": "Шалаш",
+    "owner": "Aleks_Alekseev",
+    "status": "Занято",
+    "x": 790.9739,
+    "y": -1661.87,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 176,
     "server_id": 22,
     "type": "house",
@@ -2372,18 +2384,6 @@
     "status": "Занято",
     "x": 1410.75,
     "y": -920.807,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 199,
-    "server_id": 22,
-    "type": "house",
-    "name": "Особняк Рапхеля",
-    "owner": "John_Raphel",
-    "status": "Занято",
-    "x": 1421.91,
-    "y": -885.8229,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -7935,7 +7935,7 @@
     "id": 662,
     "server_id": 22,
     "type": "house",
-    "name": "Прикол",
+    "name": "Склад",
     "owner": "Suarez_Benito",
     "status": "Занято",
     "x": 985.838,
@@ -8384,6 +8384,18 @@
     "status": "Занято",
     "x": 1417.82,
     "y": 2567.98,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 700,
+    "server_id": 22,
+    "type": "house",
+    "name": "Деревушка",
+    "owner": "Aleks_Alekseev",
+    "status": "Занято",
+    "x": 1441.62,
+    "y": 2567.8,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19908,18 +19920,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1662,
-    "server_id": 22,
-    "type": "house",
-    "name": "Моя хата",
-    "owner": "Vanechka_Implored",
-    "status": "Занято",
-    "x": 2540.69,
-    "y": 1213.44,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1663,
     "server_id": 22,
     "type": "house",
@@ -22008,27 +22008,15 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 175,
+    "id": 199,
     "server_id": 22,
     "type": "house",
-    "name": "Шалаш",
-    "owner": "Aleks_Alekseev",
+    "name": "Особняк Рапхеля",
+    "owner": "John_Raphel",
     "status": "Аукцион",
-    "x": 790.9739,
-    "y": -1661.87,
-    "price": 3000000000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 700,
-    "server_id": 22,
-    "type": "house",
-    "name": "Деревушка",
-    "owner": "Aleks_Alekseev",
-    "status": "Аукцион",
-    "x": 1441.62,
-    "y": 2567.8,
-    "price": 10000000000,
+    "x": 1421.91,
+    "y": -885.8229,
+    "price": 5000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22040,7 +22028,19 @@
     "status": "Аукцион",
     "x": 1809.41,
     "y": -1299.29,
-    "price": 250000000,
+    "price": 500000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1662,
+    "server_id": 22,
+    "type": "house",
+    "name": "Моя хата",
+    "owner": "Vanechka_Implored",
+    "status": "Аукцион",
+    "x": 2540.69,
+    "y": 1213.44,
+    "price": 700123123,
     "district": "Сан-Андреас"
   },
   {

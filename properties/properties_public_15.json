@@ -352,7 +352,7 @@
     "server_id": 15,
     "type": "house",
     "name": "Дом",
-    "owner": "Malyarkw_BlackStar",
+    "owner": "Daisuke_Rage",
     "status": "Занято",
     "x": 2191.87,
     "y": -1236.89,
@@ -2352,6 +2352,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 196,
+    "server_id": 15,
+    "type": "house",
+    "name": "Turbo Klads Domination",
+    "owner": "Kpblca_Samp",
+    "status": "Занято",
+    "x": 167.158,
+    "y": -1758.93,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 197,
     "server_id": 15,
     "type": "house",
@@ -3480,18 +3492,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 291,
-    "server_id": 15,
-    "type": "house",
-    "name": "ДОМ 2",
-    "owner": "Konstantin_McCloud",
-    "status": "Занято",
-    "x": 2498.96,
-    "y": -1065.56,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 292,
     "server_id": 15,
     "type": "house",
@@ -4215,8 +4215,8 @@
     "id": 352,
     "server_id": 15,
     "type": "house",
-    "name": "MORGUE LEADERS ",
-    "owner": "Killua_Morgue",
+    "name": "DreamTeam",
+    "owner": "Miko_McCloud",
     "status": "Занято",
     "x": 1290.98,
     "y": -896.9199,
@@ -7956,18 +7956,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 664,
-    "server_id": 15,
-    "type": "house",
-    "name": "деп условия йооооооооо",
-    "owner": "Konstantin_McCloud",
-    "status": "Занято",
-    "x": 984.2709,
-    "y": 1978.33,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 665,
     "server_id": 15,
     "type": "house",
@@ -8084,18 +8072,6 @@
     "status": "Занято",
     "x": 928.6199,
     "y": 2006.45,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 675,
-    "server_id": 15,
-    "type": "house",
-    "name": "деп условия йоооооооо",
-    "owner": "Konstantin_McCloud",
-    "status": "Занято",
-    "x": 930.306,
-    "y": 2027.86,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -17652,6 +17628,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1473,
+    "server_id": 15,
+    "type": "house",
+    "name": "Дом",
+    "owner": "Munuctep_McCloud",
+    "status": "Занято",
+    "x": 2398.37,
+    "y": 111.763,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1474,
     "server_id": 15,
     "type": "house",
@@ -19860,18 +19848,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1658,
-    "server_id": 15,
-    "type": "house",
-    "name": "УфаСити",
-    "owner": "Konstantin_McCloud",
-    "status": "Занято",
-    "x": 2473.15,
-    "y": -1391.4,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1659,
     "server_id": 15,
     "type": "house",
@@ -21300,27 +21276,51 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 196,
+    "id": 291,
     "server_id": 15,
     "type": "house",
-    "name": "Turbo Klads Domination",
-    "owner": "Kpblca_Samp",
+    "name": "ДОМ 2",
+    "owner": "Konstantin_McCloud",
     "status": "Аукцион",
-    "x": 167.158,
-    "y": -1758.93,
-    "price": 4000000000,
+    "x": 2498.96,
+    "y": -1065.56,
+    "price": 400123123,
     "district": "Сан-Андреас"
   },
   {
-    "id": 1473,
+    "id": 664,
     "server_id": 15,
     "type": "house",
-    "name": "Дом",
-    "owner": "Munuctep_McCloud",
+    "name": "деп условия йооооооооо",
+    "owner": "Konstantin_McCloud",
     "status": "Аукцион",
-    "x": 2398.37,
-    "y": 111.763,
-    "price": 800000000,
+    "x": 984.2709,
+    "y": 1978.33,
+    "price": 400123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 675,
+    "server_id": 15,
+    "type": "house",
+    "name": "деп условия йоооооооо",
+    "owner": "Konstantin_McCloud",
+    "status": "Аукцион",
+    "x": 930.306,
+    "y": 2027.86,
+    "price": 400123123,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1658,
+    "server_id": 15,
+    "type": "house",
+    "name": "УфаСити",
+    "owner": "Konstantin_McCloud",
+    "status": "Аукцион",
+    "x": 2473.15,
+    "y": -1391.4,
+    "price": 400123123,
     "district": "Сан-Андреас"
   },
   {
