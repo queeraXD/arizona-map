@@ -3484,7 +3484,7 @@
     "server_id": 28,
     "type": "house",
     "name": "Дом",
-    "owner": "Takumi_Midnight",
+    "owner": "Pod_Pivass",
     "status": "Занято",
     "x": 2498.96,
     "y": -1065.56,
@@ -5116,7 +5116,7 @@
     "server_id": 28,
     "type": "house",
     "name": "Дом Сталина",
-    "owner": "Marmok_Mokano",
+    "owner": "Anton_Stalin",
     "status": "Занято",
     "x": 271.57,
     "y": -48.9888,
@@ -17868,18 +17868,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1491,
-    "server_id": 28,
-    "type": "house",
-    "name": "ShadowCorp",
-    "owner": "Pall_Shadow",
-    "status": "Занято",
-    "x": -2361.44,
-    "y": 251.6199,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1492,
     "server_id": 28,
     "type": "house",
@@ -17972,18 +17960,6 @@
     "status": "Занято",
     "x": -2358.48,
     "y": 244.4989,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1500,
-    "server_id": 28,
-    "type": "house",
-    "name": "ShadowCorp",
-    "owner": "Pall_Shadow",
-    "status": "Занято",
-    "x": -2361.51,
-    "y": 246.619,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -19219,6 +19195,18 @@
     "owner": "Jony_Abudabi",
     "status": "Занято",
     "x": 2022.89,
+    "y": 2132.9,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1604,
+    "server_id": 28,
+    "type": "house",
+    "name": "Houme Santa Claus",
+    "owner": "Jackson_Turner",
+    "status": "Занято",
+    "x": 2017.82,
     "y": 2132.9,
     "price": 0,
     "district": "Сан-Андреас"
@@ -22368,15 +22356,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1604,
+    "id": 1491,
     "server_id": 28,
     "type": "house",
-    "name": "40 squad",
-    "owner": "Radar_Hot",
+    "name": "ShadowCorp",
+    "owner": "Pall_Shadow",
     "status": "Аукцион",
-    "x": 2017.82,
-    "y": 2132.9,
-    "price": 70000000,
+    "x": -2361.44,
+    "y": 251.6199,
+    "price": 10000000000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 1500,
+    "server_id": 28,
+    "type": "house",
+    "name": "ShadowCorp",
+    "owner": "Pall_Shadow",
+    "status": "Аукцион",
+    "x": -2361.51,
+    "y": 246.619,
+    "price": 10000000000,
     "district": "Сан-Андреас"
   },
   {
@@ -22857,6 +22857,18 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 199,
+    "server_id": 28,
+    "type": "business",
+    "name": "Ларек с уличной едой",
+    "owner": "Sung_Zeng",
+    "status": "Аукцион",
+    "x": 1771.74,
+    "y": -1903.27,
+    "price": 7500000000,
     "district": "Сан-Андреас"
   },
   {
@@ -25880,18 +25892,6 @@
     "status": "Занято",
     "x": -1826.43,
     "y": -566.68,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 199,
-    "server_id": 28,
-    "type": "business",
-    "name": "Ларек с уличной едой",
-    "owner": "Sung_Zeng",
-    "status": "Занято",
-    "x": 1771.74,
-    "y": -1903.27,
     "price": 0,
     "district": "Сан-Андреас"
   },

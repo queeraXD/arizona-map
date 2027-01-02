@@ -4887,8 +4887,8 @@
     "id": 407,
     "server_id": 9,
     "type": "house",
-    "name": "Берлога Некока",
-    "owner": "Neko_Moonlight",
+    "name": "Берлога ВИКОКА",
+    "owner": "Vika_Romashka",
     "status": "Занято",
     "x": 1413.46,
     "y": 362.799,
@@ -5192,6 +5192,18 @@
     "status": "Занято",
     "x": 2279.2,
     "y": -1076.63,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 433,
+    "server_id": 9,
+    "type": "house",
+    "name": "Камперка",
+    "owner": "Kedroviy_Oreh",
+    "status": "Занято",
+    "x": 2284.16,
+    "y": -1046.07,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -18012,18 +18024,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 1503,
-    "server_id": 9,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Arxangel_Mihail",
-    "status": "Занято",
-    "x": 784.1959,
-    "y": 1954.35,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 1504,
     "server_id": 9,
     "type": "house",
@@ -21000,6 +21000,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 1753,
+    "server_id": 9,
+    "type": "house",
+    "name": "- VIII -",
+    "owner": "Witch_House",
+    "status": "Занято",
+    "x": 471.8059,
+    "y": 1414.51,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 1754,
     "server_id": 9,
     "type": "house",
@@ -23904,26 +23916,14 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 433,
+    "id": 1503,
     "server_id": 9,
     "type": "house",
-    "name": "Камперка",
-    "owner": "Государство",
-    "status": "Свободно",
-    "x": 2284.16,
-    "y": -1046.07,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 1753,
-    "server_id": 9,
-    "type": "house",
-    "name": "Майнг+Аритекроп",
-    "owner": "Aleksei_Chips",
+    "name": "Дом",
+    "owner": "Arxangel_Mihail",
     "status": "Аукцион",
-    "x": 471.8059,
-    "y": 1414.51,
+    "x": 784.1959,
+    "y": 1954.35,
     "price": 2000000000,
     "district": "Сан-Андреас"
   },

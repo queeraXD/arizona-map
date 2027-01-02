@@ -3384,18 +3384,6 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 282,
-    "server_id": 31,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Pako_Pak",
-    "status": "Занято",
-    "x": 2443.38,
-    "y": 61.609,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
     "id": 283,
     "server_id": 31,
     "type": "house",
@@ -4220,6 +4208,18 @@
     "status": "Занято",
     "x": 1283.53,
     "y": -897.7899,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
+    "id": 352,
+    "server_id": 31,
+    "type": "house",
+    "name": "ООО <<тмыв денег>>",
+    "owner": "Cloude_Prince",
+    "status": "Занято",
+    "x": 1290.98,
+    "y": -896.9199,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -9432,6 +9432,18 @@
     "district": "Сан-Андреас"
   },
   {
+    "id": 787,
+    "server_id": 31,
+    "type": "house",
+    "name": "MIYAZAKI",
+    "owner": "Aoto_Miyazaki",
+    "status": "Занято",
+    "x": -2543.58,
+    "y": 922.2329,
+    "price": 0,
+    "district": "Сан-Андреас"
+  },
+  {
     "id": 788,
     "server_id": 31,
     "type": "house",
@@ -10508,18 +10520,6 @@
     "status": "Занято",
     "x": -192.645,
     "y": 2552.0,
-    "price": 0,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 879,
-    "server_id": 31,
-    "type": "house",
-    "name": "Дом",
-    "owner": "Set_Recorti",
-    "status": "Занято",
-    "x": -186.8869,
-    "y": 2539.08,
     "price": 0,
     "district": "Сан-Андреас"
   },
@@ -21952,7 +21952,7 @@
     "server_id": 31,
     "type": "house",
     "name": "майнинг 1/15",
-    "owner": "Skadovsk_Clone",
+    "owner": "Shura_Bura",
     "status": "Занято",
     "x": 2623.65,
     "y": 2039.71,
@@ -23328,27 +23328,27 @@
     "district": "Сан-Андреас"
   },
   {
-    "id": 352,
+    "id": 282,
     "server_id": 31,
     "type": "house",
-    "name": "ООО <<тмыв денег>>",
+    "name": "Дом",
     "owner": "Государство",
-    "status": "Свободно",
-    "x": 1290.98,
-    "y": -896.9199,
-    "price": 0,
+    "status": "Аукцион",
+    "x": 2443.38,
+    "y": 61.609,
+    "price": 10000000,
     "district": "Сан-Андреас"
   },
   {
-    "id": 787,
+    "id": 879,
     "server_id": 31,
     "type": "house",
-    "name": "Хата",
-    "owner": "Yurgen_Shakur",
+    "name": "Дом",
+    "owner": "Set_Recorti",
     "status": "Аукцион",
-    "x": -2543.58,
-    "y": 922.2329,
-    "price": 2000000000,
+    "x": -186.8869,
+    "y": 2539.08,
+    "price": 2200000000,
     "district": "Сан-Андреас"
   },
   {
@@ -23841,18 +23841,6 @@
     "x": -2067.92,
     "y": -962.3889,
     "price": 1000,
-    "district": "Сан-Андреас"
-  },
-  {
-    "id": 463,
-    "server_id": 31,
-    "type": "business",
-    "name": "Авиабазар",
-    "owner": "Cargo_Craft",
-    "status": "Аукцион",
-    "x": 234.368,
-    "y": 2531.03,
-    "price": 2000000,
     "district": "Сан-Андреас"
   },
   {
